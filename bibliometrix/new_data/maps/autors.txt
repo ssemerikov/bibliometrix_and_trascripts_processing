@@ -1,0 +1,8 @@
+﻿id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Documents>	weight<Citations>	weight<Norm. citations>	score<Avg. pub. year>	score<Avg. citations>	score<Avg. norm. citations>
+25	"becker, steffen"	0.9476	0.1697	2	2	3	2	32	1.8409	2023.5	16	0.9204
+33	"breu, ruth"	-0.7855	0.2544	1	4	7	2	2	3.889	2024.5	1	1.9445
+52	"crazzolara, daniel"	-0.7864	-0.2551	1	4	7	2	2	3.889	2024.5	1	1.9445
+66	"frankford, eduard"	-0.3141	-0.2865	1	4	7	2	2	3.889	2024.5	1	1.9445
+178	"meißner, niklas"	0.3044	-0.0003	2	6	6	2	29	5.2848	2024	14.5	2.6424
+246	"speth, sandro"	0.9479	-0.17	2	2	3	2	32	1.8409	2023.5	16	0.9204
+271	"vierhauser, michael"	-0.3139	0.2878	1	4	7	2	2	3.889	2024.5	1	1.9445

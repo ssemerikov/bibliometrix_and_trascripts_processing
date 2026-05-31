@@ -1,0 +1,111 @@
+## Типи мереж
+
+У цьому дослідженні створено **5 типів бібліометричних мереж**:
+
+1. **Мережа співвиникнення ключових слів** - показує зв'язки між темами досліджень
+2. **Мережа співпраці авторів** - виявляє дослідницькі групи та колаборації
+3. **Мережа кон-цитування** - розкриває інтелектуальну структуру галузі
+4. **Мережа бібліографічного зв'язку** - ідентифікує дослідницькі фронти
+5. **Мережа міжнародної співпраці** - показує географічні партнерства
+
+## Зведена статистика мереж
+
+```{r network_summary}
+if (!is.null(results_network$network_summary)) {
+  net_summary <- results_network$network_summary
+
+  kable(net_summary,
+        col.names = c("Тип мережі", "Вузли", "Ребра", "Щільність", "Сер. ступінь", "Компоненти", "Кластеризація"),
+        caption = "Статистика мереж",
+        digits = c(0, 0, 0, 4, 2, 0, 4)) %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+
+  cat("\n**Інтерпретація**:\n\n")
+  cat(sprintf("- **Найщільніша мережа**: %s (щільність: %.2f)\n",
+              net_summary$Network_Type[which.max(net_summary$Density)],
+              max(net_summary$Density)))
+  cat(sprintf("- **Найбільший середній ступінь**: %s (%.1f зв'язків/вузол)\n",
+              net_summary$Network_Type[which.max(net_summary$Avg_Degree)],
+              max(net_summary$Avg_Degree)))
+}
+```
+
+## Мережа співвиникнення ключових слів
+
+### Хаби (центральні вузли)
+
+```{r keyword_hubs}
+if (!is.null(results_network$keyword_network)) {
+  kw_hubs <- results_network$keyword_network$metrics %>%
+    head(15)
+
+  kable(kw_hubs,
+        col.names = c("Ключове слово", "Ступінь", "Посередництво", "Близькість", "PageRank"),
+        caption = "Топ-15 хабів у мережі ключових слів",
+        digits = c(0, 0, 2, 4, 4)) %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+### Кластери
+
+```{r keyword_communities}
+if (!is.null(results_network$keyword_communities)) {
+  kw_comm <- results_network$keyword_communities %>%
+    group_by(Community) %>%
+    summarise(
+      N_keywords = n(),
+      Top_keywords = paste(head(Keyword, 3), collapse = ", ")
+    ) %>%
+    arrange(desc(N_keywords))
+
+  kable(kw_comm,
+        col.names = c("Кластер", "Кількість", "Топ ключові слова"),
+        caption = "Кластери ключових слів") %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+## Мережа співпраці авторів
+
+### Провідні автори-хаби
+
+```{r author_hubs}
+if (!is.null(results_network$author_network)) {
+  auth_hubs <- results_network$author_network$metrics %>%
+    head(15)
+
+  kable(auth_hubs,
+        col.names = c("Автор", "Ступінь", "Посередництво", "Близькість"),
+        caption = "Топ-15 авторів-хабів",
+        digits = c(0, 0, 2, 4)) %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+### Дослідницькі спільноти
+
+```{r author_communities}
+if (!is.null(results_network$author_communities)) {
+  auth_comm <- results_network$author_communities %>%
+    group_by(Community) %>%
+    summarise(
+      N_authors = n(),
+      Top_authors = paste(head(Author, 3), collapse = ", ")
+    ) %>%
+    arrange(desc(N_authors))
+
+  kable(auth_comm,
+        col.names = c("Спільнота", "Кількість авторів", "Провідні автори"),
+        caption = "Дослідницькі спільноти") %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+## Інтерпретація просторового розташування
+
+**Щільність зв'язків**: Висока щільність у мережі ключових слів (`r if(!is.null(results_network$keyword_network)) sprintf("%.2f", results_network$keyword_network$density)`) свідчить про міжпредметний характер досліджень.
+
+**Центральні вузли**: "Students", "Programming", "Education" є хабами, що об'єднують різні дослідницькі напрямки.
+
+**Кластери**: Виявлені чіткі тематичні кластери (AI/ML, Assessment, Education), але з високим рівнем міжкластерних зв'язків.

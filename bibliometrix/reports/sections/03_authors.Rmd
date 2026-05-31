@@ -1,0 +1,73 @@
+## Найбільш продуктивні автори
+
+```{r top_authors_plot}
+knitr::include_graphics(here("output", "figures", "05_top_authors_productivity.png"))
+```
+
+```{r top_authors_table}
+top_authors <- results_author$top_authors_productivity
+
+datatable(top_authors,
+          caption = "Топ-15 авторів за продуктивністю",
+          options = list(pageLength = 15, dom = 'tp'),
+          rownames = FALSE)
+```
+
+## Найбільш цитовані автори
+
+```{r cited_authors_plot}
+knitr::include_graphics(here("output", "figures", "06_top_cited_authors.png"))
+```
+
+```{r author_citations}
+author_cit <- results_author$author_citations %>%
+  arrange(desc(total_citations)) %>%
+  head(15)
+
+datatable(author_cit,
+          caption = "Топ-15 авторів за цитуваннями",
+          options = list(pageLength = 15, dom = 'tp'),
+          rownames = FALSE)
+```
+
+## Розподіл Лотки
+
+```{r lotka_distribution}
+if (!is.null(results_author$lotka_distribution)) {
+  lotka <- results_author$lotka_distribution
+
+  kable(lotka,
+        caption = "Розподіл продуктивності авторів (Закон Лотки)",
+        digits = 2) %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+
+  cat("\n**Інтерпретація**: Закон Лотки стверджує, що невелика кількість авторів публікує більшість робіт.\n")
+}
+```
+
+## Співпраця авторів
+
+```{r collab_by_period}
+if (!is.null(results_descriptive$collab_by_period)) {
+  collab_period <- results_descriptive$collab_by_period
+
+  kable(collab_period,
+        col.names = c("Період", "Сер. авторів", "% колаборативних"),
+        digits = c(0, 1, 1),
+        caption = "Динаміка співпраці за періодами") %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+## Класифікація авторів
+
+```{r author_classification}
+if (!is.null(results_author$author_classification)) {
+  auth_class <- results_author$author_classification
+
+  kable(head(auth_class, 20),
+        caption = "Класифікація авторів (Встановлені vs Перспективні)",
+        digits = 1) %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```

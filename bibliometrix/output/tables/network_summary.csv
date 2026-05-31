@@ -1,0 +1,5 @@
+"Network_Type","Nodes","Edges","Density","Avg_Degree","Components","Clustering"
+"Keyword Co-occurrence",30,341,0.7839,22.73,1,0.7596
+"Author Collaboration",30,137,0.3149,9.13,7,1
+"Co-citation",30,116,0.2667,7.73,3,0.624
+"Bibliographic Coupling",30,207,0.4759,13.8,2,0.6835

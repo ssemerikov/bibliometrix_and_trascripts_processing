@@ -1,0 +1,232 @@
+---
+title: "Бібліометричний аналіз досліджень автоматизованої оцінки програмування"
+subtitle: "Комплексний аналіз 105 публікацій (1998-2025)"
+author: "Система бібліометричного аналізу bibliometrix"
+date: "`r format(Sys.Date(), '%d.%m.%Y')`"
+output:
+  html_document:
+    toc: true
+    toc_depth: 3
+    toc_float:
+      collapsed: false
+      smooth_scroll: true
+    code_folding: hide
+    theme: flatly
+    highlight: tango
+    number_sections: true
+    df_print: paged
+    css: custom.css
+lang: uk
+encoding: UTF-8
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  warning = FALSE,
+  message = FALSE,
+  fig.width = 10,
+  fig.height = 6,
+  dpi = 300,
+  out.width = "100%"
+)
+
+# Load libraries
+suppressPackageStartupMessages({
+  library(here)
+  library(dplyr)
+  library(ggplot2)
+  library(knitr)
+  library(kableExtra)
+  library(DT)
+  library(plotly)
+})
+
+# Load configuration and Ukrainian labels
+source(here("config.R"))
+source(here("R", "utils", "ukrainian_labels.R"))
+
+# Load all analysis results
+M_clean <- readRDS(here("data", "processed", "M_clean.rds"))
+results_descriptive <- readRDS(here("output", "tables", "descriptive_stats.rds"))
+results_author <- readRDS(here("output", "tables", "author_analysis.rds"))
+results_institution <- readRDS(here("output", "tables", "institution_analysis.rds"))
+results_thematic <- readRDS(here("output", "tables", "thematic_analysis.rds"))
+results_impact <- readRDS(here("output", "tables", "impact_analysis.rds"))
+results_source <- readRDS(here("output", "tables", "source_analysis.rds"))
+results_network <- readRDS(here("output", "networks", "network_analysis_complete.rds"))
+results_gaps <- readRDS(here("output", "tables", "research_gaps.rds"))
+```
+
+# Вступ {#intro}
+
+## Про цей звіт
+
+Цей звіт представляє комплексний бібліометричний аналіз наукових публікацій у сфері **автоматизованої оцінки програмування** за період 1998-2025 років. Аналіз охоплює 105 документів з бази даних Scopus та використовує сучасні методи бібліометрії для виявлення ключових трендів, дослідників, тем та напрямків розвитку галузі.
+
+## Ключові питання дослідження
+
+1. Як розвивалася дослідницька область автоматизованої оцінки програмування з 1998 по 2025 рік?
+2. Хто є провідними дослідниками та установами в цій галузі?
+3. Які основні тематичні напрямки та їх еволюція?
+4. Який вплив штучного інтелекту (AI/LLM) на автоматизовану оцінку програмування?
+5. Які існують дослідницькі прогалини та перспективні напрямки?
+
+## Методологія
+
+### Джерело даних
+
+- **База даних**: Scopus
+- **Період**: 1998-2025
+- **Кількість документів**: `r nrow(M_clean)`
+- **Дата експорту**: 2 грудня 2025
+
+### Інструменти аналізу
+
+- **R version**: `r getRversion()`
+- **bibliometrix**: Пакет для бібліометричного аналізу
+- **Мережевий аналіз**: igraph, visNetwork
+- **Візуалізація**: ggplot2, plotly
+
+### Типи проведених аналізів
+
+1. Описова статистика та тренди публікацій
+2. Аналіз авторів та співпраці
+3. Інституційний та географічний аналіз
+4. Тематичний аналіз та еволюція ключових слів
+5. Аналіз впливовості та цитувань
+6. Аналіз джерел публікацій
+7. Мережевий аналіз (5 типів мереж)
+8. Порівняльний аналіз періодів
+9. Виявлення дослідницьких прогалин
+
+### Часові періоди
+
+Дослідження розділено на три періоди:
+
+- **Традиційний період** (1998-2020): До масового впровадження AI/LLM
+- **Перехідний період** (2021-2022): Початок AI ери
+- **Ера AI/LLM** (2023-2025): Масове впровадження ChatGPT та інших LLM
+
+```{r period_distribution}
+# Period distribution chart
+knitr::include_graphics(here("output", "figures", "03_documents_by_period.png"))
+```
+
+---
+
+# Загальна характеристика дослідницької області {#descriptive}
+
+```{r child = here('reports/sections/02_descriptive.Rmd')}
+```
+
+---
+
+# Ключові автори та дослідницькі групи {#authors}
+
+```{r child = here('reports/sections/03_authors.Rmd')}
+```
+
+---
+
+# Інституційний аналіз {#institutions}
+
+```{r child = here('reports/sections/04_institutions.Rmd')}
+```
+
+---
+
+# Тематичний аналіз {#thematic}
+
+```{r child = here('reports/sections/05_thematic.Rmd')}
+```
+
+---
+
+# Аналіз впливовості {#impact}
+
+```{r child = here('reports/sections/06_impact.Rmd')}
+```
+
+---
+
+# Аналіз джерел публікацій {#sources}
+
+```{r child = here('reports/sections/07_sources.Rmd')}
+```
+
+---
+
+# Мережевий аналіз {#networks}
+
+```{r child = here('reports/sections/08_networks.Rmd')}
+```
+
+---
+
+# Порівняльний аналіз {#comparative}
+
+```{r child = here('reports/sections/09_comparative.Rmd')}
+```
+
+---
+
+# Висновки та рекомендації {#conclusions}
+
+```{r child = here('reports/sections/10_conclusions.Rmd')}
+```
+
+---
+
+# Додатки {#appendices}
+
+## Додаток A: Основна інформація про датасет
+
+```{r main_info_table}
+main_info <- results_descriptive$main_info
+
+kable(main_info,
+      col.names = c("Метрика", "Значення"),
+      caption = "Основна інформація про датасет") %>%
+  kable_styling(bootstrap_options = c("striped", "hover", "condensed"),
+                full_width = FALSE)
+```
+
+## Додаток B: Список використаних пакетів
+
+```{r packages_list}
+packages <- c("bibliometrix", "igraph", "ggplot2", "dplyr", "tidyr",
+              "knitr", "kableExtra", "DT", "plotly", "visNetwork")
+
+pkg_versions <- sapply(packages, function(pkg) {
+  as.character(packageVersion(pkg))
+})
+
+pkg_info <- data.frame(
+  Пакет = packages,
+  Версія = pkg_versions
+)
+
+kable(pkg_info,
+      caption = "Використані R пакети") %>%
+  kable_styling(bootstrap_options = c("striped", "hover", "condensed"),
+                full_width = FALSE)
+```
+
+## Додаток C: Посилання на дані
+
+- Вихідні дані: `data/raw/scopus_export_Dec 2-2025_*.csv`
+- Оброблені дані: `data/processed/M_clean.rds`
+- Результати аналізів: `output/tables/`
+- Візуалізації: `output/figures/`
+- Мережі: `output/networks/`
+
+---
+
+**Звіт згенеровано**: `r Sys.time()`
+
+**Система**: bibliometrix R package v`r packageVersion("bibliometrix")`
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+Co-Authored-By: Claude <noreply@anthropic.com>

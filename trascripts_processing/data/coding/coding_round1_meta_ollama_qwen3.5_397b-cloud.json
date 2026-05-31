@@ -1,0 +1,30 @@
+[
+  {
+    "informant_id": "T1",
+    "error": ""
+  },
+  {
+    "informant_id": "T2",
+    "error": ""
+  },
+  {
+    "informant_id": "T3",
+    "error": ""
+  },
+  {
+    "informant_id": "T4",
+    "error": ""
+  },
+  {
+    "informant_id": "T5",
+    "error": ""
+  },
+  {
+    "informant_id": "T6",
+    "error": "Model 'qwen3.5:397b-cloud' returned non-JSON output for 'T6': Expecting value at pos 0"
+  },
+  {
+    "informant_id": "T7",
+    "error": ""
+  }
+]

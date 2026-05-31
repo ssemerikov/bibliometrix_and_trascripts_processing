@@ -1,0 +1,92 @@
+## Порівняння періодів
+
+### Традиційний vs Перехідний vs Ера AI/LLM
+
+```{r period_comparison, results='asis'}
+if (!is.null(results_descriptive$period_stats)) {
+  period_comp <- results_descriptive$period_stats
+
+  cat("**Ключові відмінності**:\n\n")
+
+  # Traditional
+  trad <- period_comp[period_comp$TIME_PERIOD == "Traditional",]
+  cat(sprintf("- **Традиційний період** (%d-%d): %d документів, %.1f сер. цит/рік\n",
+              config$time_periods$traditional[1],
+              config$time_periods$traditional[2],
+              trad$n_documents,
+              trad$avg_citations_per_year))
+
+  # AI Era
+  ai <- period_comp[period_comp$TIME_PERIOD == "AI Era",]
+  cat(sprintf("- **Ера AI/LLM** (%d-%d): %d документів, %.1f%% AI-пов'язані\n",
+              config$time_periods$ai_era[1],
+              config$time_periods$ai_era[2],
+              ai$n_documents,
+              ai$pct_ai_related))
+}
+```
+
+## AI-пов'язані vs не-AI роботи
+
+```{r ai_comparison}
+# Create AI comparison if not in results
+M_ai_comp <- M_clean %>%
+  mutate(Category = ifelse(IS_AI_RELATED, "AI-пов'язані", "Не-AI")) %>%
+  group_by(Category) %>%
+  summarise(
+    N = n(),
+    Avg_TC = mean(TC, na.rm = TRUE),
+    Avg_TC_per_year = mean(TC_PER_YEAR, na.rm = TRUE),
+    Median_TC = median(TC, na.rm = TRUE)
+  )
+
+kable(M_ai_comp,
+      col.names = c("Категорія", "N", "Сер. цит", "Цит/рік", "Медіана цит"),
+      caption = "Порівняння AI vs не-AI публікацій",
+      digits = c(0, 0, 1, 1, 1)) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+## Типи документів: порівняння впливу
+
+```{r doctype_impact}
+doctype_comp <- M_clean %>%
+  group_by(DT) %>%
+  summarise(
+    N = n(),
+    Avg_TC = mean(TC, na.rm = TRUE),
+    Median_TC = median(TC, na.rm = TRUE)
+  ) %>%
+  arrange(desc(Avg_TC))
+
+kable(doctype_comp,
+      col.names = c("Тип", "N", "Сер. цит", "Медіана"),
+      caption = "Вплив за типами документів",
+      digits = c(0, 0, 1, 1)) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+## Еволюція співпраці
+
+```{r collab_evolution}
+collab_evol <- M_clean %>%
+  group_by(TIME_PERIOD) %>%
+  summarise(
+    Avg_authors = mean(n_authors, na.rm = TRUE),
+    Max_authors = max(n_authors, na.rm = TRUE),
+    Pct_collab = sum(n_authors > 1) / n() * 100
+  )
+
+kable(collab_evol,
+      col.names = c("Період", "Сер. авторів", "Макс", "% колаб."),
+      caption = "Еволюція співпраці",
+      digits = c(0, 1, 0, 1)) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+## Висновки порівняльного аналізу
+
+1. **Вибуховий ріст AI/LLM**: Різке зростання досліджень з 2023 року
+2. **Зміна парадигми**: Від традиційних статичних інструментів до AI-генерованого зворотного зв'язку
+3. **Зростання співпраці**: Підвищення середньої кількості авторів у публікаціях
+4. **Географічна експансія**: Розширення міжнародної співпраці

@@ -1,0 +1,5 @@
+"TIME_PERIOD","n_documents","n_authors","n_sources","avg_citations","avg_citations_per_year","pct_ai_related","avg_authors_per_doc","h_index"
+"Traditional",47,128,24,30.1702127659574,3.61574468085106,87.2340425531915,128,14
+"Transition",12,49,7,66.0833333333333,19.6183333333333,100,49,6
+"AI Era",43,144,22,7.62790697674419,6.09302325581395,97.6744186046512,144,7
+"Other",3,7,2,0,0,66.6666666666667,7,0

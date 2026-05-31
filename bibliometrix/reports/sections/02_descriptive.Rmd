@@ -1,0 +1,96 @@
+## Хронологічний розвиток (1998-2025)
+
+### Річна наукова продукція
+
+```{r annual_production_plot}
+knitr::include_graphics(here("output", "figures", "01_annual_production.png"))
+```
+
+**Ключові спостереження**:
+
+- **Загальний тренд**: `r nrow(M_clean)` публікацій за `r max(M_clean$PY) - min(M_clean$PY) + 1` років
+- **Пік публікацій**: `r results_descriptive$annual_production$PY[which.max(results_descriptive$annual_production$n_documents)]` рік (`r max(results_descriptive$annual_production$n_documents)` документів)
+- **Середній річний приріст** (останні 5 років): `r sprintf("%.1f%%", mean(tail(results_descriptive$annual_production$growth_rate, 5), na.rm = TRUE))`
+
+```{r annual_table}
+annual_prod <- results_descriptive$annual_production %>%
+  select(PY, n_documents, total_citations, avg_citations, cumulative) %>%
+  arrange(desc(PY)) %>%
+  head(10)
+
+colnames(annual_prod) <- c("Рік", "Документи", "Цитування", "Сер. цит.", "Кумулятивно")
+
+datatable(annual_prod,
+          caption = "Річна наукова продукція (останні 10 років)",
+          options = list(pageLength = 10, dom = 't'))
+```
+
+### Кумулятивне зростання
+
+```{r cumulative_plot}
+knitr::include_graphics(here("output", "figures", "02_cumulative_production.png"))
+```
+
+## Розподіл за періодами
+
+```{r period_stats}
+period_stats <- results_descriptive$period_stats
+
+kable(period_stats,
+      col.names = c("Період", "Документи", "%", "Цитування", "Сер.", "Медіана", "Цит/рік"),
+      digits = c(0, 0, 1, 0, 1, 1, 1),
+      caption = "Розподіл публікацій за часовими періодами") %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+**Інтерпретація**:
+
+- **Традиційний період**: Найбільша кількість цитувань (`r period_stats$total_citations[period_stats$TIME_PERIOD == "Traditional"]`), вищий середній вплив
+- **Ера AI/LLM**: Стрімке зростання публікацій у 2023-2025, але цитування ще не накопичилися
+- **Перехідний період**: Найвищий середній вплив на рік (`r sprintf("%.1f", period_stats$avg_citations_per_year[period_stats$TIME_PERIOD == "Transition"])`)
+
+## Географічний розподіл
+
+```{r country_dist}
+if (!is.null(results_descriptive$country_stats)) {
+  kable(head(results_descriptive$country_stats, 15),
+        col.names = c("Країна", "Документи", "%"),
+        digits = c(0, 0, 1),
+        caption = "Топ-15 країн за кількістю публікацій") %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+} else {
+  cat("*Дані про країни недоступні в датасеті*\n")
+}
+```
+
+## Типи документів
+
+```{r doc_types}
+knitr::include_graphics(here("output", "figures", "04_document_types_pie.png"))
+```
+
+```{r doc_type_table}
+doc_types <- results_descriptive$doc_type_stats
+
+kable(doc_types,
+      col.names = c("Тип документу", "Кількість", "%", "Цитування", "Сер. цит."),
+      digits = c(0, 0, 1, 0, 1),
+      caption = "Розподіл за типами документів") %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+**Висновок**: `r doc_types$DT[1]` домінує з `r sprintf("%.1f%%", doc_types$pct[1])` публікацій.
+
+## Співпраця
+
+```{r collab_stats}
+collab <- results_descriptive$collab_stats
+
+cat(sprintf("- **Середня кількість авторів**: %.1f\n", collab$avg_authors))
+cat(sprintf("- **Колаборативні роботи**: %d (%.1f%%)\n",
+            collab$multi_author, collab$pct_collaborative))
+cat(sprintf("- **Одноосібні роботи**: %d\n", collab$single_author))
+cat(sprintf("- **Максимум авторів**: %d\n\n", collab$max_authors))
+```
+
+Високий рівень співпраці (`r sprintf("%.0f%%", collab$pct_collaborative)`) свідчить про міждисциплінарний характер досліджень.

@@ -1,0 +1,4 @@
+"Gap_Type","Description","Period","Evidence"
+"Low Publication Activity","Years with minimal research output before AI era","1998-2012","6 years with <3 publications"
+"Pre-AI Methods Underexplored","Traditional automated assessment methods (pre-2015) deserve revisiting","1998-2014","50% non-AI methods in early period"
+"Missing Publication Years","Years with no publications in dataset","1999, 2000, 2001, 2002, 2003, 2005, 2006, 2007, 2011","9 missing years"

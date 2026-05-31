@@ -1,0 +1,9 @@
+﻿id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>
+42	"ala-mutka, kirsti m., a survey of automated assessment approaches for programming assignments, computer science education, 15, 2, pp. 83-102, (2005)"	0.9071	-0.0745	1	6	11	12
+163	"blumenstein, michael, game: a generic automated marking environment for programming assessment, 1, pp. 212-216, (2004)"	-0.5647	0.2469	2	6	20	5
+285	"douce, chris r., automatic test-based assessment of programming: a review, acm journal on educational resources in computing, 5, 3, (2005)"	1.1369	-0.0122	1	4	8	5
+331	"fernandez-aleman, jose luis, automated assessment in a programming tools course, ieee transactions on education, 54, 4, pp. 576-581, (2011)"	0.0397	0.2134	1	7	17	6
+428	"ihantola, petri, review of recent systems for automatic assessment of programming assignments, pp. 86-93, (2010)"	0.4404	0.0402	1	7	20	10
+431	"informatics in education, (2004)"	-1.0538	-0.0239	2	5	17	5
+453	"jackson, david, grading student programs using assyst, sigcse bulletin (association for computing machinery, special interest group on computer science education), 29, 1, pp. 335-339, (1997)"	-0.1956	-0.2086	2	7	27	9
+527	"luck, michael m., secure on-line submission system, software - practice and experience, 29, 8, pp. 721-740, (1999)"	-0.7101	-0.1812	2	6	24	8

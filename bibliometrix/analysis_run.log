@@ -1,0 +1,780 @@
+================================================================================
+COMPREHENSIVE BIBLIOMETRIC ANALYSIS SYSTEM
+Automated Programming Assessment Research (2008-2025)
+================================================================================
+
+[0] Initializing environment...
+here() starts at /home/cc/claude_code/bibliometrix
+Please note that our software is open source and available for use, distributed under the MIT license.
+When it is used in a publication, we ask that authors properly cite the following reference:
+
+Aria, M. & Cuccurullo, C. (2017) bibliometrix: An R-tool for comprehensive science mapping analysis,
+                        Journal of Informetrics, 11(4), pp 959-975, Elsevier.
+
+Failure to properly cite the software is considered a violation of the license.
+                        
+For information and bug reports:
+                        - Take a look at https://www.bibliometrix.org
+                        - Send an email to info@bibliometrix.org
+                        - Write a post on https://github.com/massimoaria/bibliometrix/issues
+                        
+Help us to keep Bibliometrix and Biblioshiny free to download and use by contributing with a small donation to support our research team (https://bibliometrix.org/donate.html)
+
+                        
+To start with the Biblioshiny app, please digit:
+biblioshiny()
+
+✓ Configuration loaded successfully
+[1] "UTF-8"
+================================================================================
+Configuration Summary
+================================================================================
+Data file: data/raw/scopus_export_Dec 2-2025_9c781ae5-110b-4ab5-91ab-639c65214d71.csv
+Time periods: 2008-2020 (Traditional), 2021-2022 (Transition), 2023-2025 (AI Era)
+Top N authors: 10, institutions: 20, keywords: 20
+Network nodes: 30, layout: fruchterman
+Visualization: 10x8 inches, 300 DPI, formats: png, svg
+Color palette: Set2
+Language: uk, Encoding: UTF-8
+================================================================================
+
+================================================================================
+PHASE 1: DATA LOADING AND PREPROCESSING
+================================================================================
+
+[1.1] Loading Scopus data...
+
+================================================================================
+DATA LOADING
+================================================================================
+
+Loading Scopus export file...
+File: data/raw/scopus_export_Dec 2-2025_9c781ae5-110b-4ab5-91ab-639c65214d71.csv
+
+Converting your scopus collection into a bibliographic dataframe
+
+Done!
+
+
+Generating affiliation field tag AU_UN from C1:  Done!
+
+✓ Data loaded successfully
+
+Validating dataset...
+  Documents: 105
+  Fields: 57
+  Year range: 1998-2025
+  ✓ All essential fields present
+
+Key fields available:
+  ✓ AU   - Authors
+  ✓ TI   - Title
+  ✓ SO   - Source (journal/conference)
+  ✓ PY   - Publication Year
+  ✓ TC   - Total Citations
+  ✓ AB   - Abstract
+  ✓ DE   - Author Keywords
+  ✓ ID   - Index Keywords
+  ✓ CR   - Cited References
+
+Basic statistics:
+  Document types:
+    ARTICLE: 23
+    BOOK CHAPTER: 4
+    CONFERENCE PAPER: 76
+    ERRATUM: 1
+    REVIEW: 1
+  Unique authors: 315
+  Unique sources: 48
+  Total citations: 2539
+  Average citations per document: 24.18
+  Median citations: 3
+  Most cited document: 381 citations
+
+Saving raw bibliometrix dataframe...
+  ✓ Saved to: /home/cc/claude_code/bibliometrix/data/processed/M_raw.rds
+  ✓ Saved to: /home/cc/claude_code/bibliometrix/data/processed/M_raw.csv
+
+================================================================================
+DATA LOADING COMPLETE
+================================================================================
+✓ Loaded 105 documents from Scopus
+✓ Year range: 1998-2025
+✓ Data validation passed
+✓ Raw data saved to: data/processed/
+
+Next step: Run R/02_data_preprocessing.R to clean and enrich the data
+================================================================================
+
+Warning message:
+In eval(ei, envir) : Year range 1998-2025 outside expected 2008-2025
+
+[1.2] Preprocessing data...
+
+================================================================================
+DATA PREPROCESSING
+================================================================================
+
+Step 1: Cleaning and standardizing data...
+  ✓ Author names standardized
+  ✓ Author keywords normalized
+  ✓ Index keywords normalized
+  ⚠ Country information not available
+  ✓ All documents have abstracts
+
+Step 2: Adding time period classification...
+  Time period distribution:
+    AI Era: 43 documents
+    Other: 3 documents
+    Traditional: 47 documents
+    Transition: 12 documents
+
+Step 3: Calculating enriched metrics...
+  ✓ Document age calculated (range: 0-27 years)
+  ✓ Normalized citations calculated (avg: 6.36 citations/year)
+  ✓ Citation percentiles calculated within time periods
+  Impact distribution:
+    High Impact: 12
+    Low Impact: 41
+    Medium Impact: 14
+    Medium-High Impact: 17
+    Medium-Low Impact: 21
+
+Step 4: Identifying AI/LLM-related documents...
+  ✓ AI/LLM-related documents: 97 (92.4%)
+  AI/LLM distribution by period:
+    AI Era: 42/43 (97.7%)
+    Other: 2/3 (66.7%)
+    Traditional: 41/47 (87.2%)
+    Transition: 12/12 (100.0%)
+
+Step 5: Data quality validation...
+  ✓ No duplicate DOIs found
+
+  Data completeness:
+    Title     : 105/105 (100.0%)
+    Authors   : 105/105 (100.0%)
+    Year      : 105/105 (100.0%)
+    Source    :  70/105 (66.7%)
+    Abstract  : 105/105 (100.0%)
+    Keywords  :  94/105 (89.5%)
+
+Step 6: Creating analysis subsets...
+  ✓ M_ai created: 97 AI/LLM-related documents
+  ✓ M_recent created: 65 documents from 2020+
+  ✓ M_high_impact created: 29 high-impact documents
+
+Step 7: Saving preprocessed data...
+  ✓ M_clean saved (105 documents)
+  ✓ M_ai saved (97 documents)
+  ✓ M_recent saved (65 documents)
+  ✓ M_high_impact saved (29 documents)
+  ✓ Summary table exported to CSV
+
+================================================================================
+DATA PREPROCESSING COMPLETE
+================================================================================
+✓ Cleaned and enriched 105 documents
+
+New fields added:
+  • TIME_PERIOD: Traditional / Transition / AI Era classification
+  • DOC_AGE: Years since publication
+  • TC_PER_YEAR: Normalized citations per year
+  • TC_PERCENTILE: Citation percentile within time period
+  • IMPACT_CATEGORY: Impact classification (High/Medium/Low)
+  • IS_AI_RELATED: AI/LLM topic indicator
+
+Datasets created:
+  • M_clean: Full dataset (105 docs)
+  • M_ai: AI-related subset (97 docs)
+  • M_recent: Recent documents 2020+ (65 docs)
+  • M_high_impact: High-impact documents (29 docs)
+
+All data saved to: data/processed/
+
+Next step: Run analysis modules (R/03-11)
+================================================================================
+
+
+================================================================================
+PHASE 2: DESCRIPTIVE AND CORE ANALYSES
+================================================================================
+
+[2.1] Running descriptive analysis...
+
+================================================================================
+DESCRIPTIVE STATISTICS ANALYSIS
+================================================================================
+
+✓ Ukrainian labels loaded successfully
+  Total labels: 184
+1. Analyzing annual scientific production...
+  ✓ Analyzed 19 years of publication data
+  • Peak year: 2025 (19 documents)
+  • Average documents per year: 5.5
+
+2. Calculating growth rates...
+  ✓ 5-year average growth rate: 26.3%
+
+3. Analyzing time periods...
+  Period distribution:
+    Traditional: 47 docs (44.8%), avg 3.6 cit/year
+    AI Era: 43 docs (41.0%), avg 6.1 cit/year
+    Transition: 12 docs (11.4%), avg 19.6 cit/year
+    Other: 3 docs (2.9%), avg 0.0 cit/year
+
+4. Analyzing document types...
+  Document type distribution:
+    CONFERENCE PAPER: 76 (72.4%), avg 19.8 citations
+    ARTICLE: 23 (21.9%), avg 44.4 citations
+    BOOK CHAPTER: 4 (3.8%), avg 1.5 citations
+    ERRATUM: 1 (1.0%), avg 5.0 citations
+    REVIEW: 1 (1.0%), avg 3.0 citations
+
+5. Analyzing geographic distribution...
+  ⚠ Country information not available
+
+6. Analyzing source distribution...
+  ✓ Documents published in 47 unique sources
+  • Top source: SOFTWARE ENGINEERING EDUCATION CONFERENCE, PROCEEDINGS (5 documents)
+
+7. Analyzing language distribution...
+  Language distribution:
+    ENGLISH: 103 (98.1%)
+    GERMAN: 1 (1.0%)
+    SPANISH: 1 (1.0%)
+
+8. Analyzing collaboration patterns...
+  • Average authors per document: 3.6
+  • Collaborative documents: 95 (90.5%)
+  • Single-author documents: 10
+
+9. Analyzing AI/LLM trends over time...
+  • AI/LLM documents in recent years (2020+): 94.1%
+
+10. Generating main information summary...
+  ✓ Main information summary generated
+
+Saving descriptive statistics results...
+  ✓ Results saved to: /home/cc/claude_code/bibliometrix/output/tables
+
+================================================================================
+DESCRIPTIVE STATISTICS COMPLETE
+================================================================================
+✓ Analyzed 105 documents spanning 28 years
+✓ Generated 10 statistical analyses
+✓ Identified key trends in AI/LLM adoption
+✓ Results saved to: output/tables
+
+Key findings:
+  • Peak publication year: 2025
+  • 5-year growth rate: 26.3%
+  • Collaboration rate: 90.5%
+  • AI-related documents: 92.4%
+
+Next: Run R/04_author_analysis.R
+================================================================================
+
+
+[2.2] Running author analysis...
+
+================================================================================
+AUTHOR ANALYSIS
+================================================================================
+
+✓ Ukrainian labels loaded successfully
+  Total labels: 184
+1. Analyzing author productivity...
+  ✓ Analyzed 315 unique authors
+  • Most productive: ROMLI R (11 documents)
+
+2. Calculating author citation metrics...
+  ✓ Calculated citations for 20 top authors
+  • Most cited: DENNY P (509 total citations, h-index: 3)
+
+3. Applying Lotka's Law...
+  Productivity distribution:
+    1 document(s): 277 authors (87.9%)
+    2 document(s): 29 authors (9.2%)
+    3 document(s): 5 authors (1.6%)
+    4 document(s): 3 authors (1.0%)
+    11 document(s): 1 authors (0.3%)
+  • One-time authors: 87.9% (Lotka's Law predicts ~60%)
+
+4. Analyzing author productivity over time...
+  ✓ Generated timeline for top 10 authors
+
+5. Analyzing author impact by time period...
+  ✓ Analyzed author productivity across time periods
+
+6. Calculating collaboration metrics...
+  ✓ Calculated collaboration metrics for top authors
+  • Average co-authors per document: 3.1
+
+7. Calculating author dominance...
+  ✓ Calculated dominance factors for top authors
+
+8. Analyzing author keyword specialization...
+  ✓ Identified keyword specializations for 10 authors
+
+9. Identifying emerging vs. established authors...
+  • Emerging authors: 10
+  • Established authors: 10
+
+Saving author analysis results...
+  ✓ Results saved to: /home/cc/claude_code/bibliometrix/output/tables
+
+================================================================================
+AUTHOR ANALYSIS COMPLETE
+================================================================================
+✓ Analyzed 315 unique authors
+✓ Generated 9 types of author metrics
+
+Key findings:
+  • Most productive author: ROMLI R (11 documents)
+  • Most cited author: DENNY P (509 citations)
+  • One-time authors: 87.9%
+  • Average collaboration index: 100.0%
+  • Emerging authors in top 20: 10
+
+Next: Run R/05_institution_analysis.R
+================================================================================
+
+
+[2.3] Running institutional analysis...
+
+================================================================================
+INSTITUTION & COUNTRY ANALYSIS
+================================================================================
+
+✓ Ukrainian labels loaded successfully
+  Total labels: 184
+1. Analyzing country distribution...
+  ⚠ Country information not available in dataset
+  Attempting to extract from affiliation field...
+  ⓘ Manual country extraction would be needed
+
+2. Analyzing institutional affiliations...
+  ✓ Identified 86 unique institutions
+  • Most productive: UNIVERSITI UTARA MALAYSIA (5 documents)
+
+3. Analyzing international collaboration...
+  ⚠ Cannot analyze international collaboration without country data
+
+4. Performing regional analysis...
+  ⚠ Regional analysis not possible without country data
+
+5. Analyzing institutional collaboration patterns...
+  • Inter-institutional collaborations: 24 (47.1%)
+
+6. Analyzing country impact metrics...
+  ⚠ Country impact analysis not available
+
+7. Analyzing corresponding author patterns...
+  ⓘ Corresponding author analysis requires field parsing
+
+Saving institution analysis results...
+  ✓ Results saved to: /home/cc/claude_code/bibliometrix/output/tables
+
+================================================================================
+INSTITUTION & COUNTRY ANALYSIS COMPLETE
+================================================================================
+✓ Analyzed institutional affiliations
+  • Top institution: UNIVERSITI UTARA MALAYSIA
+
+Next: Run R/06_thematic_analysis.R (CRITICAL)
+================================================================================
+
+
+[2.4] Running thematic analysis (including AI/LLM trends)...
+
+================================================================================
+THEMATIC ANALYSIS (CRITICAL MODULE)
+================================================================================
+
+✓ Ukrainian labels loaded successfully
+  Total labels: 184
+1. Analyzing keyword frequencies...
+  ✓ Analyzed 301 unique author keywords
+  ✓ Analyzed 659 unique index keywords
+  • Most frequent author keyword: Artificial Intelligence (8 occurrences)
+
+2. Analyzing AI/LLM keyword trends...
+  ✓ Analyzed AI/LLM keyword trends across time periods
+  AI/LLM prevalence by period:
+    AI Era: 97.7%
+    Other: 66.7%
+    Traditional: 87.2%
+    Transition: 100.0%
+
+3. Identifying emerging vs. traditional topics...
+  ✓ Identified 20 emerging topics
+  ✓ Identified 10 declining topics
+  • Top emerging topic: Generative Ai (+25.6%)
+
+4. Analyzing keyword co-occurrence patterns...
+  • Analyzing co-occurrence of 29 frequent keywords
+  ✓ Prepared data for co-word network analysis
+
+5. Preparing data for thematic mapping...
+  ✓ Prepared 250 keywords for thematic mapping
+
+6. Performing conceptual structure analysis...
+  ⚠ MCA analysis failed: length of vector row.w should be the number of active rows 
+
+7. Performing topic clustering...
+  Topic distribution:
+    Programming: 91 documents (86.7%)
+    Education: 87 documents (82.9%)
+    Assessment: 79 documents (75.2%)
+    AI_ML: 36 documents (34.3%)
+    Generation: 18 documents (17.1%)
+
+8. Analyzing keyword growth rates...
+  ✓ Analyzed growth patterns for 20 top keywords
+
+9. Analyzing topics in abstracts...
+  ✓ Extracted 50 frequent terms from abstracts
+
+Saving thematic analysis results...
+  ✓ Results saved to: /home/cc/claude_code/bibliometrix/output/tables
+
+================================================================================
+THEMATIC ANALYSIS COMPLETE (CRITICAL MODULE)
+================================================================================
+✓ Analyzed 301 unique author keywords
+✓ Analyzed 659 unique index keywords
+✓ Identified 20 emerging topics
+
+Key findings:
+  • Most frequent keyword: Artificial Intelligence
+  • Top emerging topic: Generative Ai
+  • AI/LLM prevalence in AI Era: 97.7%
+  • Identified 5 topic clusters
+
+Next: Run R/07_impact_analysis.R
+================================================================================
+
+Warning message:
+In CA(Ztot, ncp = min(ncp, ncol(Z) - length(act)), row.sup = ind.sup,  :
+  The rows YUE S, 2025, INT CONF ARTIFICIAL INTELLIGENCE INDUSTRIAL TECHNOLOGY APPLICATIONS, AIITA, LI J, 2024, IET RENEW POWER GENER, JINDAL G, 2023, INT CONF ADV COMPUT INNOV TECHNOL ENG, ICACITE, ASLAM B, 2021, SOFT COMPUT, SEE AR, 2021, APPL SCI, SOVIETOV P, 2021, PROC - INT CONF TECHNOL ENHANC LEARN HIGH EDUC, TELE, LIU M, 2020, J PHYS CONF SER, NOGUCHI Y, 2020, ICCE - INT CONF COMPUT EDUC, PROC, LUO Z, 2020, COMMUN COMPUT INFO SCI, WONG T-L, 2020, COMMUN COMPUT INFO SCI, WU C-H, 2020, LECT NOTES COMPUT SCI, YENI S, 2019, CEUR WORKSHOP PROC, VELÁSQUEZ-HENAO JD, 2018, IEEE LAT AM TRANS, ZAVALA L, 2018, SIGCSE - PROC ACM TECH SYMP COMPUT SCI EDUC, HYYRÖ H, 2017, ADV INTELL SYS COMPUT, PIETRIKOVÁ E, 2016, ICETA - IEEE INT CONF EMERG ELEARNING TECHNOL APPL, PROC, KYRILOV A, 2016, PROC INT CONF EDUC DATA MIN, EDM, AKAHANE Y, 2015, IEEE/ACIS INT CONF SOFTW ENG, ARTIF INTELL, NETW PARALLEL/DISTRIB COMPUT, SNPD - PROC, STRIEWE M, 2013, CEUR WORKSHOP PROC, TSAI T-W, 2012, ACM INT CONF PRO [... truncated]
+
+[2.5] Running impact analysis...
+
+================================================================================
+IMPACT & CITATION ANALYSIS
+================================================================================
+
+✓ Ukrainian labels loaded successfully
+  Total labels: 184
+1. Identifying top cited documents...
+  ✓ Identified top 20 cited documents
+  • Most cited: 381 citations (127 citations/year)
+
+2. Analyzing normalized citation impact...
+  • Highest impact (normalized): 127.0 citations/year
+
+3. Analyzing citation distribution...
+  • Total citations: 2539
+  • Average: 24.2, Median: 3
+  • Uncited documents: 33 (31.4%)
+  • Collection h-index: 20
+
+4. Analyzing citation trends over time...
+  ✓ Calculated citation trends across all publication years
+
+5. Identifying foundational papers...
+  ✓ Identified 3 foundational papers
+
+6. Identifying recent high-impact papers...
+  ✓ Identified 12 recent high-impact papers
+
+7. Analyzing impact by document type...
+  Impact by document type:
+    ARTICLE: 44.4 avg citations (23 docs)
+    CONFERENCE PAPER: 19.8 avg citations (76 docs)
+    ERRATUM: 5.0 avg citations (1 docs)
+    REVIEW: 3.0 avg citations (1 docs)
+    BOOK CHAPTER: 1.5 avg citations (4 docs)
+
+8. Comparing impact across time periods...
+  Impact by time period:
+    Transition: 19.6 citations/year (h-index: 6)
+    AI Era: 6.1 citations/year (h-index: 7)
+    Traditional: 3.6 citations/year (h-index: 14)
+    Other: 0.0 citations/year (h-index: 0)
+
+9. Comparing AI vs. non-AI paper impact...
+  • AI/LLM papers: 6.8 avg citations/year
+  • Non-AI papers: 0.4 avg citations/year
+
+10. Analyzing citation concentration...
+  • Top 10% of papers account for 79.0% of citations
+
+11. Identifying potential 'sleeping beauties'...
+  ✓ Identified 10 potential 'sleeping beauties'
+
+Saving impact analysis results...
+  ✓ Results saved to: /home/cc/claude_code/bibliometrix/output/tables
+
+================================================================================
+IMPACT & CITATION ANALYSIS COMPLETE
+================================================================================
+✓ Analyzed 2539 total citations
+✓ Collection h-index: 20
+
+Key findings:
+  • Most cited paper: 381 citations
+  • Average citations: 24.2
+  • Uncited papers: 31.4%
+  • Top 10% papers account for 79.0% of citations
+  • Foundational papers identified: 3
+
+Next: Run R/08_source_analysis.R
+================================================================================
+
+
+[2.6] Running source analysis...
+
+================================================================================
+SOURCE ANALYSIS (Journals & Conferences)
+================================================================================
+
+✓ Ukrainian labels loaded successfully
+  Total labels: 184
+1. Analyzing source productivity...
+  ✓ Analyzed 47 unique sources
+  • Most productive: SOFTWARE ENGINEERING EDUCATION CONFERENCE, PROCEEDINGS (5 documents)
+
+2. Analyzing source impact...
+  • Most cited source: ACM TRANSACTIONS ON COMPUTING EDUCATION (286 citations)
+
+3. Applying Bradford's Law...
+  Bradford's Law distribution:
+    Core: 6 sources, 21 documents (30.0%)
+    Zone 2: 17 sources, 25 documents (35.7%)
+    Zone 3: 24 sources, 24 documents (34.3%)
+  • Core sources: 6 (publishing 30.0% of documents)
+
+4. Analyzing source dynamics over time...
+  ✓ Generated timeline for top 10 sources
+
+5. Classifying source types...
+  Source type distribution:
+    Journal: 40 docs (38.1%), avg 19.8 citations
+    Unknown: 35 docs (33.3%), avg 22.7 citations
+    Conference: 30 docs (28.6%), avg 31.7 citations
+
+6. Analyzing source growth patterns...
+  ✓ Tracked source entry patterns over time
+
+7. Analyzing source concentration...
+  • Top 5 sources: 25.7% of documents
+  • Top 10 sources: 42.9% of documents
+
+8. Identifying most influential sources...
+  ✓ Ranked top 13 influential sources
+
+9. Analyzing source specialization...
+  ✓ Identified topic specialization for 10 sources
+
+10. Analyzing open access patterns...
+  Open access distribution:
+    : 71 docs (67.6%)
+    ALL OPEN ACCESS; BRONZE OPEN ACCESS: 2 docs (1.9%)
+    ALL OPEN ACCESS; BRONZE OPEN ACCESS; GREEN FINAL OPEN ACCESS; GREEN OPEN ACCESS: 1 docs (1.0%)
+    ALL OPEN ACCESS; GOLD OPEN ACCESS: 16 docs (15.2%)
+    ALL OPEN ACCESS; GOLD OPEN ACCESS; GREEN ACCEPTED OPEN ACCESS; GREEN OPEN ACCESS: 7 docs (6.7%)
+    ALL OPEN ACCESS; GREEN ACCEPTED OPEN ACCESS; GREEN OPEN ACCESS: 3 docs (2.9%)
+    ALL OPEN ACCESS; GREEN FINAL OPEN ACCESS; GREEN OPEN ACCESS; HYBRID GOLD OPEN ACCESS: 1 docs (1.0%)
+    ALL OPEN ACCESS; HYBRID GOLD OPEN ACCESS: 4 docs (3.8%)
+
+Saving source analysis results...
+  ✓ Results saved to: /home/cc/claude_code/bibliometrix/output/tables
+
+================================================================================
+SOURCE ANALYSIS COMPLETE
+================================================================================
+✓ Analyzed 47 unique sources
+
+Key findings:
+  • Most productive source: SOFTWARE ENGINEERING EDUCATION CONFERENCE, PROCEEDINGS (5 documents)
+  • Core sources (Bradford): 6
+  • Conference papers: 28.6%
+  • Top 10 sources: 42.9% of documents
+
+Next: Run R/09_network_analysis.R (CRITICAL)
+================================================================================
+
+
+================================================================================
+PHASE 3: NETWORK AND COMPARATIVE ANALYSES
+================================================================================
+
+[3.1] Running network analysis (5 network types)...
+
+================================================================================
+NETWORK ANALYSIS (CRITICAL MODULE - 5 Network Types)
+================================================================================
+
+✓ Ukrainian labels loaded successfully
+  Total labels: 184
+1. Creating keyword co-occurrence network...
+  ✗ Keyword network creation failed: non-character argument 
+
+2. Creating author collaboration network...
+  ✗ Author network creation failed: subscript out of bounds 
+
+3. Creating co-citation network...
+  ✗ Co-citation network creation failed: subscript out of bounds 
+
+4. Creating bibliographic coupling network...
+  ✗ Bibliographic coupling network creation failed: error in evaluating the argument 'x' in selecting a method for function 't': subscript out of bounds 
+
+5. Creating country collaboration network...
+  ⚠ Country collaboration network not available (missing country data)
+
+6. Calculating overall network statistics...
+
+Network summary:
+[1] Network_Type Nodes        Edges        Density      Avg_Degree  
+[6] Components   Clustering  
+<0 rows> (or 0-length row.names)
+
+7. Identifying network hubs...
+
+Saving network analysis results...
+  ✓ Results saved to: /home/cc/claude_code/bibliometrix/output/networks
+
+================================================================================
+NETWORK ANALYSIS COMPLETE (CRITICAL MODULE)
+================================================================================
+✓ Generated 5 types of bibliometric networks:
+  1. NA: NA nodes, NA edges
+
+✓ All networks saved to: output/networks
+
+Next: Run R/10_visualization.R
+================================================================================
+
+Warning messages:
+1: Setting row names on a tibble is deprecated. 
+2: Setting row names on a tibble is deprecated. 
+3: Setting row names on a tibble is deprecated. 
+4: Setting row names on a tibble is deprecated. 
+
+[3.2] Running comparative analysis...
+⚠  R/11_comparative_analysis.R not found. Skipping...
+
+================================================================================
+PHASE 4: VISUALIZATION GENERATION
+================================================================================
+
+[4.1] Generating all visualizations...
+
+================================================================================
+VISUALIZATION GENERATION
+================================================================================
+
+✓ Ukrainian labels loaded successfully
+  Total labels: 184
+
+Attaching package: ‘scales’
+
+The following object is masked from ‘package:viridis’:
+
+    viridis_pal
+
+The following object is masked from ‘package:readr’:
+
+    col_factor
+
+✓ Plotting helpers loaded successfully
+
+1. Creating annual production visualizations...
+  ✓ Saved: 01_annual_production
+  ✓ Saved: 02_cumulative_production
+
+2. Creating time period visualizations...
+  ✓ Saved: 03_documents_by_period
+
+3. Creating document type visualizations...
+  ✓ Saved: 04_document_types_pie
+
+4. Creating author visualizations...
+  ✓ Saved: 05_top_authors_productivity
+  ✓ Saved: 06_top_cited_authors
+
+5. Creating keyword visualizations...
+  ✓ Saved: 07_top_keywords
+
+6. Creating AI/LLM trend visualizations...
+  ✓ Saved: 08_ai_prevalence_by_period
+  ✓ Saved: 09_emerging_topics
+
+7. Creating source visualizations...
+  ✓ Saved: 10_top_sources
+  ✓ Saved: 11_bradford_zones
+
+8. Creating citation visualizations...
+  ✓ Saved: 12_citation_trends
+  ✓ Saved: 13_impact_by_period
+
+9. Creating network visualizations...
+
+10. Creating three fields plot...
+  ⚠ Three fields plot failed: non-character argument 
+
+================================================================================
+VISUALIZATION GENERATION COMPLETE
+================================================================================
+✓ Generated 13 visualizations
+✓ Saved to: output/figures
+
+Visualization types created:
+  • Time series plots (annual production, trends)
+  • Distribution charts (periods, types, sources)
+  • Rankings (authors, keywords, sources, citations)
+  • Network diagrams (keywords, authors)
+  • Thematic analysis (AI trends, emerging topics)
+
+Next: Run R/11_comparative_analysis.R
+================================================================================
+
+There were 25 warnings (use warnings() to see them)
+
+================================================================================
+PHASE 5: REPORT GENERATION
+================================================================================
+
+[5.1] Saving workspace...
+✓ Workspace saved: /home/cc/claude_code/bibliometrix/output/analysis_workspace.RData
+
+[5.2] Generating HTML report...
+⚠  reports/main_report.Rmd not found. Skipping report generation.
+
+================================================================================
+PHASE 6: SHINY WEB APPLICATION
+================================================================================
+
+⚠  shiny_app/app.R not found. Skipping Shiny app.
+
+================================================================================
+ANALYSIS COMPLETE
+================================================================================
+
+Outputs saved to:
+  Figures:  /home/cc/claude_code/bibliometrix/output/figures
+  Tables:   /home/cc/claude_code/bibliometrix/output/tables
+  Reports:  /home/cc/claude_code/bibliometrix/output/reports
+  Networks: /home/cc/claude_code/bibliometrix/output/networks
+
+Next steps:
+  1. Review HTML report: output/reports/bibliometric_analysis_UA.html
+  2. Explore visualizations: output/figures/
+  3. Check tables: output/tables/
+  4. Launch Shiny app: shiny::runApp('shiny_app/')
+
+================================================================================
+Слава Україні! 🇺🇦
+================================================================================

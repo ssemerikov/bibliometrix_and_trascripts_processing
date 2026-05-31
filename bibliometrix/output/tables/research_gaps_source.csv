@@ -1,0 +1,5 @@
+"Gap_Type","Source","Description","Evidence"
+"Source Declining","ACM INTERNATIONAL CONFERENCE PROCEEDING SERIES","Venue active in traditional period but not in AI era","2 traditional pubs, 0 AI era"
+"Source Declining","ACM SIGPLAN NOTICES","Venue active in traditional period but not in AI era","1 traditional pubs, 0 AI era"
+"Source Declining","ADVANCED SCIENCE LETTERS","Venue active in traditional period but not in AI era","1 traditional pubs, 0 AI era"
+"Publication Type Imbalance","Conferences","Heavy bias toward conferences publications","72% conferences vs 22% journals"

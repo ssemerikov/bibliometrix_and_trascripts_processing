@@ -1,0 +1,31 @@
+## Провідні університети та дослідницькі центри
+
+```{r top_institutions}
+if (!is.null(results_institution$top_institutions)) {
+  top_inst <- results_institution$top_institutions
+
+  datatable(top_inst,
+            caption = "Топ-20 установ за кількістю публікацій",
+            options = list(pageLength = 20, dom = 'tp'),
+            rownames = FALSE)
+} else {
+  cat("*Дані про установи недоступні*\n")
+}
+```
+
+## Міжнародна співпраця
+
+```{r country_analysis}
+if (!is.null(results_institution$country_stats)) {
+  countries <- results_institution$country_stats
+
+  kable(head(countries, 15),
+        caption = "Країни з найбільшою кількістю публікацій",
+        digits = 1) %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+## Регіональний розподіл
+
+**Географічна концентрація досліджень**: Дослідження переважно зосереджені в університетах Північної Америки, Європи та Азії.

@@ -1,0 +1,15 @@
+﻿id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Documents>	weight<Citations>	weight<Norm. citations>	score<Avg. pub. year>	score<Avg. citations>	score<Avg. norm. citations>
+1	"aalto university, espoo, uusimaa, finland"	-0.1769	0.4132	2	8	33	2	399	6.7277	2023	199.5	3.3638
+2	"abilene christian university, abilene, tx, united states"	-0.2037	0.4667	2	2	24	2	124	11.0366	2024	62	5.5183
+8	"college of arts and sciences, universiti utara malaysia, sintok, kedah, malaysia"	0.6045	-0.0945	1	10	109	2	64	2.5278	2012.5	32	1.2639
+28	"department of computer science, city university of hong kong, hong kong, hong kong"	0.7928	-0.0584	1	5	8	3	23	2.2092	2017	7.6667	0.7364
+57	"faculty of computer systems and software engineering, universiti malaysia pahang al-sultan abdullah, pekan, pahang, malaysia"	0.9745	-0.2333	1	8	198	3	26	2.8135	2014.3333	8.6667	0.9378
+58	"faculty of computing, universiti teknologi malaysia, johor bahru, johor, malaysia"	0.9977	-0.1672	1	8	198	3	26	2.8135	2014.3333	8.6667	0.9378
+86	"institute of computer science, tartu ülikool, tartu, tartumaa, estonia"	0.2644	0.0389	1	10	37	2	3	0.0404	2023	1.5	0.0202
+105	"microsoft research, redmond, wa, united states"	-1.5021	-0.2757	4	4	46	2	361	3	2013	180.5	1.5
+106	"mit computer science & artificial intelligence laboratory, cambridge, ma, united states"	-1.4999	-0.2854	4	4	46	2	361	3	2013	180.5	1.5
+114	"open universiteit, heerlen, limburg, netherlands"	-0.2956	-0.0331	3	11	72	2	412	7.5112	2017	206	3.7556
+125	"school of computing, universiti utara malaysia, sintok, kedah, malaysia"	0.8068	-0.1573	1	10	245	7	30	4.5528	2018.5714	4.2857	0.6504
+145	"the university of auckland, auckland, auk, new zealand"	-0.1822	0.3957	2	8	40	5	509	16.5182	2024	101.8	3.3036
+153	"universiteit utrecht, utrecht, netherlands"	-0.2741	-0.0093	3	11	72	2	412	7.5112	2017	206	3.7556
+171	"windesheim university of applied sciences, zwolle, netherlands"	-0.3063	-0.0002	3	11	72	2	412	7.5112	2017	206	3.7556

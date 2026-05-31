@@ -1,0 +1,57 @@
+## Ключові конференції та журнали
+
+```{r top_sources_plot}
+knitr::include_graphics(here("output", "figures", "10_top_sources.png"))
+```
+
+```{r top_sources}
+top_sources <- results_source$top_sources %>%
+  head(20)
+
+datatable(top_sources,
+          caption = "Топ-20 джерел публікацій",
+          options = list(pageLength = 20, dom = 'tp'),
+          rownames = FALSE)
+```
+
+## Закон Бредфорда
+
+```{r bradford_plot}
+knitr::include_graphics(here("output", "figures", "11_bradford_zones.png"))
+```
+
+```{r bradford_zones}
+bradford <- results_source$bradford_zones
+
+kable(bradford,
+      caption = "Розподіл за зонами Бредфорда",
+      digits = 0) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+**Інтерпретація**: Закон Бредфорда показує, що невелика кількість джерел (Core зона) публікує значну частину робіт.
+
+## Типи джерел
+
+```{r source_types}
+if (!is.null(results_source$source_types)) {
+  src_types <- results_source$source_types
+
+  kable(src_types,
+        caption = "Розподіл за типами джерел",
+        digits = 1) %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+## Найвпливовіші джерела
+
+```{r influential_sources}
+influential <- results_source$influential_sources %>%
+  head(15)
+
+kable(influential,
+      caption = "Топ-15 впливових джерел",
+      digits = 3) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```

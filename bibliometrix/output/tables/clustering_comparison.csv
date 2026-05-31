@@ -1,0 +1,4 @@
+"Method","N_Clusters","Modularity"
+"Louvain",7,0.282391000352226
+"Walktrap",1,0.208954706485721
+"Edge Betweenness",22,0.253385608016635

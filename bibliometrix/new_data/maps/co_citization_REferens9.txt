@@ -1,0 +1,4 @@
+﻿id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>
+42	"ala-mutka, kirsti m., a survey of automated assessment approaches for programming assignments, computer science education, 15, 2, pp. 83-102, (2005)"	-0.5757	-0.2416	1	2	5	12
+428	"ihantola, petri, review of recent systems for automatic assessment of programming assignments, pp. 86-93, (2010)"	0.5777	-0.2391	1	2	5	10
+453	"jackson, david, grading student programs using assyst, sigcse bulletin (association for computing machinery, special interest group on computer science education), 29, 1, pp. 335-339, (1997)"	-0.002	0.4807	1	2	6	9

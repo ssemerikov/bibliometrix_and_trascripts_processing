@@ -1,0 +1,24 @@
+[info] Provider: openrouter; model: openai/gpt-oss-20b:free
+[info] Output:   /home/cc/MEGA/Documents/Diplomny/2026/Оксанич/materials/qualifying_work/service/data/coding/coding_round1_openrouter_openai_gpt-oss-20b_free.json
+[info] Meta:     /home/cc/MEGA/Documents/Diplomny/2026/Оксанич/materials/qualifying_work/service/data/coding/coding_round1_meta_openrouter_openai_gpt-oss-20b_free.json
+[info] Informants: T1, T2, T3, T4, T5, T6, T7
+[run]  T1...
+[error] T1: ValueError: Model 'openai/gpt-oss-20b:free' returned non-JSON output for 'T1': Unterminated string starting at at pos 4334
+[run]  T2...
+[error] T2: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+[run]  T3...
+       22 codes (60214 ms, 5680 tokens)
+[run]  T4...
+[error] T4: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+[run]  T5...
+[error] T5: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+[run]  T6...
+[error] T6: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+[run]  T7...
+[error] T7: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+[done] Wrote 1 coding result(s)

@@ -1,0 +1,14 @@
+﻿id	label	x	y	cluster	weight<Links>	weight<Documents>	weight<Citations>	weight<Norm. citations>	score<Avg. pub. year>	score<Avg. citations>	score<Avg. norm. citations>
+1	acm international conference proceeding series	-0.6962	-0.4179	1	0	2	23	1.5333	2015.5	11.5	0.7667
+3	acm transactions on computing education	-0.2794	-0.7711	2	0	2	286	3.4985	2021.5	143	1.7492
+5	advances in intelligent systems and computing	-0.2011	-0.2975	3	0	2	4	0.1274	2016.5	2	0.0637
+8	"annual conference on innovation and technology in computer science education, iticse"	0.3057	0.726	4	0	4	214	8.404	2018.75	53.5	2.101
+13	ceur workshop proceedings	0.345	-0.0159	5	0	3	2	0.0753	2018.3333	0.6667	0.0251
+14	communications in computer and information science	-0.7852	0.0477	6	0	3	2	1.0526	2021.6667	0.6667	0.3509
+23	"international conference on computer supported education, csedu - proceedings"	-0.6404	0.5015	7	0	3	2	3.889	2024.6667	0.6667	1.2963
+26	"international journal on advanced science, engineering and information technology"	0.6655	0.4429	8	0	2	8	2.7907	2021.5	4	1.3953
+33	lecture notes in computer science	-0.1795	0.7998	9	0	3	18	2.4708	2010.6667	6	0.8236
+34	lecture notes in networks and systems	-0.1709	0.3185	10	0	2	1	0.089	2024.5	0.5	0.0445
+35	lecture notes on data engineering and communications technologies	0.2136	-0.7589	11	0	3	2	0.0245	2021.3333	0.6667	0.0082
+36	openaccess series in informatics	0.6033	-0.5216	12	0	2	9	0.5852	2023.5	4.5	0.2926
+46	"software engineering education conference, proceedings"	0.8198	-0.0536	13	0	5	36	2.053	2024	7.2	0.4106

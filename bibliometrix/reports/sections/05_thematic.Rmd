@@ -1,0 +1,89 @@
+## Ключові слова
+
+### Найчастіші ключові слова
+
+```{r top_keywords_plot}
+knitr::include_graphics(here("output", "figures", "07_top_keywords.png"))
+```
+
+```{r keyword_frequency}
+author_kw <- results_thematic$author_keywords_frequency %>%
+  head(20)
+
+index_kw <- results_thematic$index_keywords_frequency %>%
+  head(20)
+
+datatable(author_kw,
+          caption = "Топ-20 авторських ключових слів",
+          options = list(pageLength = 20, dom = 'tp'),
+          rownames = FALSE)
+```
+
+## Роль AI/LLM у автоматизованій оцінці програмування
+
+### Поширеність AI/LLM за періодами
+
+```{r ai_prevalence_plot}
+knitr::include_graphics(here("output", "figures", "08_ai_prevalence_by_period.png"))
+```
+
+```{r ai_prevalence_table}
+ai_prev <- results_thematic$ai_prevalence_by_period
+
+kable(ai_prev,
+      col.names = c("Період", "Всього", "AI/LLM", "% AI"),
+      digits = c(0, 0, 0, 1),
+      caption = "Поширеність AI/LLM тематики") %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+**Ключовий тренд**: `r sprintf("%.1f%%", tail(ai_prev$pct_ai, 1))` публікацій в ері AI/LLM пов'язані з штучним інтелектом.
+
+## Перспективні vs традиційні теми
+
+```{r emerging_topics_plot}
+knitr::include_graphics(here("output", "figures", "09_emerging_topics.png"))
+```
+
+```{r emerging_table}
+emerging <- results_thematic$emerging_topics %>%
+  filter(Category == "Emerging") %>%
+  arrange(desc(Growth)) %>%
+  head(10)
+
+kable(emerging,
+      caption = "Топ-10 перспективних тем (2023-2025)",
+      digits = 1) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+**Найбільш перспективні напрямки**:
+
+```{r emerging_list, results='asis'}
+for (i in 1:min(5, nrow(emerging))) {
+  cat(sprintf("- **%s**: +%.1f%% приріст\n",
+              emerging$Keyword[i], emerging$Growth[i]))
+}
+```
+
+## Тематичні кластери
+
+```{r topic_clusters}
+if (!is.null(results_thematic$topic_clusters)) {
+  clusters <- results_thematic$topic_clusters
+
+  kable(clusters,
+        caption = "Основні тематичні кластери",
+        digits = 1) %>%
+    kable_styling(bootstrap_options = c("striped", "hover"))
+}
+```
+
+## Тематична еволюція
+
+**Основні зміни 2008→2025**:
+
+1. **ChatGPT та LLM** (2023-2025): Вибуховий ріст досліджень генеративного AI
+2. **Автоматизована оцінка** (усі періоди): Стабільна core тема
+3. **Зворотний зв'язок** (feedback): Еволюція від статичного до AI-генерованого
+4. **Освіта програмування**: Зміщення фокусу на AI-асистовану

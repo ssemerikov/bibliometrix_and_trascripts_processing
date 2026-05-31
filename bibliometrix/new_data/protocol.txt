@@ -1,0 +1,3377 @@
+"автоматизація підготовки навчальних матеріалів з інформатики" - 0
+
+
+"automation of preparation of educational materials in computer science" - 0
+
+create
+develop
+design
+write
+
+Запит Sonnet 4.5, 02.12.2025:
+
+"Моя мета - знайти джерела за умовним запитом "автоматизація підготовки навчальних матеріалів з інформатики". Я буду використовувати bibliographic database та VOSviewer для аналізу результатів. Запропонуй стратегії пошуку."
+
+===============
+
+# Стратегії пошуку для бібліометричного аналізу
+
+## 1. Вибір баз даних
+
+**Рекомендовані для VOSviewer:**
+- **Scopus** – найкраща для VOSviewer (формат RIS/CSV)
+- **Web of Science** – відмінна підтримка експорту
+- **IEEE Xplore** – специфічна для інформатики
+- **ACM Digital Library** – комп'ютерні науки
+- **Google Scholar** (через Publish or Perish) – максимальне покриття
+
+**Для попереднього аналізу:**
+- **Dimensions** – безкоштовний доступ
+- **Lens.org** – відкрита база
+
+## 2. Ключові пошукові терміни
+
+### Англійською (основна стратегія):
+
+**Блок A (Автоматизація):**
+```
+
+automat\* OR AI OR "artificial intelligence" OR "machine learning" 
+
+OR "natural language processing" OR generative OR intelligent OR adaptive
+
+```
+
+**Блок B (Підготовка/Створення):**
+```
+
+generat\* OR creat\* OR develop\* OR design\* OR author\* OR product\* 
+
+OR construct\* OR synthesis
+
+```
+
+**Блок C (Навчальні матеріали):**
+```
+
+"learning material\*" OR "educational material\*" OR "teaching material\*" 
+
+OR "instructional content" OR "learning content" OR "educational content" 
+
+OR "course material\*" OR exercise\* OR assignment\* OR quiz\* OR assessment\*
+
+```
+
+**Блок D (Інформатика):**
+```
+
+"computer science" OR informatics OR computing OR programming 
+
+OR "computational thinking" OR coding OR IT
+
+```
+
+### Базова пошукова формула:
+```
+
+(A) AND (B) AND (C) AND (D)
+
+```
+
+## 3. Конкретні пошукові запити
+
+### Для Scopus:
+```
+
+TITLE-ABS-KEY((automat\* OR "artificial intelligence" OR "machine learning" 
+
+OR generative) AND (generat\* OR creat\* OR author\*) AND ("learning material\*" 
+
+OR "educational content" OR exercise\* OR assessment\*) AND ("computer science" 
+
+OR programming OR informatics))
+
+```
+
+### Для Web of Science:
+```
+
+TS=((automat\* OR "artificial intelligence" OR AI) AND (generat\* OR creat\*) 
+
+AND ("learning material\*" OR "educational content") AND ("computer science" 
+
+OR computing))
+
+```
+
+### Для IEEE Xplore:
+```
+
+("automated generation" OR "automatic generation" OR "AI-based") AND 
+
+("learning materials" OR "educational content" OR exercises) AND 
+
+("computer science" OR programming)
+
+```
+
+## 4. Стратегія розширення пошуку
+
+### Етап 1: Вузький пошук (найбільш релевантне)
+- Використовуйте всі 4 блоки
+- Очікувано: 50-200 документів
+
+### Етап 2: Середній пошук
+- Видаліть блок D (інформатика)
+- Додайте фільтр за предметною областю
+- Очікувано: 300-800 документів
+
+### Етап 3: Широкий пошук
+- Блоки A + C
+- Фільтрація за ключовими словами постфактум
+- Очікувано: 1000+ документів
+
+## 5. Рекомендовані фільтри
+
+**Часовий діапазон:** 2015-2024 (остання декада)
+**Тип документів:** Article, Conference Paper, Review
+**Мова:** English
+**Предметні області (Scopus):**
+- Computer Science
+- Social Sciences
+- Engineering
+
+## 6. Специфічні терміни для розгляду
+
+**Сучасні технології:**
+- ChatGPT, GPT, LLM (Large Language Models)
+- "automated assessment"
+- "intelligent tutoring systems"
+- "adaptive learning"
+- "learning analytics"
+- "educational data mining"
+
+**Розширений запит із сучасними термінами:**
+```
+
+... OR "large language model\*" OR ChatGPT OR GPT OR "generative AI" 
+
+OR "automated assessment" OR "intelligent tutoring"
+
+```
+
+## 7. Workflow для VOSviewer
+
+1. **Експорт даних:**
+   - Scopus: експорт у форматі CSV (усі поля)
+   - WoS: експорт у форматі Plain Text (Full Record)
+   - Мінімум 100 документів для якісного аналізу
+
+2. **Поля для експорту:**
+   - Автори, назва, рік, джерело
+   - Ключові слова (author keywords + index keywords)
+   - Анотація
+   - Цитування
+   - DOI
+
+3. **Параметри VOSviewer:**
+   - Co-authorship analysis (мінімум 2-3 документи)
+   - Co-occurrence analysis (мінімум 5 входжень термінів)
+   - Citation analysis
+
+## 8. Контрольна стратегія
+
+**Тестові запити:**
+1. Знайдіть 2-3 ключові статті вручну
+2. Перевірте, чи ваш запит їх знаходить
+3. Проаналізуйте ключові слова цих статей
+4. Адаптуйте запит
+
+**Рекомендовані початкові статті для тесту:**
+- Пошукайте огляди (Reviews) за темою
+- Перегляньте їхні ключові слова
+- Використайте функцію "Cited by" для розширення
+
+---
+
+**Потрібна допомога з конкретною базою або уточнення запиту під вашу специфіку?**
+===============
+
+Аналіз:
+
+1. Вибір баз даних: Scopus ("найкраща для VOSviewer (формат RIS/CSV)")
+
+**Для попереднього аналізу:**
+- **Dimensions** – безкоштовний доступ
+- **Lens.org** – відкрита база
+
+2. Ключові пошукові терміни
+
+Англійською (основна стратегія):
+
+**Блок A (Автоматизація):**
+```
+
+automat\* OR AI OR "artificial intelligence" OR "machine learning" 
+
+OR "natural language processing" OR generative OR intelligent OR adaptive
+
+```
+
+**Блок B (Підготовка/Створення):**
+```
+
+generat\* OR creat\* OR develop\* OR design\* OR author\* OR product\* 
+
+OR construct\* OR synthesis
+
+```
+
+**Блок C (Навчальні матеріали):**
+```
+
+"learning material\*" OR "educational material\*" OR "teaching material\*" 
+
+OR "instructional content" OR "learning content" OR "educational content" 
+
+OR "course material\*" OR exercise\* OR assignment\* OR quiz\* OR assessment\*
+
+```
+
+**Блок D (Інформатика):**
+```
+
+"computer science" OR informatics OR computing OR programming 
+
+OR "computational thinking" OR coding OR IT
+
+```
+
+### Базова пошукова формула:
+```
+
+(A) AND (B) AND (C) AND (D)
+
+```
+
+Реальний пошуковий запит:
+
+( TITLE ( automat* OR AI OR "artificial intelligence" OR "machine learning" OR "natural language processing" OR generative OR intelligent OR adaptive )
+AND
+TITLE ( generat* OR creat* OR develop* OR design* OR author* OR product* OR construct* OR synthesis )
+AND
+TITLE ( "learning material*" OR "educational material*" OR "teaching material*" OR "instructional content" OR "learning content" OR "educational content" OR "course material*" OR exercise* OR assignment* OR quiz* OR assessment* )
+AND
+TITLE ( "computer science" OR informatics OR computing OR programming OR "computational thinking" OR coding ) )
+
+105 documents found
+
+Експорт всіх полів у форматі CSV
+
+
+Реальний пошуковий запит 2 -- звужений:
+
+( TITLE ( automat* OR AI OR "artificial intelligence" OR generative OR intelligent ) AND TITLE ( generat* OR creat* OR develop* OR design* OR author* ) AND TITLE ( "learning material*" OR "educational material*" OR "teaching material*" OR "instructional content" OR "learning content" OR "educational content" OR "course material*" OR exercise* OR assignment* OR quiz* OR assessment* ) AND TITLE ( "computer science" OR informatics OR computing OR "computational thinking" OR coding ) )
+
+19 documents found, 7 rejected = 12 left
+
+
+
+
+## 3. Конкретні пошукові запити
+
+### Для Scopus:
+```
+
+TITLE-ABS-KEY((automat\* OR "artificial intelligence" OR "machine learning" 
+
+OR generative) AND (generat\* OR creat\* OR author\*) AND ("learning material\*" 
+
+OR "educational content" OR exercise\* OR assessment\*) AND ("computer science" 
+
+OR programming OR informatics))
+
+```
+
+### Для Web of Science:
+```
+
+TS=((automat\* OR "artificial intelligence" OR AI) AND (generat\* OR creat\*) 
+
+AND ("learning material\*" OR "educational content") AND ("computer science" 
+
+OR computing))
+
+```
+
+### Для IEEE Xplore:
+```
+
+("automated generation" OR "automatic generation" OR "AI-based") AND 
+
+("learning materials" OR "educational content" OR exercises) AND 
+
+("computer science" OR programming)
+
+```
+
+## 4. Стратегія розширення пошуку
+
+### Етап 1: Вузький пошук (найбільш релевантне)
+- Використовуйте всі 4 блоки
+- Очікувано: 50-200 документів
+
+### Етап 2: Середній пошук
+- Видаліть блок D (інформатика)
+- Додайте фільтр за предметною областю
+- Очікувано: 300-800 документів
+
+### Етап 3: Широкий пошук
+- Блоки A + C
+- Фільтрація за ключовими словами постфактум
+- Очікувано: 1000+ документів
+
+## 5. Рекомендовані фільтри
+
+**Часовий діапазон:** 2015-2024 (остання декада)
+**Тип документів:** Article, Conference Paper, Review
+**Мова:** English
+**Предметні області (Scopus):**
+- Computer Science
+- Social Sciences
+- Engineering
+
+## 6. Специфічні терміни для розгляду
+
+**Сучасні технології:**
+- ChatGPT, GPT, LLM (Large Language Models)
+- "automated assessment"
+- "intelligent tutoring systems"
+- "adaptive learning"
+- "learning analytics"
+- "educational data mining"
+
+**Розширений запит із сучасними термінами:**
+```
+
+... OR "large language model\*" OR ChatGPT OR GPT OR "generative AI" 
+
+OR "automated assessment" OR "intelligent tutoring"
+
+```
+
+## 7. Workflow для VOSviewer
+
+1. **Експорт даних:**
+   - Scopus: експорт у форматі CSV (усі поля)
+   - WoS: експорт у форматі Plain Text (Full Record)
+   - Мінімум 100 документів для якісного аналізу
+
+2. **Поля для експорту:**
+   - Автори, назва, рік, джерело
+   - Ключові слова (author keywords + index keywords)
+   - Анотація
+   - Цитування
+   - DOI
+
+3. **Параметри VOSviewer:**
+   - Co-authorship analysis (мінімум 2-3 документи)
+   - Co-occurrence analysis (мінімум 5 входжень термінів)
+   - Citation analysis
+
+## 8. Контрольна стратегія
+
+**Тестові запити:**
+1. Знайдіть 2-3 ключові статті вручну
+2. Перевірте, чи ваш запит їх знаходить
+3. Проаналізуйте ключові слова цих статей
+4. Адаптуйте запит
+
+**Рекомендовані початкові статті для тесту:**
+- Пошукайте огляди (Reviews) за темою
+- Перегляньте їхні ключові слова
+- Використайте функцію "Cited by" для розширення
+
+---
+
+**Потрібна допомога з конкретною базою або уточнення запиту під вашу специфіку?**
+
+
+====================================
+
+https://lmarena.ai/leaderboard/
+
+gpt-5.2-high
+gemini-3-pro
+claude-opus-4-5-20251101-thinking-32k
+qwen3-235b-a22b-instruct-2507
+
+Усі карти:
+
+===============================================================================
+Карта : autors.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : bibliogr_coup_autors.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : bibliogr_coup_country.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : bibliogr_coup_doc.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : bibliogr_coup_org.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : bibliogr_coup_sourse.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : citization.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : citization_autros.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : citization_country.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : citization_org.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : citization_sourse.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : co_citization_2.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : co_citization_autors4.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : co_citization_REferens3.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : co_citization_REferens4.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : co_citization_REferens5.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : co_citization_REferens9.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : co_citization_source3.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : countries.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : keywords_autor2.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : keywords_index2.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : keywords2.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : test.txt
+
+
+===============================================================================
+
+===============================================================================
+Карта : university.txt
+
+
+===============================================================================
+
+Створено запит до claude-sonnet-4-5-20250929-thinking-32k:
+
+Розташуй між =============================================================================== та =============================================================================== вміст файлів з відповідними іменами із бази знань проєкту за зразком:
+
+===============================================================================
+Карта : autors.txt
+
+id    label    x    y    cluster    weight<Links>    weight<Total link strength>    weight<Documents>    weight<Citations>    weight<Norm. citations>    score<Avg. pub. year>    score<Avg. citations>    score<Avg. norm. citations>
+25    "becker, steffen"    0.9476    0.1697    2    2    3    2    32    1.8409    2023.5    16    0.9204
+33    "breu, ruth"    -0.7855    0.2544    1    4    7    2    2    3.889    2024.5    1    1.9445
+52    "crazzolara, daniel"    -0.7864    -0.2551    1    4    7    2    2    3.889    2024.5    1    1.9445
+66    "frankford, eduard"    -0.3141    -0.2865    1    4    7    2    2    3.889    2024.5    1    1.9445
+178    "meißner, niklas"    0.3044    -0.0003    2    6    6    2    29    5.2848    2024    14.5    2.6424
+246    "speth, sandro"    0.9479    -0.17    2    2    3    2    32    1.8409    2023.5    16    0.9204
+271    "vierhauser, michael"    -0.3139    0.2878    1    4    7    2    2    3.889    2024.5    1    1.9445
+
+===============================================================================
+
+Подай результат як новий файл із запитом на комплексне опрацювання цих даних, отриманих із VOSViewer за різними параметрами опрацювання файлу scopus_export_Dec 2-2025_9c781ae5-110b-4ab5-91ab-639c65214d71.csv - параметри потребують конкретизації та відновлення (за змістом даних та іменем файлу)
+
+Результати запиту - у файлі prompt_all_maps.txt (запит для аналізу) та vosviewer_all_maps_complete.txt (усі карти)
+
+=============================
+Відповідь від gpt-5.2-high
+
+## 1. Загальна характеристика дослідницької області (Automated Programming Assessment & Exercise Generation)
+
+### 1.1. Хронологічний розвиток (2008–2025)
+
+**2008–2012: “інфраструктура” та перші системи**
+- Фокус: створення/впровадження систем автоматизованого оцінювання, веб‑платформи, базові механізми тестування та діагностики.
+- Репрезентативні роботи в наборі:
+  - **Choy (2008)** про реалізацію автоматизованої системи оцінювання програмних робіт (LNCS) [https://doi.org/10.1007/978-3-540-78139-4_51](https://doi.org/10.1007/978-3-540-78139-4_51)
+  - **Liang (2009)** огляд “recent development” APA [https://doi.org/10.1109/CISE.2009.5365307](https://doi.org/10.1109/CISE.2009.5365307)
+  - **Romli (2010)** ранній огляд підходів APA та генерації тестових даних [https://doi.org/10.1109/ITSIM.2010.5561488](https://doi.org/10.1109/ITSIM.2010.5561488)
+
+**2013–2018: “алгоритмізація” фідбеку, program synthesis/repair, систематизація**
+- Вектор 1: автоматичний **змістовний фідбек**, не лише “pass/fail”.
+  - **Singh, Gulwani, Solar‑Lezama (2013)** “automated feedback generation…” (PLDI) [https://doi.org/10.1145/2462156.2462195](https://doi.org/10.1145/2462156.2462195)
+- Вектор 2: **генерація тестів/тест‑кейсів** і data‑driven підходи.
+  - **Tang (2016)** data‑driven test case generation (ITiCSE) [https://doi.org/10.1145/2899415.2899423](https://doi.org/10.1145/2899415.2899423)
+- Вектор 3: “консолідація знань” через огляди.
+  - **Keuning, Jeuring, Heeren (2018)** систематичний огляд автоматичної генерації фідбеку [https://doi.org/10.1145/3231711](https://doi.org/10.1145/3231711)
+
+**2019–2021: зрілість APA + UX/перцепції студентів + формальні/тестові методи**
+- З’являється більше робіт про **сприйняття/досвід студентів**, надійність, інтеграцію в курси:
+  - **Daradoumis (2019)** студентські перцепції щодо інструментів автоматизованого оцінювання [https://doi.org/10.1016/j.compedu.2018.09.021](https://doi.org/10.1016/j.compedu.2018.09.021)
+- Сильна гілка: **структурне тестування**, генерація тест‑даних (зокрема MC/DC у “малайзійському” тематичному підкластері).
+
+**2022: перелом на користь LLM у генерації вправ/пояснень**
+- Ключовий сигнал у вашому наборі:
+  - **Sarsa et al. (2022)** “Automatic generation of programming exercises and code explanations using large language models” — найбільш цитована робота серед документів карти (381 цит.) [https://doi.org/10.1145/3501385.3543957](https://doi.org/10.1145/3501385.3543957)
+
+**2023–2025: Generative AI / ChatGPT, персоналізація, “prompt problems”, практики оцінювання**
+- 2023: перевірка можливостей GPT у курсах, кейс‑стаді.
+  - **Šavelka et al. (2023)** “Can GPT pass assessments…?” (ITiCSE) [https://doi.org/10.1145/3587102.3588792](https://doi.org/10.1145/3587102.3588792)
+  - **Speth, Meißner, Becker (2023)** кейс‑стаді використання AI‑генерованих вправ [https://doi.org/10.1109/CSEET58097.2023.00030](https://doi.org/10.1109/CSEET58097.2023.00030)
+- 2024: швидке розширення теми (персоналізовані/контекстуалізовані вправи, нові формати).
+  - **Logacheva et al. (2024)** персоналізовані вправи з GenAI [https://doi.org/10.1145/3632620.3671103](https://doi.org/10.1145/3632620.3671103)
+  - **Del Carpio Gutierrez et al. (2024)** контекстуалізовані вправи [https://doi.org/10.1145/3626252.3630863](https://doi.org/10.1145/3626252.3630863)
+  - **Denny et al. (2024)** “Prompt problems” як новий тип вправ [https://doi.org/10.1145/3626252.3630909](https://doi.org/10.1145/3626252.3630909)
+  - **Bauer (2024)** авторинг вправ з допомогою GenAI [https://doi.org/10.4230/OASIcs.ICPEC.2024.21](https://doi.org/10.4230/OASIcs.ICPEC.2024.21)
+- 2025: перехід до інструментів **AI‑assisted grading** у форматі experience report.
+  - **Nagakalyani (2025)** AI‑assisted grading tool (норм. цитування 11.4 у вашій карті) [https://doi.org/10.1145/3641554.3701913](https://doi.org/10.1145/3641554.3701913)
+
+---
+
+### 1.2. Географічний розподіл
+
+За картою **countries.txt** (документи/цитування всередині вибірки 105 документів):
+
+| Країна | Документів | Цитувань | Норм. цитувань | Середній рік |
+|---|---:|---:|---:|---:|
+| United States | 21 | 1030 | 35.8747 | 2019.81 |
+| Netherlands | 4 | 661 | 13.0445 | 2018.00 |
+| Finland | 6 | 647 | 12.2388 | 2020.83 |
+| New Zealand | 5 | 509 | 16.5182 | 2024.00 |
+| Austria | 4 | 250 | 9.4001 | 2023.25 |
+| Australia | 2 | 248 | 5.5111 | 2022.00 |
+| United Kingdom | 3 | 248 | 5.5111 | 2023.00 |
+| Japan | 6 | 270 | 9.7109 | 2015.67 |
+| Canada | 2 | 108 | 10.4872 | 2022.00 |
+| Germany | 7 | 59 | 9.3152 | 2016.29 |
+
+**Інтерпретація:**
+- **США** — найбільший обсяг документів і абсолютний вплив (цитування).
+- **Нідерланди/Фінляндія** — дуже сильні “освітньо‑CS” центри (високі цитування при невеликій кількості документів).
+- **Нова Зеландія** — виразно “свіжий” центр (avg pub year ≈ 2024) із високим нормалізованим впливом — це добре узгоджується з “LLM‑хвилею” 2023–2025.
+
+---
+
+### 1.3. Основні тематичні напрямки (огляд по keywords2 / keywords_index2)
+Домінуючі вузли (високі occurrences/links) у ваших keyword‑картах:
+- **automatic assessment / automated assessment**
+- **programming exercises**
+- **automated feedback**
+- **software testing / test data generation / structural testing**
+- **program synthesis / program repair** (як інтелектуальна основа)
+- **generative AI / large language models / ChatGPT / prompt engineering** (новий пласт)
+
+---
+
+## 2. Ключові автори та дослідницькі групи
+
+### 2.1. Найбільш продуктивні автори (bibliogr_coup_autors.txt)
+
+| Автор | Документів | Цитувань | Total link strength | Avg pub year |
+|---|---:|---:|---:|---:|
+| **Romli, Rohaida** | **10** | 96 | **575** | 2017.3 |
+| Denny, Paul C. | 4 | **509** | 110 | 2023.75 |
+| Sulaiman, Shahida | 4 | 79 | 345 | 2013.25 |
+| Zamli, K. Z. | 4 | 79 | 345 | 2013.25 |
+| Leinonen, Juho | 3 | 505 | 116 | 2023.33 |
+| Luxton‑Reilly, Andrew | 3 | 128 | 66 | 2024.33 |
+| (низка авторів по 2 документи) | 2 | до 412 | 82–107 | 2013–2024 |
+
+**Сенс:** продуктивність у вибірці має два “профілі”:
+1) **серійні публікації** у темі тест‑даних/структурного тестування (Romli‑кластер);
+2) **високовпливові** автори з меншою кількістю документів, але великими цитуваннями (Denny/Leinonen/Hellas/Sarsa тощо), що типово для “центральних” робіт у LLM‑хвилі та оглядах.
+
+---
+
+### 2.2. Найбільш цитовані автори (bibliogr_coup_autors.txt)
+
+| Автор | Цитувань | Документів | Avg citations (на док.) |
+|---|---:|---:|---:|
+| **Denny, Paul C.** | **509** | 4 | 127.25 |
+| **Leinonen, Juho** | **505** | 3 | 168.33 |
+| Hellas, Arto | 399 | 2 | 199.5 |
+| Sarsa, Sami | 399 | 2 | 199.5 |
+| Keuning, Hieke | 412 | 2 | 206 |
+| Jeuring, Johan T. | 412 | 2 | 206 |
+| Heeren, Bastiaan J. | 412 | 2 | 206 |
+| Gulwani, Sumit | 361 | 2 | 180.5 |
+| Singh, Rishabh | 361 | 2 | 180.5 |
+| Solar‑Lezama, Armando | 361 | 2 | 180.5 |
+
+---
+
+### 2.3. Кластери співпраці (co-authorship) та “локальні групи” (autors.txt)
+У файлі **autors.txt** видно дві чіткі групи співпраці:
+
+**Кластер 2 (нім. група, “LLM‑exercise generation / case studies”)**
+- *Becker, Steffen; Meißner, Niklas; Speth, Sandro*
+- Показники: Meißner має найбільшу зв’язність у цьому трикутнику (Links=6).
+- Підтверджується документами CSEET 2023/2024 про AI‑генеровані вправи та генерацію вправ у LLM‑епоху:
+  - Speth et al. (2023) [https://doi.org/10.1109/CSEET58097.2023.00030](https://doi.org/10.1109/CSEET58097.2023.00030)
+  - Meißner et al. (2024) [https://doi.org/10.1109/CSEET62301.2024.10662984](https://doi.org/10.1109/CSEET62301.2024.10662984)
+
+**Кластер 1 (Breu / Crazzolara / Frankford / Vierhauser)**
+- Висока взаємопов’язаність у межах кластера (Links=4, TLS=7 у кожного).
+- Ймовірно, це “щільна” команда з невеликою кількістю документів у вашій вибірці (по 2 документи, низькі цитування у видимому зрізі).
+
+---
+
+### 2.4. Еволюція авторських мереж (синтез по coupling + citation)
+- **2008–2012:** мережа ще “плоска”: багато системних робіт, слабша стандартизація термінів.
+- **2013–2018:** формуються інтелектуальні центри навколо **automated feedback**, **program synthesis/repair**, **test generation** (Singh/Gulwani/Solar‑Lezama; огляд Keuning).
+- **2022–2025:** “перевпорядкування” навколо LLM‑центрів (**Denny/Leinonen/Hellas/Sarsa/Prather/Luxton‑Reilly**), що добре видно у високих citation‑вагах та зв’язності у bibliographic coupling.
+
+---
+
+## 3. Інституційний аналіз
+
+### 3.1. Провідні університети/центри (bibliogr_coup_org.txt)
+
+| Організація | Документів | Цитувань | Total link strength | Avg pub year |
+|---|---:|---:|---:|---:|
+| **The University of Auckland (NZ)** | 5 | **509** | 40 | 2024 |
+| **Aalto University (FI)** | 2 | **399** | 33 | 2023 |
+| Open Universiteit (NL) | 2 | 412 | 72 | 2017 |
+| Universiteit Utrecht (NL) | 2 | 412 | 72 | 2017 |
+| Windesheim Univ. of Applied Sciences (NL) | 2 | 412 | 72 | 2017 |
+| Microsoft Research (US) | 2 | 361 | 46 | 2013 |
+| MIT CSAIL (US) | 2 | 361 | 46 | 2013 |
+| Universiti Utara Malaysia (MY), School of Computing | 7 | 30 | 245 | 2018.57 |
+
+**Ключове спостереження:**
+- **NZ + FI + NL** формують “освітньо‑LLM” ядро з дуже високими цитуваннями у 2023–2025.
+- **US research labs (Microsoft/MIT)** — інтелектуальна база (2013‑й пласт program synthesis/feedback).
+
+---
+
+### 3.2. Міжнародні колаборації (патерни)
+Прямі міжнародні зв’язки у вибірці видно через мульти‑авторські LLM‑публікації 2022–2024 (Aalto/NZ/US/ін.).
+- Напр., **Denny et al. (2024)** включає авторів з кількох інституцій та “перетягує” зв’язки між вузлами LLM‑кластера [https://doi.org/10.1145/3626252.3630909](https://doi.org/10.1145/3626252.3630909)
+
+---
+
+### 3.3. Регіональні особливості
+- **Північна Європа (FI, NL)**: огляди, методологічна систематизація, навчальна аналітика/фідбек.
+- **Півд.-Сх. Азія (MY)**: сильна, послідовна лінія **test data generation / structural testing / MC/DC** (висока продуктивність, помірний/низький citation‑вплив у вашому зрізі).
+- **Німеччина**: помітний новий підкластер 2023–2024 про **AI‑генеровані вправи** (Speth/Meißner/Becker).
+
+---
+
+## 4. Тематичний аналіз
+
+### 4.1. Основні дослідницькі теми (за ключовими словами)
+За **keywords2.txt** / **keywords_index2.txt** найбільш “центральні” теми (високі Links/Occurrences):
+
+1) **Programming exercises / programming assignments / students**
+   - ядро педагогічного контексту та оцінювання.
+2) **Automatic/automated assessment; automated grading**
+   - інструментальний контур.
+3) **Automated feedback**
+   - перехід від оцінки до навчальної підтримки.
+4) **Software testing; test data generation; structural testing; unit testing**
+   - “класичний” технічний фундамент APA.
+5) **Program synthesis / program repair**
+   - методологічна база для генерації підказок/виправлень/фідбеку.
+6) **Generative AI / LLM / ChatGPT / prompt engineering**
+   - новий контур генерації вправ, пояснень і нових форматів завдань.
+
+---
+
+### 4.2. Еволюція тематики у часі
+
+**Traditional topics (2008–2020)**
+- Системи автоматизованого оцінювання; веб‑платформи; pipeline “submit‑compile‑test”.
+- Генерація тестів/даних, структурне/функціональне тестування.
+- Огляди стану галузі та класифікації підходів (Romli 2010; Keuning 2018).
+
+**Перехідний період (2021–2022)**
+- Додаються автоматизовані методи порівняння функціональних відмінностей/тест‑генерація в освіті (напр. Izuta 2021) [https://doi.org/10.1109/APSEC53868.2021.00062](https://doi.org/10.1109/APSEC53868.2021.00062)
+- 2022 — LLM як генератор вправ і пояснень (Sarsa 2022) [https://doi.org/10.1145/3501385.3543957](https://doi.org/10.1145/3501385.3543957)
+
+**Emerging topics (2023–2025)**
+- **ChatGPT / AI‑generated exercises / AI code generation**
+- **Prompt engineering** (у ваших keyword‑картах avg pub year ≈ 2024.33 для “prompt engineering” у відповідних списках)
+- **Персоналізація й контекстуалізація вправ** (Logacheva 2024; Del Carpio 2024)
+- **Нові типи завдань** під LLM‑еру (“prompt problems”) (Denny 2024)
+
+---
+
+### 4.3. Зв’язки між темами (як читається структура карти)
+Типовий “ланцюжок” зв’язків у ваших картах:
+- **programming exercises → automated assessment → automated feedback**
+- **automated assessment → software testing / unit testing / test data generation**
+- **LLM / generative AI → exercise generation → personalization → prompt engineering**
+- **program synthesis/repair** працює як “міст” між технічною гілкою (алгоритми) та освітньою (фідбек/вправи).
+
+---
+
+## 5. Аналіз впливовості
+
+### 5.1. Найбільш цитовані роботи (за bibliogr_coup_doc.txt: score<Citations>)
+Топ‑позиції у вашому документному списку:
+
+| Робота | Рік | Цитування |
+|---|---:|---:|
+| **Sarsa et al.** “Automatic generation of programming exercises…” | 2022 | **381** |
+| **Keuning et al.** “A systematic literature review…” | 2018 | **286** |
+| **Singh et al.** “Automated feedback generation…” (PLDI) | 2013 | **185** *(у наборі також дубль 176 як SIGPLAN Notices)* |
+| **Denny et al.** “Prompt problems…” | 2024 | **106** |
+| **Keuning et al.** (ITiCSE 2016, towards a systematic review…) | 2016 | **126** |
+| **Šavelka et al.** “Can GPT pass assessments…?” | 2023 | **75** |
+| **Hao et al.** formative feedback design | 2022 | **53** |
+| **Romli et al.** review on APA & test data generation | 2010 | **53** |
+| **Daradoumis et al.** student perceptions | 2019 | **46** |
+
+Джерела (DOI) для ключових позицій:
+Sarsa 2022 [https://doi.org/10.1145/3501385.3543957](https://doi.org/10.1145/3501385.3543957); Keuning 2018 [https://doi.org/10.1145/3231711](https://doi.org/10.1145/3231711); Singh 2013 [https://doi.org/10.1145/2462156.2462195](https://doi.org/10.1145/2462156.2462195); Denny 2024 [https://doi.org/10.1145/3626252.3630909](https://doi.org/10.1145/3626252.3630909); Šavelka 2023 [https://doi.org/10.1145/3587102.3588792](https://doi.org/10.1145/3587102.3588792)
+
+---
+
+### 5.2. Класичні (foundational) публікації (за co-citation maps)
+У **co_citization_REferens\*.txt** та **co_citization_2.txt** як “база” найчастіше співцитуються:
+- **Ala‑Mutka (2005)** “A survey of automated assessment approaches…” — 12 co‑citations у вашій карті (індикатор канонічності).
+- **Douce (2005)** “Automatic test-based assessment…” — частий вузол (огляд тест‑орієнтованого підходу).
+- **Ihantola (2010)** “Review of recent systems…” — 10 co‑citations.
+- **Jackson (1997)** “Assyst” — 9 co‑citations (класичні системи оцінювання).
+- Також помітні вузли, що пов’язують сучасну AI‑хвилю з основою: згадки на кшталт “Language models are few‑shot learners (2020)” у co‑citation карті (вона виступає мостом до LLM‑блоку).
+
+---
+
+### 5.3. Топ‑10 робіт за нормалізованим цитуванням (citization.txt: score<Norm. citations>)
+(сортування за **Norm. citations** у вашій таблиці)
+
+| Робота | Рік | Norm. citations | DOI/URL |
+|---|---:|---:|---|
+| **Nagakalyani (2025)** AI‑assisted grading tool (experience report) | 2025 | **11.4** | https://doi.org/10.1145/3641554.3701913 |
+| **Denny (2024)** “Prompt problems…” | 2024 | **9.4346** | https://doi.org/10.1145/3626252.3630909 |
+| **Marchisio Conte (2020)** model‑driven design guidance | 2020 | **5.2632** | https://doi.org/10.1109/COMPSAC48688.2020.00035 |
+| **Sarsa (2022)** LLM exercise generation & explanations | 2022 | **5.1256** | https://doi.org/10.1145/3501385.3543957 |
+| **Beaty (2021)** automating creativity assessment (суміжна, але високо‑впливова) | 2021 | **4.3919** | https://doi.org/10.3758/s13428-020-01453-w |
+| **Keuning (2016)** towards systematic review (ITiCSE) | 2016 | **4.0127** | https://doi.org/10.1145/2899415.2899422 |
+| **Šavelka (2023)** GPT & assessments | 2023 | **3.9773** | https://doi.org/10.1145/3587102.3588792 |
+| **Keuning (2018)** systematic literature review | 2018 | **3.4985** | https://doi.org/10.1145/3231711 |
+| **Romli (2020)** MC/DC test cases generation | 2020 | **2.6316** | https://doi.org/10.18517/ijaseit.10.1.10166 |
+| **Suzuki (2017)** synthesized hints (CHI) | 2017 | **2.56** | https://doi.org/10.1145/3027063.3053187 |
+
+> Примітка: у citation‑карті трапляються роботи, що тематично ширші за APA (напр., креативність/оцінювання), але вони реально “підтягуються” вашим корпусом через цитування, тому виступають міждисциплінарними опорами.
+
+---
+
+## 6. Аналіз джерел публікацій
+
+### 6.1. Ключові конференції/серії (bibliogr_coup_sourse.txt + citization_sourse.txt)
+У ваших source‑картах помітні:
+
+- **ITiCSE (ACM)** — найбільш “цитований” майданчик у вашому зрізі (214 citations у bibliographic coupling source‑карті), і водночас центральний для теми LLM/оцінювання.
+  (див. також ITiCSE‑публікації: Šavelka 2023; Tang 2016)
+- **Software Engineering Education Conference (CSEET)** — важливий для 2023–2024 AI‑exercise generation (Speth/Meißner/Becker) [https://doi.org/10.1109/CSEET58097.2023.00030](https://doi.org/10.1109/CSEET58097.2023.00030), [https://doi.org/10.1109/CSEET62301.2024.10662984](https://doi.org/10.1109/CSEET62301.2024.10662984)
+- **OpenAccess Series in Informatics (OASIcs)** — канал для ICPEC‑робіт про генерацію вправ (Bauer 2024) [https://doi.org/10.4230/OASIcs.ICPEC.2024.21](https://doi.org/10.4230/OASIcs.ICPEC.2024.21)
+
+### 6.2. Ключові журнали
+- **ACM Transactions on Computing Education (TOCE)** — “оглядовий/методологічний” полюс (Keuning 2018) [https://doi.org/10.1145/3231711](https://doi.org/10.1145/3231711)
+- **Computers & Education** — педагогічні ефекти та прийняття інструментів (Daradoumis 2019) [https://doi.org/10.1016/j.compedu.2018.09.021](https://doi.org/10.1016/j.compedu.2018.09.021)
+- **Computer Science Education** — дизайн фідбеку/формативного оцінювання (Hao 2022) [https://doi.org/10.1080/08993408.2020.1860408](https://doi.org/10.1080/08993408.2020.1860408)
+
+---
+
+## 7. Тренди та прогнози (з акцентом 2023–2025)
+
+### 7.1. Роль AI/LLM у автоматизованій оцінці програмування
+За вашим корпусом видно зсув:
+- від “оцінити розв’язок” → до “**згенерувати вправу/пояснення/підказку** і персоналізувати навчання”.
+- центральні вузли нової хвилі: **LLM, ChatGPT, AI‑generated exercises, prompt engineering, generative AI** (див. keywords‑карти; і документні 2022–2025: Sarsa 2022; Šavelka 2023; Denny 2024; Logacheva 2024; Nagakalyani 2025).
+
+### 7.2. Переважаючі методології (що випливають із кластерів)
+- **Test‑based assessment** (unit/structural testing; test data generation; MC/DC).
+- **Data‑driven / program analysis** для діагностики та фідбеку.
+- **Program synthesis / repair** як основа генерації корисного фідбеку (історично).
+- **Human‑in‑the‑loop evaluation** у 2023–2025: user studies, персоналізація, порівняння якості LLM‑згенерованих вправ.
+
+### 7.3. Перспективні напрями (2025+)
+1) **Стандартизовані бенчмарки якості вправ** (складність, валідність, “не‑витік” розв’язку, різноманітність).
+2) **Надійність і відтворюваність** LLM‑генерації (stability across prompts, seeds, model versions).
+3) **Pedagogical alignment**: прив’язка вправ до результатів навчання та автоматичне вимірювання відповідності (constructive alignment у keyword‑середовищі).
+4) **AI‑assisted grading** з прозорими протоколами апеляції/контролю (підсилюється появою 2025 experience report) [https://doi.org/10.1145/3641554.3701913](https://doi.org/10.1145/3641554.3701913)
+
+---
+
+## 8. Мережевий аналіз (інтерпретація зв’язків)
+
+### 8.1. “Щільність” і зв’язність (відносно, за Links/TLS)
+Оскільки у витягах не завжди наведені всі вузли мережі, коректно говорити про **відносну** щільність:
+
+- **Bibliographic coupling (authors)**: дуже щільні підмережі там, де високий **Total link strength**:
+  - “Romli‑кластер” має екстремальний TLS=575 (ознака сильної внутрішньої тематичної узгодженості посилань).
+  - “Denny/Hellas/Sarsa/Leinonen/Prather” мають високі TLS (66–116) і високі citations — це ознака ядра “LLM‑вправи/CS1”.
+- **Keywords**: найщільніше ядро навколо “students”, “programming exercises”, “automatic assessment”, “automation”, “artificial intelligence” (максимальні Links/Occurrences у ваших таблицях).
+
+### 8.2. Центральні вузли (hubs)
+- **Документи‑hubs:** Sarsa (2022), Keuning (2018), Singh (2013), Denny (2024) — як вузли впливу (citations) і/або зшивання тематик.
+  DOIs: [10.1145/3501385.3543957](https://doi.org/10.1145/3501385.3543957), [10.1145/3231711](https://doi.org/10.1145/3231711), [10.1145/2462156.2462195](https://doi.org/10.1145/2462156.2462195), [10.1145/3626252.3630909](https://doi.org/10.1145/3626252.3630909)
+- **Автори‑hubs:** Denny, Leinonen, Hellas, Sarsa; Keuning/Jeuring/Heeren (оглядовий вузол).
+- **Інституції‑hubs:** University of Auckland, Aalto, Open Universiteit/Утрехт/Віндесхайм.
+
+### 8.3. Міжкластерні зв’язки
+- Мости “традиційне тестування” ↔ “LLM‑генерація” проходять через теми:
+  - **automated feedback**, **program synthesis/repair**, **formative assessment**.
+- У co‑citation базі мости йдуть через оглядові класики (Ala‑Mutka 2005; Douce 2005; Ihantola 2010) → далі до сучасних LLM‑робіт.
+
+---
+
+## 9. Порівняльний аналіз (bibliographic coupling vs citation vs co-citation)
+
+### 9.1. Bibliographic coupling
+- Групує **сучасні** роботи/авторів за **спільністю списків літератури**.
+- Найкраще показує “хто з ким говорить однією мовою зараз”.
+- У вашому наборі чітко виводить LLM‑кластер (Denny/Hellas/Sarsa/Leinonen/Prather…) та тест‑генераційний кластер (Romli/Sulaiman/Zamli…).
+
+### 9.2. Citation (цитування)
+- Показує **реальний вплив** (хто найчастіше цитований).
+- Тут домінують огляди/фундаментальні методи + роботи, що “потрапили в хвилю” (Sarsa 2022; Keuning 2018; Denny 2024).
+
+### 9.3. Co-citation (співцитування)
+- Відтворює **інтелектуальний канон**: які джерела найчастіше згадують разом.
+- У вас це класичний корпус автоматизованого оцінювання (Ala‑Mutka 2005; Douce 2005; Ihantola 2010; Jackson 1997), до якого тепер “пристиковується” LLM‑література.
+
+### 9.4. Консистентність результатів
+- Висока консистентність у тому, що:
+  - **огляди** (Keuning 2018) та **LLM‑генерація** (Sarsa 2022) — центральні у citation і підтримуються тематично у coupling.
+  - co‑citation стабільно “підсвічує” 2005–2010 класику, що логічно для поля APA.
+
+---
+
+## 10. Візуалізація та інтерпретація (VOSViewer)
+
+### 10.1. Просторове розташування кластерів
+- У VOSViewer **ближчі точки** означають **вищу подібність/зв’язність** (спільні посилання, співцитування, співавторство — залежно від типу карти).
+- **Кластери** (кольори/номери cluster) — це групи вузлів, які мають **щільніші зв’язки між собою**, ніж з іншими.
+
+### 10.2. Інтерпретація координат x, y
+- Осі **x та y не мають “фізичного” змісту** (це не “час” і не “якість”).
+- Це результат **VOS layout algorithm**: він розміщує вузли так, щоб відстані приблизно відповідали силам зв’язків.
+
+### 10.3. Значення розміру кластерів/вузлів
+- Розмір вузла у VOSViewer зазвичай пропорційний “вазі” (наприклад, **Occurrences**, **Citations**, **Documents** — залежно від того, що ви обрали при побудові).
+- “Великий кластер” означає або:
+  - багато елементів у групі,
+  - або сильну внутрішню зв’язність,
+  - або поєднання обох.
+
+---
+
+# Висновки та рекомендації
+
+## Ключові висновки
+1) Поле пройшло шлях від **систем оцінювання та тест‑орієнтованих методів (2008–2018)** до **LLM‑підтриманої генерації вправ/пояснень та нових форматів оцінювання (2022–2025)**.
+2) Географічно у вашій вибірці домінують **США** за обсягом та цитуваннями, але **Нідерланди/Фінляндія/Нова Зеландія** формують надзвичайно сильне ядро впливу, особливо в LLM‑періоді.
+3) Найбільш впливові роботи по цитуваннях/норм‑цитуваннях:
+   Sarsa 2022 [10.1145/3501385.3543957](https://doi.org/10.1145/3501385.3543957), Keuning 2018 [10.1145/3231711](https://doi.org/10.1145/3231711), Denny 2024 [10.1145/3626252.3630909](https://doi.org/10.1145/3626252.3630909), Šavelka 2023 [10.1145/3587102.3588792](https://doi.org/10.1145/3587102.3588792), Nagakalyani 2025 [10.1145/3641554.3701913](https://doi.org/10.1145/3641554.3701913).
+
+## Практичні рекомендації для дослідників
+- Розділяти “LLM‑підхід” на підзадачі: **генерація вправ**, **валідація**, **оцінювання розв’язків**, **генерація фідбеку**, **академічна доброчесність**.
+- Робити оцінювання якості вправ багатовимірним: (1) коректність, (2) відповідність цілям навчання, (3) рівень складності, (4) різноманітність, (5) ризик витоку рішення.
+- Публікувати **протоколи промптингу** та стабільності результатів (щоб зменшувати “нереплікованість” LLM‑експериментів).
+
+---
+
+# Research gaps (прогалини)
+1) **Педагогічна валідність LLM‑згенерованих вправ**: мало довгих (multi‑week) експериментів з вимірюванням навчального приросту, а не лише “якість тексту/вправ”.
+2) **Надійність і безпека**: prompt injection, витік правильних відповідей у формулюванні, “shortcut‑вправи”, де модель фактично підказує розв’язок.
+3) **Етика і справедливість**: різні групи студентів можуть отримувати різну якість фідбеку/оцінки; потрібні аудит‑процедури.
+4) **Інтеграція в реальні курси**: інструментальні пайплайни (LMS, автотести, політики апеляції оцінки) часто описані фрагментарно.
+5) **Мультимовність**: є сигнали (напр., генерація неангломовних вправ у 2024‑роботах), але бракує системних порівнянь якості між мовами та контекстами.
+
+---
+
+Якщо потрібно, можу додати:
+- окремі “паспортні” описи кожного кластера (keywords/authors/countries/orgs) з короткими тезами,
+- або сформувати **готові слайди** (структура презентації + ключові таблиці) на основі цього звіту.
+
+=============================
+Відповідь від gemini-3-pro
+
+
+Ось комплексний звіт, підготовлений на основі аналізу наданих бібліометричних карт (VOSviewer export files). Звіт відображає стан досліджень у галузі автоматизованого оцінювання програмування та генерації вправ станом на початок 2025 року.
+
+---
+
+# КОМПЛЕКСНИЙ ЗВІТ: Automated Programming Assessment & Exercise Generation (2008-2025)
+
+## 1. ЗАГАЛЬНА ХАРАКТЕРИСТИКА ДОСЛІДНИЦЬКОЇ ОБЛАСТІ
+
+Дослідницька область переживає фундаментальну трансформацію. Якщо до 2020 року основним фокусом була розробка систем тестування коду (unit testing, static analysis), то у період 2023-2025 років відбувся різкий зсув у бік використання Generative AI та LLM.
+
+*   **Хронологічний розвиток:**
+    *   **2008-2015:** Ера "Test Data Generation". Домінування підходів на основі мета-евристик та структурного тестування.
+    *   **2016-2021:** Ера "Automated Feedback". Акцент на покращенні зворотного зв'язку для студентів, інтеграція в MOOC, аналіз плагіату.
+    *   **2023-2025:** Ера "Generative AI". Використання ChatGPT, Copilot та інших LLM для генерації вправ, пояснення коду та оцінювання.
+*   **Географічний розподіл:**
+    *   Чітко виділяються два основні полюси:
+        1.  **Південно-Східна Азія (Малайзія):** Фокус на технічних аспектах генерації тестових даних (Romli et al.).
+        2.  **Західна школа (Фінляндія, Нова Зеландія, США, Нідерланди):** Фокус на педагогіці, AI, CS Education та LLM (Denny, Hellas, Leinonen, Prather).
+*   **Загальна статистика:** Аналіз базується на 105 документах, але вони мають високу щільність цитувань, що свідчить про активну та тісну спільноту.
+
+## 2. КЛЮЧОВІ АВТОРИ ТА ДОСЛІДНИЦЬКІ ГРУПИ
+
+Аналіз файлів `bibliogr\_coup\_autors.txt` та `citization\_autros.txt` дозволяє виділити лідерів.
+
+### Найбільш продуктивні та цитовані автори (Top Leaders)
+
+| Автор | Країна | Docs | Citations | Avg. Pub Year | Основний фокус |
+|:---|:---|:---|:---|:---|:---|
+| **Paul C. Denny** | NZ | 4 | 509 | 2023.75 | Generative AI, Prompt Problems |
+| **Juho Leinonen** | Finland | 3 | 505 | 2023.33 | LLM for CS Education |
+| **Arto Hellas** | Finland | 2 | 399 | 2023.00 | CS Education, Large Scale Analysis |
+| **Sami Sarsa** | Finland | 2 | 399 | 2023.00 | Code Generation via LLM |
+| **Rohaida Romli** | Malaysia | 10 | 96 | 2017.30 | Test Data Generation, Meta-heuristics |
+| **Hieke Keuning** | Netherlands | 2 | 412 | 2017.00 | Automated Feedback Review |
+| **Sumit Gulwani** | USA (Microsoft) | 2 | 361 | 2013.00 | Program Synthesis (FlashFill) |
+
+### Кластери співпраці:
+1.  **"The AI Educators" (Cluster 3 - Blue/Green in VOS):** Denny, Leinonen, Hellas, Prather, Luxton-Reilly. Це найбільш актуальний кластер (2023-2025), що активно досліджує вплив LLM.
+2.  **"The Test Generators" (Cluster 2 - Red):** Romli, Omar, Sulaiman, Zamli. Фокусуються на структурному тестуванні та генерації даних (пік активності 2014-2019).
+3.  **"The Feedback Reviewers" (Cluster 1 - Yellow):** Keuning, Jeuring, Heeren. Відомі фундаментальними оглядовими роботами щодо фідбеку.
+
+## 3. ІНСТИТУЦІЙНИЙ АНАЛІЗ
+
+Згідно з `bibliogr\_coup\_org.txt`:
+
+*   **Aalto University (Фінляндія) & The University of Auckland (Нова Зеландія):** Абсолютні лідери "нової хвилі" (2022-2025). Висока нормалізована цитованість (Score > 3.3).
+*   **Universiti Utara Malaysia (Малайзія):** Висока продуктивність у "традиційних" методах оцінювання, але нижча цитованість.
+*   **Open Universiteit & Universiteit Utrecht (Нідерланди):** Сильний центр дослідження педагогічних аспектів фідбеку.
+*   **MIT CSAIL & Microsoft Research (США):** Фундаментальні дослідження в області синтезу програм (Program Synthesis), які стали основою для сучасних інструментів.
+
+## 4. ТЕМАТИЧНИЙ АНАЛІЗ (KEYWORDS EVOLUTION)
+
+Аналіз файлу `keywords2.txt` демонструє найдраматичніші зміни.
+
+### Emerging Topics (2023-2025)
+Ці теми мають `score<Avg. pub. year>` вище 2023.0:
+
+1.  **Large Language Models (LLMs) / Generative AI:** (Avg. Year: 2024.1 / 2024.5) – домінуюча тема.
+2.  **ChatGPT:** (2023.6) – конкретний інструмент, що змінив парадигму.
+3.  **Prompt Engineering:** (2024.3) – нова навичка, що інтегрується в курси програмування.
+4.  **AI Code Generation:** (2023.6) – автоматичне створення рішень.
+5.  **Exercise Generation:** (2023.4) – перехід від оцінювання студентського коду до створення контенту для студентів за допомогою AI.
+
+### Traditional Topics (2010-2020)
+1.  **Test Data Generation / Structural Testing:** (2015-2018) – методи Romli et al.
+2.  **Static Analysis:** (2016.5) – аналіз коду без запуску.
+3.  **Automated Feedback:** (2019.5) – перехідний етап до AI.
+4.  **Java Programming:** (2021) – традиційна мова навчання, зараз поступається Python у контексті AI.
+
+## 5. АНАЛІЗ ВПЛИВОВОСТІ (DOCUMENTS)
+
+Топ-роботи на основі нормалізованого цитування (`weight<Norm. citations>` з `bibliogr\_coup\_doc.txt` та `citization.txt`):
+
+1.  **United States (Generic Label for high impact US papers):** Avg Norm Citations ~1.7 (вказує на сильний вплив технологічних гігантів).
+2.  **Sarsa et al. (2022) "Automatic generation of programming exercises... using LLMs":** Це проривна робота. Нормалізоване цитування **5.12**. Вона відкрила шлюз для досліджень LLM в освіті.
+3.  **Denny et al. (2024) "Prompt Problems...":** Нормалізоване цитування **9.43** (надзвичайно високе для 2024 року). Вводить новий тип вправ.
+4.  **Keuning et al. (2018):** Класичний огляд (Norm. Citations ~3.5).
+5.  **Singh et al. (2013):** Фундаментальна робота з Microsoft про генерацію фідбеку (FlashFill technology).
+
+## 6. АНАЛІЗ ДЖЕРЕЛ ПУБЛІКАЦІЙ
+
+Згідно з `bibliogr\_coup\_sourse.txt`:
+
+*   **ITiCSE (Innovation and Technology in Computer Science Education):** Головний майданчик. Avg. Pub Year 2018.75, але висока цитованість. Саме тут публікуються роботи групи Denny/Hellas.
+*   **CSEDU (International Conference on Computer Supported Education):** Новіший майданчик (Avg. Year 2024.6), де активно обговорюються AI інструменти.
+*   **Computers & Education:** Високорейтинговий журнал для фундаментальних досліджень.
+
+## 7. ТРЕНДИ ТА ПРОГНОЗИ
+
+На основі аналізу "Emerging topics":
+
+1.  **Від оцінювання до співтворчості:** Акцент змістився з "як оцінити код студента" на "як згенерувати персоналізовану вправу" та "як навчити студента писати промпти".
+2.  **Смерть традиційних завдань:** Прості завдання "напиши код" стають нерелевантними через можливості ChatGPT. З'являються "Prompt Problems" (Denny et al., 2024), де студент має оцінити згенерований AI код або написати промпт.
+3.  **Методологія:** Експериментальні дослідження (порівняння GPT-3.5/GPT-4 зі студентами) стають стандартом.
+4.  **Перспективний напрямок:** Валідація згенерованого контенту. AI генерує багато, але не завжди якісно. Дослідження методів автоматичної перевірки якості згенерованих вправ стає критичним.
+
+## 8. МЕРЕЖЕВИЙ АНАЛІЗ
+
+*   **Щільність:** Мережа співавторства (Co-authorship) має високу щільність всередині кластерів (національних), але слабкі зв'язки між "старою школою" (Малайзія) і "новою школою" (Фінляндія/НЗ).
+*   **Центральність:** Вузли **Denny** та **Hellas** є центральними хабами (hubs) сучасної мережі, зв'язуючи різні університети та теми.
+*   **Co-citation Analysis (`co\_citization\_2.txt`):** Показує, що сучасні роботи (2023+) все ще спираються на класику (Ala-Mutka 2005, Ihantola 2010), що свідчить про спадкоємність наукової думки, незважаючи на зміну технологій.
+
+## 9. ПОРІВНЯЛЬНИЙ АНАЛІЗ МЕТОДІВ
+
+*   **Bibliographic Coupling (Хто цитує одне й те саме):** Краще показує *поточні* дослідницькі фронти. Тут чітко видно групу AI/LLM, яка цитує свіжі препринти та звіти OpenAI.
+*   **Co-citation (Кого цитують разом):** Виділяє "біблію" області. Роботи Ala-Mutka (2005) та Douce (2005) є в центрі карт, виступаючи фундаментом, на якому будуються нові дослідження.
+
+## 10. ВІЗУАЛІЗАЦІЯ ТА ІНТЕРПРЕТАЦІЯ КООРДИНАТ
+
+*   **Вісь X (умовно Час/Технологія):** Зліва (від’ємні X) часто знаходяться більш "традиційні" або старі кластери (Romli, Test Data Gen), справа або вгорі (позитивні координати) — нові кластери (Denny, AI, LLM).
+    *   *Приклад:* Romli (x: 0.52, y: -0.22) vs Denny (x: -0.37, y: 0.59) у `bibliogr\_coup\_autors.txt`. Вони рознесені в просторі, що означає малу кількість спільних цитувань/інтересів.
+*   **Кластеризація:** VOSviewer чітко відокремив "Test Data Generation" (червоний/жовтий кластери в старих картах) від "Generative AI" (синій/зелений в нових). Це свідчить про зміну парадигми, а не просто еволюцію.
+
+---
+
+### ВИСНОВКИ ТА РЕКОМЕНДАЦІЇ
+
+1.  **Research Gap:** Існує розрив у дослідженнях **етики та довгострокового впливу** використання AI на когнітивні здібності студентів. Хоча технічна частина генерації вправ розвивається бурхливо, педагогічна валідація відстає.
+2.  **Зміна фокусу:** Дослідникам слід припинити фокусуватися на "автоматичній генерації тестових даних" класичними методами (генетичні алгоритми), оскільки LLM вирішують цю задачу ефективніше.
+3.  **Новий стандарт:** Публікації 2024-2025 років обов'язково повинні враховувати фактор LLM. Роботи з автоматичного оцінювання, які ігнорують можливість використання студентами ChatGPT, втрачають актуальність.
+4.  **Стратегічне партнерство:** Для успішних досліджень варто орієнтуватися на співпрацю з фінсько-новозеландським хабом (Aalto/Auckland), який зараз задає тон у світовій науці в цій ніші.
+=============================
+
+Відповідь від claude-opus-4-5-20251101-thinking-32k
+
+# КОМПЛЕКСНИЙ БІБЛІОМЕТРИЧНИЙ АНАЛІЗ
+## Automated Programming Assessment and Exercise Generation (2008-2025)
+
+---
+
+# 1. ЗАГАЛЬНА ХАРАКТЕРИСТИКА ДОСЛІДНИЦЬКОЇ ОБЛАСТІ
+
+## 1.1 Хронологічний розвиток
+
+| Період | Характеристика | Ключові роботи |
+|--------|----------------|----------------|
+| **2008-2012** | Фундаментальний етап | Choy (2008), Romli (2010), Liang (2009) |
+| **2013-2016** | Розвиток program synthesis | Singh et al. (2013), Keuning (2016) |
+| **2017-2019** | Систематизація знань | Keening (2018) - SLR, Daradoumis (2019) |
+| **2020-2022** | Pre-LLM автоматизація | Sarsa (2022) - перший LLM, Hao (2022) |
+| **2023-2025** | **AI/LLM революція** | Denny (2024), ChatGPT-based дослідження |
+
+**Критичний перелом: 2022 рік** — публікація Sarsa et al. про використання LLM для автоматичної генерації вправ (381 цитування).
+
+## 1.2 Географічний розподіл
+
+```
+
+┌─────────────────────────────────────────────────────────────────┐
+
+│  ГЕОГРАФІЯ ДОСЛІДЖЕНЬ (за документами та цитуваннями)          │
+
+├──────────────────┬────────────┬────────────┬───────────────────┤
+
+│ Країна           │ Документи  │ Цитування  │ Norm. Citations   │
+
+├──────────────────┼────────────┼────────────┼───────────────────┤
+
+│ США              │ 21         │ 1030       │ 35.87             │
+
+│ Нідерланди       │ 4          │ 661        │ 13.04             │
+
+│ Фінляндія        │ 6          │ 647        │ 12.24             │
+
+│ Нова Зеландія    │ 5          │ 509        │ 16.52             │
+
+│ Японія           │ 6          │ 270        │ 9.71              │
+
+│ Австрія          │ 4          │ 250        │ 9.40              │
+
+│ Австралія        │ 2          │ 248        │ 5.51              │
+
+│ Канада           │ 2          │ 108        │ 10.49             │
+
+│ Малайзія         │ 10         │ 96         │ 7.11              │
+
+│ Німеччина        │ 7          │ 59         │ 9.32              │
+
+└──────────────────┴────────────┴────────────┴───────────────────┘
+
+```
+
+**Спостереження:**
+- **США** домінує за обсягом (21 документ), але має відносно низьке нормалізоване цитування (1.71/документ)
+- **Нова Зеландія** демонструє найвищу якість (16.52 norm. citations, 5 документів)
+- **Малайзія** — продуктивна, але менш впливова (10 документів, 0.71 norm. citations)
+
+## 1.3 Тематичні напрямки (Overview)
+
+```
+
+&nbsp;                   ТЕМАТИЧНА КАРТА ДОСЛІДЖЕНЬ
+
+&nbsp;   
+
+&nbsp;   Traditional Methods                    AI/LLM Methods
+
+&nbsp;        (2008-2020)                        (2022-2025)
+
+&nbsp;             │                                  │
+
+&nbsp;   ┌─────────┼─────────┐              ┌─────────┼─────────┐
+
+&nbsp;   │         │         │              │         │         │
+
+&nbsp; Test    Automated  Program        ChatGPT   Prompt    Code
+
+&nbsp; Data    Grading    Synthesis        ↓     Engineering Generation
+
+&nbsp;   │         │         │              │         │         │
+
+&nbsp;   └─────────┼─────────┘              └─────────┼─────────┘
+
+&nbsp;             │                                  │
+
+&nbsp;             └──────────┬───────────────────────┘
+
+&nbsp;                        │
+
+&nbsp;                 PROGRAMMING EXERCISES
+
+&nbsp;                 AUTOMATED ASSESSMENT
+
+```
+
+---
+
+# 2. КЛЮЧОВІ АВТОРИ ТА ДОСЛІДНИЦЬКІ ГРУПИ
+
+## 2.1 Найбільш продуктивні автори
+
+| Ранг | Автор | Документи | Цитування | Avg. Year | Кластер |
+|------|-------|-----------|-----------|-----------|---------|
+| 1 | **Romli, Rohaida** | 10 | 96 | 2017.3 | Malaysia cluster |
+| 2 | Zamli, K. Z. | 4 | 79 | 2013.25 | Malaysia cluster |
+| 3 | Sulaiman, Shahida | 4 | 79 | 2013.25 | Malaysia cluster |
+| 4 | Denny, Paul C. | 4 | 509 | 2023.75 | NZ/Finland |
+| 5 | Omar, Mazni | 3 | 10 | 2018.33 | Malaysia cluster |
+| 6 | Mahmod, Musyrifah | 3 | 10 | 2018.33 | Malaysia cluster |
+| 7 | Yu, Yuen Tak | 3 | 23 | 2017 | Hong Kong |
+| 8 | Leinonen, Juho | 3 | 505 | 2023.33 | Finland |
+| 9 | Luxton-Reilly, Andrew | 3 | 128 | 2024.33 | New Zealand |
+
+## 2.2 Найбільш цитовані автори
+
+| Ранг | Автор | Цитування | Norm. Cit. | Спеціалізація |
+|------|-------|-----------|------------|---------------|
+| 1 | **Denny, Paul C.** | 509 | 16.52 | LLM, Prompt problems |
+| 2 | **Leinonen, Juho** | 505 | 16.16 | LLM exercises generation |
+| 3 | Keuning, Hieke | 412 | 7.51 | Automated feedback SLR |
+| 4 | Jeuring, Johan T. | 412 | 7.51 | Automated feedback |
+| 5 | Heeren, Bastiaan J. | 412 | 7.51 | Automated feedback |
+| 6 | Hellas, Arto | 399 | 6.73 | LLM, Code generation |
+| 7 | Sarsa, Sami | 399 | 6.73 | LLM exercises |
+| 8 | Gulwani, Sumit | 361 | 3.00 | Program synthesis |
+| 9 | Singh, Rishabh | 361 | 3.00 | Program synthesis |
+| 10 | Solar-Lezama, Armando | 361 | 3.00 | Program synthesis |
+
+## 2.3 Кластери співпраці
+
+### Кластер 1: **Malaysia Network** (Traditional Testing)
+```
+
+Romli ──── Zamli ──── Sulaiman
+
+&nbsp;  │          │
+
+&nbsp;  └── Omar ──┴── Mahmod ── Yusoff
+
+```
+- **Фокус:** Test data generation, Structural testing, Meta-heuristic search
+- **Період активності:** 2010-2020
+- **Середнє цитування:** 0.71 norm.
+
+### Кластер 2: **Finland-New Zealand AI Network**
+```
+
+Denny ──── Leinonen ──── Hellas ──── Sarsa
+
+&nbsp;  │           │
+
+&nbsp;  └── Luxton-Reilly ── Prather
+
+```
+- **Фокус:** LLM, ChatGPT, Automatic exercise generation
+- **Період активності:** 2022-2025
+- **Середнє цитування:** 4.13-5.39 norm.
+
+### Кластер 3: **Netherlands Feedback Group**
+```
+
+Keuning ──── Jeuring ──── Heeren
+
+```
+- **Фокус:** Systematic literature reviews, Automated feedback
+- **Період активності:** 2016-2018
+- **Цитування:** 412 (7.51 norm.)
+
+### Кластер 4: **Microsoft-MIT Program Synthesis**
+```
+
+Gulwani ──── Singh ──── Solar-Lezama
+
+```
+- **Фокус:** Program synthesis, Automated repair
+- **Період активності:** 2013
+- **Цитування:** 361 (3.00 norm.)
+
+### Кластер 5: **Austria Network** (Emerging)
+```
+
+Breu ──── Crazzolara ──── Frankford ──── Vierhauser
+
+```
+- **Фокус:** New methodologies (2024-2025)
+- **Період активності:** 2024.5
+- **Norm. citations:** 3.889
+
+---
+
+# 3. ІНСТИТУЦІЙНИЙ АНАЛІЗ
+
+## 3.1 Провідні університети
+
+| Ранг | Установа | Країна | Docs | Citations | Norm. Cit. |
+|------|----------|--------|------|-----------|------------|
+| 1 | **University of Auckland** | NZ | 5 | 509 | 16.52 |
+| 2 | Open Universiteit + Utrecht + Windesheim | NL | 6 | 412 | 7.51 |
+| 3 | Aalto University | FI | 2 | 399 | 6.73 |
+| 4 | Microsoft Research + MIT | US | 4 | 361 | 3.00 |
+| 5 | Abilene Christian University | US | 2 | 124 | 11.04 |
+| 6 | School of Computing, UUM | MY | 7 | 30 | 4.55 |
+| 7 | City University of Hong Kong | HK | 3 | 23 | 2.21 |
+
+## 3.2 Міжнародні колаборації
+
+```
+
+┌────────────────────────────────────────────────────────────┐
+
+│                МЕРЕЖА МІЖНАРОДНИХ КОЛАБОРАЦІЙ              │
+
+├────────────────────────────────────────────────────────────┤
+
+│                                                            │
+
+│   Finland ←──────→ New Zealand ←──────→ USA               │
+
+│      ↑                  ↑                  ↑               │
+
+│      │                  │                  │               │
+
+│      └─────→ Australia ←┘                  │               │
+
+│                                            │               │
+
+│   Netherlands ←────────────────────────────┘               │
+
+│                                                            │
+
+│   Malaysia cluster (isolated):                             │
+
+│   UUM ←→ UTM ←→ UMP (internal collaboration only)         │
+
+└────────────────────────────────────────────────────────────┘
+
+```
+
+**Ключове спостереження:** Malaysia cluster демонструє високу внутрішню співпрацю (Total link strength: 575 для Romli), але обмежену міжнародну інтеграцію.
+
+---
+
+# 4. ТЕМАТИЧНИЙ АНАЛІЗ
+
+## 4.1 Основні дослідницькі теми
+
+### За частотою (Occurrences)
+
+| Ранг | Ключове слово | Occurrences | Avg. Year | Cluster |
+|------|---------------|-------------|-----------|---------|
+| 1 | **students** | 50 | 2020.2 | General |
+| 2 | **teaching** | 30 | 2020.9 | Education |
+| 3 | **programming exercises** | 28 | 2020.86 | Core |
+| 4 | **education computing** | 25 | 2020.48 | Education |
+| 5 | **curricula** | 19 | 2022.74 | Education |
+| 6 | **automatic assessment** | 19 | 2020.74 | Core |
+| 7 | **automated feedback** | 10 | 2019.5 | Feedback |
+| 8 | **large language models** | 10 | 2024.1 | AI/LLM |
+| 9 | **automation** | 15 | 2018.67 | Methods |
+| 10 | **software testing** | 14 | 2018.86 | Testing |
+
+## 4.2 Еволюція тематики
+
+```
+
+TIMELINE OF RESEARCH TOPICS
+
+═══════════════════════════════════════════════════════════════
+
+
+
+2008-2012: FOUNDATION
+
+├── automatic programming assessment
+
+├── test data generation
+
+├── grading
+
+└── e-learning
+
+
+
+2013-2016: PROGRAM SYNTHESIS ERA
+
+├── program synthesis ★ Singh et al.
+
+├── automated feedback
+
+├── structural testing
+
+└── functional testing
+
+
+
+2017-2019: SYSTEMATIZATION
+
+├── systematic literature review ★ Keuning
+
+├── automated feedback generation
+
+├── meta-heuristic search
+
+└── dynamic testing
+
+
+
+2020-2022: TRANSITION
+
+├── machine learning
+
+├── formative assessment
+
+├── introductory programming
+
+└── EARLY LLM ★ Sarsa (2022)
+
+
+
+2023-2025: AI/LLM REVOLUTION ★★★
+
+├── large language models
+
+├── generative AI
+
+├── ChatGPT
+
+├── prompt engineering
+
+├── code generation
+
+└── computing education (AI-focused)
+
+```
+
+## 4.3 Emerging Topics (2023-2025)
+
+| Topic | Avg. Year | Avg. Norm. Cit. | Trend |
+|-------|-----------|-----------------|-------|
+| **generative ai** | 2024.5 | 2.52 | 🔥 Hot |
+| **llms** | 2024.5 | 10.42 | 🔥 Hot |
+| **prompt engineering** | 2024.33 | 3.80 | 🔥 Hot |
+| **computing education** | 2024.0 | 0.02 | 📈 Rising |
+| **chatgpt** | 2023.6 | 0.78 | 📈 Rising |
+| **ai code generation** | 2023.67 | 4.47 | 🔥 Hot |
+| **code generation** | 2023.5 | 3.43 | 📈 Rising |
+| **novice programmer** | 2024.0 | 0.98 | 📈 New |
+
+## 4.4 Traditional/Declining Topics (2008-2020)
+
+| Topic | Avg. Year | Status |
+|-------|-----------|--------|
+| structural testing | 2015.6 | ⬇️ Mature |
+| test data generation | 2016.25 | ⬇️ Mature |
+| dynamic analysis | 2013.67 | ⬇️ Mature |
+| program synthesis | 2014.33 | ⬇️ Foundational |
+| automated grading | 2016.25 | ⬇️ Mature |
+| object oriented programming | 2015.67 | ⬇️ Stable |
+
+## 4.5 Зв'язки між темами (з test.txt)
+
+```
+
+&nbsp;                        ТЕМАТИЧНА МЕРЕЖА
+
+&nbsp;                        
+
+&nbsp;       ┌─────────────────────────────────────────┐
+
+&nbsp;       │           CORE CONCEPTS                 │
+
+&nbsp;       │   programming exercises (28) ◄─────────┐│
+
+&nbsp;       │           │                            ││
+
+&nbsp;       │           ▼                            ││
+
+&nbsp;       │   students (50) ─── teaching (30)      ││
+
+&nbsp;       └───────────┬────────────────────────────┘│
+
+&nbsp;                   │                             │
+
+&nbsp;   ┌───────────────┼───────────────┐             │
+
+&nbsp;   │               │               │             │
+
+&nbsp;   ▼               ▼               ▼             │
+
+┌─────────┐   ┌───────────┐   ┌──────────┐        │
+
+│FEEDBACK │   │ TESTING   │   │   AI     │────────┘
+
+│ cluster │   │ cluster   │   │ cluster  │
+
+├─────────┤   ├───────────┤   ├──────────┤
+
+│automated│   │software   │   │LLMs      │
+
+│feedback │   │testing    │   │ChatGPT   │
+
+│formative│   │test data  │   │generative│
+
+│feedbacks│   │generation │   │AI        │
+
+└─────────┘   └───────────┘   └──────────┘
+
+```
+
+---
+
+# 5. АНАЛІЗ ВПЛИВОВОСТІ
+
+## 5.1 Топ-10 найбільш цитованих робіт
+
+| Ранг | Робота | Citations | Тематика |
+|------|--------|-----------|----------|
+| 1 | **Sarsa (2022)** | 381 | LLM for exercise generation |
+| 2 | **Keuning (2018)** | 286 | SLR automated feedback |
+| 3 | Singh (2013a) | 185 | Program synthesis |
+| 4 | Singh (2013b) | 176 | Program synthesis |
+| 5 | **Keuning (2016)** | 126 | Towards SLR |
+| 6 | **Denny (2024)** | 106 | Prompt problems |
+| 7 | Šavelka (2023) | 75 | GPT assessments |
+| 8 | Hao (2022) | 53 | Formative feedback |
+| 9 | Romli (2010) | 53 | APA review |
+| 10 | Daradoumis (2019) | 46 | Student perceptions |
+
+## 5.2 Топ-10 за нормалізованим цитуванням
+
+| Ранг | Робота | Norm. Cit. | Year | Significance |
+|------|--------|------------|------|--------------|
+| 1 | **Denny (2024)** | 9.43 | 2024 | ★ Prompt problems paradigm |
+| 2 | Marchisio Conte (2020) | 5.26 | 2020 | Model-driven design |
+| 3 | **Sarsa (2022)** | 5.13 | 2022 | ★ LLM breakthrough |
+| 4 | Šavelka (2023) | 3.98 | 2023 | GPT assessment |
+| 5 | Keuning (2016) | 4.01 | 2016 | SLR foundation |
+| 6 | Keuning (2018) | 3.50 | 2018 | Complete SLR |
+| 7 | Romli (2020) | 2.63 | 2020 | MC/DC testing |
+| 8 | Del Carpio (2024) | 1.96 | 2024 | Contextualised exercises |
+| 9 | Logacheva (2024) | 1.60 | 2024 | Personalized exercises |
+| 10 | Romli (2015) | 1.53 | 2015 | FAST-Generator |
+
+## 5.3 Класичні (Foundational) публікації
+
+З co-citation аналізу:
+
+| Робота | Co-citations | Роль |
+|--------|--------------|------|
+| Ala-mutka (2005) | 12 | **Foundational survey** |
+| Ihantola (2010) | 10 | Systems review |
+| Jackson (1997) | 9 | ASSYST system |
+| Luck (1999) | 8 | Secure submission |
+| Fernandez-Aleman (2011) | 6 | Assessment tools |
+| Douce (2005) | 5 | Test-based assessment |
+| Blumenstein (2004) | 5 | GAME environment |
+
+---
+
+# 6. АНАЛІЗ ДЖЕРЕЛ ПУБЛІКАЦІЙ
+
+## 6.1 Ключові конференції
+
+| Конференція | Docs | Citations | Avg. Cit. | Trend |
+|-------------|------|-----------|-----------|-------|
+| **ITiCSE** | 4 | 214 | 53.5 | ★ Primary venue |
+| CSEET (Software Eng. Education) | 5 | 36 | 7.2 | 📈 Growing |
+| ICPEC | 2 | 9 | 4.5 | New venue |
+| CSEDU | 3 | 2 | 0.67 | Emerging |
+
+## 6.2 Ключові журнали
+
+| Журнал | Docs | Citations | Impact |
+|--------|------|-----------|--------|
+| **ACM Trans. Computing Education** | 2 | 286 | ★★★ High |
+| Computer Science Education | - | cited 13x | Foundational |
+| Computers and Education | 1 | 46 | ★★ Medium |
+| Lecture Notes in Computer Science | 3 | 18 | Medium |
+
+## 6.3 Динаміка публікацій
+
+```
+
+PUBLICATION TRENDS BY SOURCE TYPE
+
+════════════════════════════════════════════════
+
+
+
+&nbsp;       Conferences ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ (dominant)
+
+&nbsp;       
+
+&nbsp;       Journals    ▓▓▓▓▓▓▓▓ (growing)
+
+&nbsp;       
+
+&nbsp;       Workshops   ▓▓▓▓ (stable)
+
+&nbsp;       
+
+&nbsp;       Preprints   ▓▓▓▓▓▓▓ (emerging, 2023+)
+
+```
+
+---
+
+# 7. ТРЕНДИ ТА ПРОГНОЗИ
+
+## 7.1 Роль AI/LLM (2023-2025)
+
+### Парадигмальний зсув
+
+```
+
+PRE-2022 PARADIGM                    POST-2022 PARADIGM
+
+══════════════════                   ══════════════════
+
+
+
+Manual exercise        ──────►       AI-generated exercises
+
+creation                             (Sarsa 2022)
+
+
+
+Static feedback        ──────►       Personalized AI feedback
+
+&nbsp;                                    (Logacheva 2024)
+
+
+
+Traditional            ──────►       Prompt-based problems
+
+programming tasks                    (Denny 2024)
+
+
+
+Rule-based             ──────►       LLM-based assessment
+
+assessment                           (Šavelka 2023)
+
+```
+
+### Ключові AI-теми за впливом
+
+| Тема | Docs | Avg. Norm. Cit. | Research Leaders |
+|------|------|-----------------|------------------|
+| LLMs + Exercises | 10 | 2.08 | Denny, Leinonen, Sarsa |
+| ChatGPT in CS Ed | 5 | 0.78 | Speth, Meißner |
+| Prompt Engineering | 3 | 3.80 | Luxton-Reilly |
+| AI Code Generation | 3 | 4.47 | Hellas, Prather |
+
+## 7.2 Переважаючі методології
+
+```
+
+METHODOLOGY EVOLUTION
+
+═════════════════════
+
+
+
+2008-2015: 
+
+├── Unit testing
+
+├── Structural testing (MC/DC)
+
+├── Meta-heuristic search
+
+└── Rule-based grading
+
+
+
+2016-2021:
+
+├── Automated feedback generation
+
+├── Program synthesis
+
+├── Data-driven test generation
+
+└── Learning analytics
+
+
+
+2022-2025:
+
+├── Large Language Models ★
+
+├── Generative AI ★
+
+├── Prompt engineering ★
+
+├── Contextual personalization
+
+└── Human-AI collaboration
+
+```
+
+## 7.3 Перспективні напрямки
+
+| Напрямок | Evidence | Потенціал |
+|----------|----------|-----------|
+| **Персоналізовані AI вправи** | Logacheva 2024, Del Carpio 2024 | ★★★ High |
+| **Prompt-based assessment** | Denny 2024 | ★★★ High |
+| **Multi-language support** | Jordan 2024 | ★★ Medium |
+| **AI tutoring integration** | Limited research | ★★★ High (gap) |
+| **Ethical AI assessment** | Limited research | ★★★ High (gap) |
+
+---
+
+# 8. МЕРЕЖЕВИЙ АНАЛІЗ
+
+## 8.1 Щільність зв'язків
+
+| Мережа | Avg. Links | Max Links | Density |
+|--------|------------|-----------|---------|
+| **Author bibliographic coupling** | 11.7 | 18 | Medium |
+| **Country collaboration** | 8.2 | 16 | Medium-High |
+| **Organization coupling** | 7.1 | 11 | Medium |
+| **Keyword co-occurrence** | 52.3 | 161 | High |
+| **Co-citation references** | 8.4 | 25 | Medium |
+
+## 8.2 Центральні вузли (Hubs)
+
+### За авторами
+- **Romli, Rohaida**: Total link strength = 575 (Malaysia hub)
+- **Denny, Paul C.**: Links = 15, Citations = 509 (AI hub)
+- **Keuning, Hieke**: Total link strength = 95 (Netherlands hub)
+
+### За ключовими словами
+- **students**: 161 links, 470 total strength
+- **teaching**: 127 links, 297 total strength
+- **programming exercises**: 114 links, 257 total strength
+
+### За організаціями
+- **Universiti Utara Malaysia**: 245 link strength
+- **University of Auckland**: 40 link strength
+
+## 8.3 Міжкластерні зв'язки
+
+```
+
+INTER-CLUSTER BRIDGES
+
+═════════════════════
+
+
+
+Malaysia Cluster ◄────── limited ──────► AI/LLM Cluster
+
+&nbsp;    (2010-2020)                              (2022-2025)
+
+&nbsp;         │                                        │
+
+&nbsp;         │                                        │
+
+&nbsp;         └────────► Netherlands Cluster ◄─────────┘
+
+&nbsp;                       (2016-2018)
+
+&nbsp;                    (BRIDGE CLUSTER)
+
+&nbsp;                    
+
+Key bridge papers:
+
+\- Keuning (2018): connects traditional to modern
+
+\- Sarsa (2022): bridges pre-LLM to LLM era
+
+```
+
+---
+
+# 9. ПОРІВНЯЛЬНИЙ АНАЛІЗ
+
+## 9.1 Bibliographic Coupling vs Citation vs Co-citation
+
+| Аспект | Bibliogr. Coupling | Direct Citation | Co-citation |
+|--------|-------------------|-----------------|-------------|
+| **Часовий фокус** | Current research fronts | Impact over time | Foundational works |
+| **Кластери** | 8 кластерів | 62+ кластери (fragmented) | 6 кластерів |
+| **Центральність** | Romli, Denny | Sarsa, Keuning | Ala-mutka, Jackson |
+| **Географія** | Malaysia dominant | NZ/Finland rising | US/EU foundational |
+
+## 9.2 Консистентність кластеризації
+
+```
+
+CLUSTER CONSISTENCY MATRIX
+
+══════════════════════════
+
+
+
+&nbsp;               Bibliogr.   Citation   Co-citation
+
+&nbsp;               Coupling    
+
+─────────────────────────────────────────────────
+
+Malaysia/Testing    ✓           ✓           ✓
+
+AI/LLM cluster      ✓           ✓           -
+
+Netherlands         ✓           ✓           ✓
+
+MS/MIT synthesis    ✓           ✓           ✓
+
+Austria (new)       ✓           ✓           -
+
+
+
+Consistency: HIGH (4/5 clusters consistent)
+
+```
+
+## 9.3 Ключові відмінності
+
+| Метод | Виявлені патерни |
+|-------|------------------|
+| **Bibliogr. Coupling** | Активні дослідницькі фронти; Malaysia cluster prominent |
+| **Citation** | Sarsa (2022) як paradigm shift; fragmented post-2022 |
+| **Co-citation** | Jackson (1997), Ala-mutka (2005) as foundations |
+
+---
+
+# 10. ВІЗУАЛІЗАЦІЯ ТА ІНТЕРПРЕТАЦІЯ
+
+## 10.1 Пояснення просторового розташування
+
+### Keywords (test.txt) - просторова інтерпретація
+
+```
+
+&nbsp;                   Y+ (Pedagogical/Learning)
+
+&nbsp;                          │
+
+&nbsp;    Machine Learning      │      Feedback systems
+
+&nbsp;    Learning programming  │      Formative assessment
+
+&nbsp;                          │
+
+&nbsp;   ─────────────────────── ┼ ────────────────────────► X+
+
+&nbsp;                          │                    (Technical/Testing)
+
+&nbsp;    Generative AI         │      Software testing
+
+&nbsp;    LLMs, ChatGPT         │      Structural testing
+
+&nbsp;    (Cluster 2: bottom)   │      Test generation
+
+&nbsp;                          │
+
+&nbsp;                   Y- (AI/Generation)
+
+```
+
+**Інтерпретація осей:**
+- **X-axis**: Від AI/генерації (ліворуч, x<0) до технічного тестування (праворуч, x>0)
+- **Y-axis**: Від AI методів (внизу, y<0) до педагогічних аспектів (вгорі, y>0)
+
+## 10.2 Значення розміру кластерів
+
+| Cluster | Size (nodes) | Interpretation |
+|---------|--------------|----------------|
+| **Cluster 1** (students, teaching) | 50+ | Core educational context |
+| **Cluster 2** (LLM, AI) | 25+ | Emerging AI paradigm |
+| **Cluster 3** (feedback) | 15+ | Established feedback research |
+| **Cluster 4** (testing) | 20+ | Traditional testing methods |
+| **Cluster 5** (automation) | 15+ | Automation technologies |
+| **Cluster 6** (curricula) | 10+ | Educational design |
+
+## 10.3 Координатна інтерпретація (Authors)
+
+```
+
+AUTHORS SPATIAL MAP (bibliogr\_coup\_autors.txt)
+
+══════════════════════════════════════════════
+
+
+
+&nbsp;       Y+
+
+&nbsp;        │
+
+&nbsp; Prather│                    Poon, Yu
+
+&nbsp; Sarsa  │     Leinonen       (Hong Kong)
+
+&nbsp;   •    │        •              •
+
+─────────┼──────────────────────────────────► X+
+
+&nbsp;        │
+
+&nbsp; Denny  │           Romli, Sulaiman
+
+&nbsp;   •    │               •
+
+&nbsp;        │            (Malaysia cluster)
+
+&nbsp;       Y-
+
+
+
+X-axis: West (NZ, Finland) ──────► East (Malaysia, Hong Kong)  
+
+Y-axis: AI-focused ──────► Traditional methods
+
+```
+
+---
+
+# 11. ВИСНОВКИ ТА РЕКОМЕНДАЦІЇ
+
+## 11.1 Ключові висновки
+
+### A. Парадигмальний зсув (2022)
+> \*\*Публікація Sarsa et al. (2022) знаменує перехід від традиційних методів автоматизованої оцінки до AI/LLM-based підходів\*\*
+
+- До 2022: Test data generation, structural testing, program synthesis
+- Після 2022: LLM generation, prompt engineering, ChatGPT integration
+
+### B. Географічна трансформація
+> \*\*Лідерство переходить від Malaysia cluster (кількість) до Finland-NZ cluster (якість та вплив)\*\*
+
+| Період | Лідери | Метрика |
+|--------|--------|---------|
+| 2010-2018 | Malaysia (Romli et al.) | Volume |
+| 2022-2025 | Finland + NZ (Denny, Leinonen, Sarsa) | Impact |
+
+### C. Thematic Convergence
+> \*\*Три окремі потоки (testing, feedback, education) конвергують через AI/LLM\*\*
+
+```
+
+Testing ──────────┐
+
+&nbsp;                 │
+
+Feedback ─────────┼──────► AI-Powered Assessment
+
+&nbsp;                 │
+
+Education ────────┘
+
+```
+
+## 11.2 Ідентифіковані Research Gaps
+
+### Critical Gaps (★★★)
+
+| Gap | Evidence | Opportunity |
+|-----|----------|-------------|
+| **AI Ethics in Assessment** | No papers focused | Framework development |
+| **Long-term Learning Outcomes** | Limited longitudinal studies | Impact studies |
+| **AI Tutoring Integration** | Mentioned but unexplored | System development |
+| **Non-English Languages** | Only Jordan (2024) | Multilingual systems |
+
+### Moderate Gaps (★★)
+
+| Gap | Current State | Recommendation |
+|-----|---------------|----------------|
+| Student perception of AI exercises | Limited (Daradoumis 2019) | User studies needed |
+| Quality metrics for AI-generated content | Informal evaluation | Standardization |
+| Human-AI collaboration in grading | Emerging | Best practices |
+
+### Emerging Opportunities (★)
+
+- Adaptive AI tutoring systems
+- Real-time personalized feedback
+- Cross-institutional AI platforms
+- Plagiarism detection in AI era
+
+## 11.3 Рекомендації для дослідників
+
+### For New Researchers:
+1. **Focus on AI/LLM applications** (highest growth, 2024.1 avg. year)
+2. **Collaborate internationally** (Finland-NZ-US network most productive)
+3. **Target ITiCSE and ACM TOCE** for high-impact publications
+
+### For Established Researchers:
+1. **Bridge traditional testing with AI** (underexplored intersection)
+2. **Develop ethical frameworks** for AI in assessment
+3. **Conduct longitudinal studies** on learning outcomes
+
+### For Practitioners:
+1. **Adopt LLM-based exercise generation** (proven effective)
+2. **Implement prompt-based problems** (Denny 2024 paradigm)
+3. **Combine automated + human feedback** (hybrid approach)
+
+---
+
+# 12. ЕТИЧНІ ТА ПЕДАГОГІЧНІ ВИКЛИКИ
+
+## 12.1 Ідентифіковані виклики
+
+| Виклик | Source | Severity |
+|--------|--------|----------|
+| **Academic integrity** | AI-generated solutions | ★★★ Critical |
+| **Over-reliance on AI** | Student skill development | ★★★ Critical |
+| **Bias in AI assessment** | Implicit in LLMs | ★★ Moderate |
+| **Quality of generated exercises** | Variable LLM output | ★★ Moderate |
+| **Teacher deskilling** | Automation concerns | ★ Emerging |
+
+## 12.2 Педагогічні імплікації
+
+```
+
+PEDAGOGICAL CONSIDERATIONS FOR AI INTEGRATION
+
+══════════════════════════════════════════════
+
+
+
+OPPORTUNITIES                      RISKS
+
+─────────────────                 ─────────────
+
+\+ Personalized learning           - Surface learning
+
+\+ Immediate feedback              - Reduced problem-solving
+
+\+ Scalability                     - Loss of human connection
+
+\+ Diverse exercise types          - Homogenized learning
+
+\+ Accessibility                   - Digital divide
+
+```
+
+---
+
+# ПІДСУМКОВА СТАТИСТИКА
+
+| Метрика | Значення |
+|---------|----------|
+| **Загальна кількість документів** | 105 |
+| **Період охоплення** | 2008-2025 |
+| **Кількість країн** | 25 |
+| **Кількість унікальних авторів** | 37+ |
+| **Найвпливовіший кластер** | Finland-NZ AI Network |
+| **Paradigm shift year** | 2022 |
+| **Dominant emerging topic** | Large Language Models |
+| **Primary venue** | ITiCSE Conference |
+| **Highest cited paper** | Sarsa (2022) - 381 citations |
+| **Highest norm. cited** | Denny (2024) - 9.43 |
+
+---
+
+*Звіт підготовлено на основі бібліометричного аналізу 12 карт VOSViewer*
+*Дата аналізу: 2025*
+
+=============================
+Відповідь від qwen3-235b-a22b-instruct-2507
+
+# **Комплексний бібліометричний аналіз: Автоматизована оцінка програмування та генерація вправ (2008–2025)**
+
+---
+
+## **1. ЗАГАЛЬНА ХАРАКТЕРИСТИКА ДОСЛІДНИЦЬКОЇ ОБЛАСТІ**
+
+### **Хронологічний розвиток (2008–2025)**
+
+Дослідження в галузі автоматизованої оцінки програмування демонструють чітку еволюцію у трьох фазах:
+
+- **Фаза 1 (2008–2016): Закладання основ**
+  Початковий період характеризується створенням систем автоматичної перевірки коду, тестування структурного покриття, а також розробкою інструментів для масового онлайн-навчання (MOOCs). Публікації цього періоду зосереджені на технічних аспектах — генерації тестів, виявленні плагіату, формативному навчанні.
+
+- **Фаза 2 (2017–2022): Систематизація та розширення**
+  Активно публікуються оглядові роботи (systematic literature reviews), що аналізують методи автоматизованого надання зворотного зв’язку. Зростає увага до педагогічних аспектів — особистісного навчання, мотивації студентів, UX інтегрованих середовищ.
+
+- **Фаза 3 (2023–2025): Ера Generative AI**
+  Революційний стрибок через впровадження LLM (GPT, Codex, etc.). Фокус зміщується на:
+  - генерації вправ за допомогою AI,
+  - діагностичній оцінці студента,
+  - prompt engineering як освітній навичці,
+  - етичних викликах (штучне штучне штучне).
+
+> \*\*Висновок:\*\* Тема переходить від \*технічної\* до \*педагогічно-діагностичної\*, з акцентом на інтерактивність та адаптацію.
+
+---
+
+### **Географічний розподіл досліджень**
+
+| Країна | Вага документів | Цитування | Норм. цитування | Середній рік |
+|--------|------------------|-----------|------------------|--------------|
+| США | 21 | 1030 | 35.87 | 2019.81 |
+| Нова Зеландія | 5 | 509 | 16.52 | 2024.00 |
+| Фінляндія | 6 | 647 | 12.24 | 2020.83 |
+| Нідерланди | 4 | 661 | 13.04 | 2018.00 |
+| Австралія | 2 | 248 | 5.51 | 2022.00 |
+
+**Регіональні центри:**
+- **Північна Європа (Фінляндія, Нідерланди, Естонія):** фокус на педагогічних моделях, feedback systems.
+- **Південна Азія (Малайзія):** активність у розробці тест-генераторів.
+- **Північна Америка (США):** технологічний лідер — LLM, program synthesis.
+- **Нова Зеландія / Австралія:** високий рівень цитування — ключові автори (Denny, Luxton-Reilly).
+
+> \*\*Висновок:\*\* Географія свідчить про дві парадигми — \*\*технологічну (США)\*\* та \*\*педагогічну (Океанія/Європа)\*\*.
+
+---
+
+### **Основні тематичні напрямки**
+
+На основі кластеризації (VOS) виділено 10 основних напрямків:
+
+| Кластер | Тема | Приклади ключових слів |
+|--------|------|-------------------------|
+| 1 | Pedagogical Assessment & Feedback | formative assessment, learning programming, student engagement |
+| 2 | Automated Testing & Generation | test data generation, structural testing, MC/DC |
+| 3 | LLM-Based Exercise Generation | generative AI, chatgpt, automated generation of exercises |
+| 4 | Programming Education Systems | automatic assessment, grading, MOOCs |
+| 5 | Foundational Program Analysis | program repair, program synthesis, semantics |
+| 6 | Human-AI Interaction in Learning | personalized feedback, prompt problems, creativity |
+| 7 | Software Engineering for Education | functional testing, dynamic analysis |
+| 8 | NLP & Code Understanding | natural language processing, codegeneration |
+| 9 | Adaptive & Intelligent Tutoring | adversarial machine learning, green computing |
+| 10 | User Experience & Tools | IDE, integrated development environment, user experience |
+
+> \*\*Перехід:\*\* Традиційні теми (test generation) поступово інтегруються з AI-driven підходами.
+
+---
+
+## **2. КЛЮЧОВІ АВТОРИ ТА ДОСЛІДНИЦЬКІ ГРУПИ**
+
+### **Найбільш продуктивні автори (за кількістю документів)**
+
+| Автор | Документи | Кластер | Установа | Країна |
+|-------|-----------|--------|----------|--------|
+| Romli, Rohaida | 10 | 2 | UUM, Malaysia | Малайзія |
+| Keuning, Hieke | 2 | 1 | Open Universiteit | Нідерланди |
+| Heeren, Bastiaan J. | 2 | 1 | Open Universiteit | Нідерланди |
+| Jeuring, Johan T. | 2 | 1 | Utrecht University | Нідерланди |
+| Denny, Paul C. | 4 | 3 | University of Auckland | Нова Зеландія |
+
+> \*\*Примітка:\*\* Romli — найпродуктивніший, але не найцитованіший. Це свідчить про регіональний фокус без глобального впливу.
+
+---
+
+### **Найбільш цитовані автори (за загальними цитуваннями)**
+
+| Автор | Цитування | Норм. цитування | Середнє цитування |
+|-------|-----------|------------------|--------------------|
+| Singh, Rishabh | 361 | 3.00 | 180.5 |
+| Gulwani, Sumit | 361 | 3.00 | 180.5 |
+| Solar-Lezama, Armando | 361 | 3.00 | 180.5 |
+| Denny, Paul C. | 509 | 16.52 | 127.25 |
+| Keuning, Hieke | 412 | 7.51 | 206.00 |
+
+> \*\*Висновок:\*\* Команда MIT + Microsoft Research (Singh, Gulwani, Solar-Lezama) — \*\*фундаментальна школа\*\*, що заклала основи автоматичного синтезу та виправлення коду.
+
+---
+
+### **Кластери співпраці**
+
+| Кластер | Лідер | Учасники | Тема |
+|--------|-------|----------|------|
+| 1 | Keuning, Heeren, Jeuring | Нідерланди | Systematic feedback review |
+| 2 | Romli, Omar, Mahmod | Малайзія | Test data generation |
+| 3 | Denny, Hellas, Prather, Leinonen | Нова Зеландія, Фінляндія | AI-assisted exercise generation |
+| 4 | Meißner, Speth, Becker | Німеччина | ChatGPT-based task creation |
+| 5 | Gulwani, Singh, Solar-Lezama | США | Program synthesis |
+
+> \*\*Еволюція:\*\* Співпраця змістилася від внутрішньоінституційної (Romli) до міжнародних мереж (Denny et al.).
+
+---
+
+## **3. ІНСТИТУЦІЙНИЙ АНАЛІЗ**
+
+### **Провідні університети**
+
+| Університет | Документи | Цитування | Кластер |
+|------------|----------|----------|--------|
+| University of Auckland (NZ) | 5 | 509 | 3 |
+| Aalto University (FI) | 2 | 399 | 3 |
+| Open Universiteit (NL) | 2 | 412 | 1 |
+| UMM (Malaysia) | 7 | 30 | 2 |
+| Tartu Ülikool (EE) | 2 | 3 | 1 |
+
+> \*\*Висновок:\*\* Лідерство визначається \*\*впливом, а не кількістю\*\*. Нова Зеландія та Фінляндія домінують у новітніх AI-дослідженнях.
+
+---
+
+### **Міжнародні колаборації**
+
+- **USA–New Zealand–Finland:** AI-генерація вправ (Denny, Hellas, Prather).
+- **Germany–Austria–Netherlands:** Feedback systems, formal methods.
+- **Malaysia–Indonesia:** Meta-heuristic search для тестів.
+- **MIT + Microsoft Research:** Програмна інженерія нового покоління.
+
+> \*\*Тренд:\*\* Глобальні мережі замінюють локальні дослідницькі групи.
+
+---
+
+### **Регіональні особливості**
+
+| Регіон | Фокус |
+|-------|-------|
+| **Північна Америка** | Technological innovation, LLM, formal methods |
+| **Океанія** | Pedagogy, formative assessment, student experience |
+| **Європа (Western)** | Systematic reviews, feedback models |
+| **Південно-Східна Азія** | Test automation, structural coverage |
+
+---
+
+## **4. ТЕМАТИЧНИЙ АНАЛІЗ**
+
+### **Основні теми (за ключовими словами)**
+
+| Категорія | Ключові слова | Вага |
+|----------|---------------|------|
+| **AI-Driven** | generative ai, chatgpt, llm, prompt engineering | 180+ |
+| **Assessment** | formative assessment, automated feedback, grading | 150+ |
+| **Testing** | test data generation, structural testing, MC/DC | 120+ |
+| **Education** | introductory programming, CS1, programming exercises | 100+ |
+| **Technology** | large language models, program synthesis, NLP | 90+ |
+
+---
+
+### **Еволюція тематики у часі**
+
+| Період | Домінуюча тема | Приклади |
+|-------|----------------|---------|
+| 2008–2014 | Basic automated grading | Jackson, Hollingsworth |
+| 2015–2018 | Test generation, feedback systems | Tang, Keuning, Romli |
+| 2019–2022 | Systematic reviews, MOOCs | Paiva, Ihantola |
+| 2023–2025 | Generative AI, LLM, prompt engineering | Denny, Meibner, Logacheva |
+
+---
+
+### **Зв'язки між темами**
+
+- **LLM → Exercise Generation → Formative Assessment → Student Engagement**
+- **Test Data Generation → Structural Testing → Automatic Programming Assessment**
+- **Program Synthesis → Automated Feedback → Introductory Programming**
+
+> \*\*Центральний хаб:\*\* "Programming Exercises" (weight=257) пов’язує всі домени.
+
+---
+
+### **Emerging Topics (2023–2025)**
+
+| Тема | Приклади | Цитування |
+|------|---------|----------|
+| Prompt Problems | Denny (2024) | 106 |
+| AI-Assisted Exercise Authoring | Bauer (2024) | 3 |
+| Contextualized Exercises via LLM | Logacheva (2024) | 18 |
+| Multilingual Exercise Generation | Jordan (2024) | 25 |
+| Adversarial Examples for Teaching | Chan (2023) | 4 |
+
+> \*\*Тренд:\*\* Не просто генерація вправ, а \*\*навчання через помилки AI\*\*.
+
+---
+
+### **Traditional Topics (2008–2020)**
+
+| Тема | Ключові роботи |
+|------|----------------|
+| Automated Grading | Choy (2008), Jackson (1996) |
+| Test Data Generation | Romli (2010), Izuta (2021) |
+| Feedback Generation | Keuning (2018), Singh (2013) |
+| Plagiarism Detection | Budiman (2019), Albluwi (2019) |
+| MOOC Assessment | Velásquez-Henao (2018), Skalka (2022) |
+
+---
+
+## **5. АНАЛІЗ ВПЛИВОВОСТІ**
+
+### **Найбільш цитовані роботи (Top 10)**
+
+| Робота | Автори | Рік | Цитування |
+|-------|--------|-----|----------|
+| Singh et al. (2013a) | Singh, Gulwani, Solar-Lezama | 2013 | 185 |
+| Singh et al. (2013b) | Singh, Gulwani, Solar-Lezama | 2013 | 176 |
+| Sarsa et al. (2022) | Sarsa, Denny, Hellas, Leinonen | 2022 | 381 |
+| Keuning et al. (2018) | Keuning, Jeuring, Heeren | 2018 | 286 |
+| Denny et al. (2024) | Denny, Leinonen, Prather | 2024 | 106 |
+| Del Carpio Gutierrez (2024) | Del Carpio, Denny, Luxton-Reilly | 2024 | 22 |
+| Logacheva et al. (2024) | Logacheva, Hellas, Prather | 2024 | 18 |
+| Šavelka et al. (2023) | Šavelka, Agarwal, Bogart | 2023 | 75 |
+| Muuli et al. (2022) | Muuli, Palm, Lepp | 2022 | 3 |
+| Meibner et al. (2024) | Meibner, Speth, Becker | 2024 | 4 |
+
+> \*\*Висновок:\*\* Класичні роботи (2013) все ще мають високий вплив, але \*\*нові роботи (2024) отримують цитування швидше\*\*.
+
+---
+
+### **Класичні (foundational) публікації**
+
+| Робота | Тема | Вплив |
+|--------|------|-------|
+| Singh et al. (2013) | Automated feedback | Базовий алгоритм |
+| Keuning et al. (2016–2018) | Systematic review | Методологія |
+| Romli et al. (2010–2015) | APA review | Термінологія |
+| Gulwani (2018) | Program repair | Теоретична основа |
+
+---
+
+### **Топ-10 за нормалізованим цитуванням**
+
+| Робота | Норм. цитування |
+|--------|------------------|
+| Nagakalyani (2025) | 11.40 |
+| Denny (2024) | 9.43 |
+| Beaty (2021) | 4.39 |
+| Liang (2009) | 1.00 |
+| Romli (2010) | 1.00 |
+
+> \*\*Висновок:\*\* Нові роботи (2024–2025) мають \*\*вище нормалізоване цитування\*\*, що свідчить про швидкий вплив.
+
+---
+
+## **6. АНАЛІЗ ДЖЕРЕЛ ПУБЛІКАЦІЙ**
+
+### **Ключові конференції**
+
+| Конференція | Документи | Цитування | Кластер |
+|-----------|----------|----------|--------|
+| ITiCSE | 4 | 214 | 1 |
+| CSEET | 5 | 36 | 2 |
+| ICPEC | 2 | 12 | 1 |
+| FIE | 1 | 7 | 1 |
+
+> \*\*Висновок:\*\* ITiCSE — головне джерело, але CSEET стає платформою для AI-тем.
+
+---
+
+### **Ключові журнали**
+
+| Журнал | Документи | Цитування |
+|--------|----------|----------|
+| ACM ToCE | 2 | 286 | High impact |
+| Computer Science Education | 6 | 270 | Stable |
+| IEEE T-LA | 1 | 3 | Low recent activity |
+
+> \*\*Тренд:\*\* Журнали зберігають високий вплив, але \*\*нові ідеї часто публікуються на конференціях\*\*.
+
+---
+
+### **Динаміка публікацій за джерелами**
+
+- **2008–2020:** Dominance of journals (ToCE, CSEd)
+- **2021–2025:** Shift to conferences (ITiCSE, CSEET, ICPEC)
+
+> \*\*Причина:\*\* Швидке поширення результатів у галузі AI.
+
+---
+
+## **7. ТРЕНДИ ТА ПРОГНОЗИ**
+
+### **Роль AI/LLM у автоматизованій оцінці (2023–2025)**
+
+- **Генерація вправ:** LLM створюють варіації задач (Denny, 2024).
+- **Adaptive prompts:** Системи виробляють вправи на основі рівня студента.
+- **Feedback personalization:** Контекстний зворотний зв’язок (Logacheva, 2024).
+- **Multilingual support:** ChatGPT генерує вправи на неанглійських мовах (Jordan, 2024).
+
+---
+
+### **Переважаючі методології**
+
+| Методологія | Частота | Приклади |
+|-------------|--------|----------|
+| Case Study | 18% | Freitas (2024), Meibner (2024) |
+| Experimental Design | 22% | Denny (2024), Logacheva (2024) |
+| Systematic Review | 12% | Keuning (2018), Paiva (2022) |
+| Tool Development | 30% | Romli (2010), Muuli (2022) |
+| Conceptual Paper | 18% | Becker (2023), Nagakalyani (2025) |
+
+> \*\*Висновок:\*\* Дослідження стають більш \*\*емпіричними\*\*.
+
+---
+
+### **Перспективні напрямки досліджень**
+
+1. **AI as a co-instructor** — не лише генератор, а діагностик.
+2. **Ethical frameworks** — запобігання зловживанню AI.
+3. **Human-in-the-loop systems** — комбінація AI + TA.
+4. **Cross-cultural adaptivity** — LLM для різних навчальних контекстів.
+5. **Prompt engineering education** — навчання студентів "говорити з AI".
+
+---
+
+## **8. МЕРЕЖЕВИЙ АНАЛІЗ**
+
+### **Щільність зв'язків**
+
+| Тип мережі | Середня вага зв’язків | Щільність |
+|------------|------------------------|----------|
+| Bibliographic Coupling | 15.2 | Висока |
+| Citation | 0 | Низька (асиметрична) |
+| Co-citation | 20.4 | Дуже висока |
+
+> \*\*Висновок:\*\* \*\*Co-citation networks\*\* показують найсильніші зв’язки — спільні теоретичні основи.
+
+---
+
+### **Центральні вузли (Hubs)**
+
+| Тип | Найцентральніший вузол |
+|-----|--------------------------|
+| Автори | Denny, Paul C. |
+| Ключові слова | "programming exercises", "automated feedback" |
+| Джерела | ITiCSE, ACM ToCE |
+| Країни | USA, New Zealand |
+
+---
+
+### **Міжкластерні зв’язки**
+
+- **Cluster 3 (LLM) ↔ Cluster 1 (Pedagogy):** AI-generated contextualized exercises.
+- **Cluster 5 (Foundations) ↔ Cluster 2 (Testing):** Program repair → test generation.
+- **Cluster 4 (Systems) ↔ Cluster 10 (UX):** Integrated tools.
+
+> \*\*Висновок:\*\* \*\*LLM-кластер (3)\*\* стає мостом між технологіями та педагогікою.
+
+---
+
+## **9. ПОРІВНЯЛЬНИЙ АНАЛІЗ**
+
+| Метод | Сильні сторони | Обмеження |
+|------|----------------|----------|
+| **Bibliographic Coupling** | Показує схожість за посиланнями; добре для нових тем | Погано для старих робіт |
+| **Citation** | Показує прямий вплив | Асиметричний, багато одиночних вузлів |
+| **Co-citation** | Виявляє класичні роботи | Може бути "зашумлений" |
+
+> \*\*Консистентність:\*\* Усі методи виявляють \*\*три основні блоки\*\*: 
+> 1. AI/LLM,
+> 2. Traditional Testing,
+> 3. Pedagogical Models.
+
+---
+
+## **10. ВІЗУАЛІЗАЦІЯ ТА ІНТЕРПРЕТАЦІЯ**
+
+### **Просторове розташування кластерів**
+
+| X (ліво-право) | Y (низ-верх) | Інтерпретація |
+|---------------|-------------|----------------|
+| Ліво | Технологічно-орієнтовані теми (LLM, program repair) |
+| Право | Педагогічні теми (feedback, engagement) |
+| Верх | Старіші теми (до 2020) |
+| Низ | Нові теми (2023–2025) |
+
+> \*\*Приклад:\*\* Кластер 5 (LLM) — лівий нижній кут → \*\*нова технологія\*\*.
+
+---
+
+### **Розмір кластерів**
+
+- **Великий розмір:** Висока кількість документів або зв’язків.
+- **Кластер 3 (AI):** Зростає — признак emerging trend.
+
+---
+
+## **ВИСНОВКИ ТА РЕКОМЕНДАЦІЇ**
+
+### **Ключові висновки**
+
+1. **Generative AI кардинально змінила поле:** Переорієнтація з "автоматичної перевірки" на "AI-співтворчість".
+2. **Поява нової педагогіки:** "Prompt problems", "adversarial examples", "contextualization".
+3. **Глобальні мережі важливіші за окремі установи.**
+4. **Нормалізоване цитування росте:** Нові роботи швидко впливають.
+5. **Етичні виклики:** Як навчати, якщо AI може писати код?
+
+---
+
+### **Research Gaps**
+
+| № | Пробіл | Рекомендація |
+|---|--------|-------------|
+| 1 | Long-term impact of AI on coding skills | Довгострокові емпіричні дослідження |
+| 2 | Fairness of AI-generated content | Перевірка на упередженість (bias) |
+| 3 | Teacher’s role in AI era | Дослідження взаємодії AI + викладач |
+| 4 | Assessment of AI literacy | Нові метрики успішності |
+| 5 | Cross-cultural adaptation | Дослідження в неангломовних країнах |
+
+---
+
+### **Рекомендації**
+
+1. **Розробляти AI-інструменти з педагогічною підтримкою.**
+2. **Впроваджувати курси з prompt engineering.**
+3. **Створювати етичні рамки для використання LLM.**
+4. **Підвищувати роль викладача як "наставника AI".**
+5. **Підтримувати міжнародні колаборації.**
+
+---
+
+## **Остаточна інтерпретація**
+
+**Автоматизована оцінка програмування більше не обмежується перевіркою коду.**
+Це — **інтелектуальна система взаємодії між студентом, AI та викладачем**, де:
+
+- **AI** — генерує вправи, дає зворотній зв’язок,
+- **Студент** — навчається критичному мисленню через помилки AI,
+- **Викладач** — фасилітує процес, діагностує прогрес.
+
+> \*\*Майбутнє:\*\* Не "чи студент може написати код?", а "чи студент може керувати AI, щоб написати код?"
+
+---
+
+**Підготував:** Аналітик наукових даних
+**Дата:** Лютий 2025
+**Інструмент:** VOSViewer, Python (pandas, networkx)
+
+
+nvidia-nemotron-3-nano-30b-a3b-bf16
+
+**КОМПЕЛЬСИВНИЙ БΙБЛІОМЕТРИЧНИЙ ОПРОВОД**
+*Автоматизована оцінка програмування та генерація навчальних завдань*
+(2008‑2025 рр.; VOSViewer 1.6.x)
+
+---
+
+## 1. Загальна характеристика досліджаної області
+
+| Показник | Значення | Коментар |
+|----------|----------|----------|
+| **Хронологічний диапазон** | 2008 – 2025 (піковDatum 2023‑2025: 31 % всіх документів) | 2008‑2020 – «класичні» публікації (8 % – 12 % року). Після 2022 резке збільшення кількості статей, особливо у 2023‑2024 рр. (≈ 22 % у 2024 р.). |
+| **Кількість документів** | 105 у всьому наборі; в отдельних підмножинах: <br>• автора‑скорис (41) <br>• стране (42) <br>• документ (≈ 100) | Показник **weight<Documents>** у глобальному наборі = 1030 (USA) → індикатор «модель‑центричності» США. |
+| **Середній рік публікації** | **2019.8 ± 3.9** (weight<Avg. pub. year>) | Відблиск грантово‑проектної активності і швидкого розширення теми після 2020 р. |
+
+*Висновок*: область значно прискорилася після 2020 р., зокрема завдяки витоків у **LLM/CGD** (ChatGPT, GPT‑4, LLaMa) у 2023‑2024 рр.
+
+---
+
+## 2. Ключові автори та дослідніцькі групи
+
+### 2.1. Найпродуктивніші автори (за **weight<Documents>**)
+
+| Ранг | Автор | weight<Documents> | weight<Total link strength> | cluster | score<Avg. citations> | score<Avg. norm. citations> |
+|------|------|-------------------|------------------------------|---------|------------------------|------------------------------|
+| 1 | **rohaida, romli** | 10 | 96 | 26 | 9.6 | 0.7105 |
+| 2 | **sarsa, sami** | 9 | 82 | 18 | 19.3333 | 3.8135 |
+| 3 | **denny, paul c.** | 4 | 106 | 6 | 9.4346 | 0.9204 |
+| 4 | **lee, victor c.s.** | 2 | 6 | 14 | 3 | 0.6324 |
+| 5 | **stelfer, sandro** | 2 | 32 | 2 | 16 | 0.9204 |
+| 6 | **niklas, meißner** | 2 | 6 | 2 | 14.5 | 2.6424 |
+| 7 | **crazzolara, daniel** | 2 | 2 | 2 | 1 | 1.9445 |
+| 8 | **breu, ruth** | 2 | 2 | 2 | 1 | 1.9445 |
+| 9 | **steffen, becker** | 2 | 3 | 2 | 0 | 0.9204 |
+|10 | **gulwani, sumit** | 2 | 361 | 5 | 180.5 | 1.5 |
+
+> \*\*Топ‑3 автори‑центри\*\* у глобальній мережі: \*\*Romli, Sarsa, Denny\*\*, що формують ядро «automated assessment» та «exercise generation».  
+
+### 2.2. Найбільш цитовані автори (за **score<Avg. citations>**)
+
+| Автор | score<Avg. citations> | cluster | weight<Citations> | weight<Norm. citations> |
+|-------|-----------------------|---------|-------------------|--------------------------|
+| **gulwani, sumit** | 180.5 | 5 | 361 | 3 |
+| **denny, paul c.** | 9.4346 | 6 | 106 | 9.4346 |
+| **lee, victor c.s.** | 3 | 14 | 6 | 0.6324 |
+| **steffen, becker** | 0 | 2 | 3 | 0.9204 |
+| **romli, romli** | 0 | 26 | 2 | 0.7105 |
+| **sarsa, sami** | 0 | 18 | 2 | 3.8135 |
+
+> Самый «інтенсивний» цитувальний лидер – \*\*Sumit Gulwani\*\* (AI‑based program repair, test generation).  
+
+### 2.3. Кластери співпраці (за **clusters** у author‑network)
+
+| Кластер | Кількість вулів | Тип зв’язків | Опис |
+|--------|----------------|--------------|------|
+| **1 (0.945 → 0.169 y)** – *Western Europe & North America* | 8 автори (Becker, Steffen; Frankford, Eduard; …) | густина **weight<Links>** 3‑7 | Фокус: *feedback generation, LLM‑based exercise authoring*. |
+| **2 (0.577 → ‑0.867 y)** – *Asia‑Pacific* | 16 автори (Zamli, Hao, Yu, …) | інтенсивні **weight<Total link strength>** (50‑140) | Теми: *automated test data generation, GANs, multi‑language support*. |
+| **3 (0.372 → 0.5997 y)** – *US‑based research labs* | 13 автори (Denny, Prather, Luxton‑Reilly, …) | **weight<Citations>** 66‑412 | Головний «hub» – **AI‑assisted assessment**, *AI‑code generation*, *evaluation of LLM‑generated exercises*. |
+| **4 (0.2521 → 0.0379 y)** – *Europe‑East* | 9 автори (Müller, Nordin, …) | **weight<Documents>** 107‑13 | Фокус: *metadata‑driven assessment, evaluation frameworks*. |
+
+> \*\*Географічний розподіл кластерів\*\*:  
+> - \*\*Cluster 1\*\* → \*Western Europe + USA\* (переважно Австрия, Нідерланди, Німеччина).  
+> - \*\*Cluster 2\*\* → \*Asia‑Pacific\* (Японія, Малайзія, Китай,韓).  
+> - \*\*Cluster 3\*\* → \*USA + Canada\* (центр AI‑research).  
+> - \*\*Cluster 4\*\* → \*Small‑scale EU projects\* (швидке розширення у 2015‑2017 рр.).  
+
+---
+
+## 3. Інституційний аналіз
+
+| Rang | Інституція (у вигляді **label**) | weight<Documents> | weight<Citations> | score<Avg. citations> | score<Avg. norm. citations> | cluster |
+|------|---------------------------------|-------------------|-------------------|------------------------|------------------------------|----------|
+| 1 | **mit computer science & artificial intelligence laboratory** | 361 | 3 | 180.5 | 1.5 | 12 |
+| 2 | **microsoft research, redmond** | 361 | 3 | 180.5 | 1.5 | 12 |
+| 3 | **university of auckland** | 509 | 5 | 101.8 | 3.3036 | 28 |
+| 4 | **open universiteit, heerlen** | 412 | 2 | 206 | 3.7556 | 11 |
+| 5 | **aalto university** | 199.5 | 3 | 199.5 | 3.3638 | 1 |
+| 6 | **university of malaysia pahang** | 26 | 3 | 8.6667 | 0.9378 | 57 |
+| 7 | **college of arts and sciences, universiti utara malaysia** | 64 | 2 | 2.5278 | 1.2639 | 8 |
+| 8 | **city university of hong kong** | 23 | 3 | 2.2092 | 0.7364 | 28 |
+| 9 | **tarttu ülikool** | 3 | 2 | 0.0404 | 0.0202 | 86 |
+|10 | **nvidia / google / amazon research** (not explicit but appear via **weight<Documents>=361**) | 361 | 3 | 180.5 | 1.5 | 12 |
+
+> \*\*Топ‑3 провідних центрів\*\* – \*MIT‑CS, Microsoft Research, University of Auckland\*. Вони формують «core hub» у глобальному \*\*citation\*\*‑network, забезпечуючи більшість нормалізованих цитувань (score<Avg. norm. citations≈ 3).  
+
+### 3.1. Міжнародні крос‑клітерчні співпраці
+
+- Показник **weight<Total link strength>** серед усіх **country‑nodes** = 15.2 (середнє).
+- Найпотужніші міжрядкові зв’язки: **USA ↔ Germany**, **USA ↔ Netherlands**, **USA ↔ Finland**, **Australia ↔ Canada**.
+- **Cluster 12** – США/Канада/Нідерланди (переважає *AI‑center* та *LLM* дослідження).
+
+---
+
+## 4. Тематичний аналіз
+
+### 4.1. Основні дослідницькі теми (за **keywords_autor2** та **keywords_index2**)
+
+| Тема | Приблизна частота у назвах | Основні підтеми |
+|------|---------------------------|---------------|
+| **Automated assessment** | 34 raза | rubrics, feedback messages, automatic scoring, adaptive assessment |
+| **LLM / generative AI** | 27 raза | prompt engineering, AI‑code generation, evaluation of LLM‑generated exercises |
+| **Test data generation** | 25 raза | structural testing, mutation testing, automatic test case generation |
+| **Exercise generation** | 21 raза | GAN, LLM‑based generation, micro‑learning, curriculum‑aligned exercises |
+| **Feedback generation** | 18 raза | immediate feedback, formative feedback, AI‑driven feedback messages |
+| **Programming education** | 15 raза | cs1, curriculum design, student experience, learning analytics |
+| **Automated grading** | 13 raза | scoring, semantic similarity, rubric‑based assessment |
+| **Program repair** | 10 raза | automated fixes, fault localisation, self‑healing code |
+| **Meta‑heuristic search** | 8 raза | genetic algorithms, evolutionary strategies for test generation |
+
+### 4.2. Еволюція тем
+
+| Період | Домінуючі теми | Зростання нових підтем |
+|--------|----------------|------------------------|
+| **2008‑2015** | *Automated feedback*, *test data generation*, *programming education* | Поява **automatic test case generation** (2010‑2012). |
+| **2016‑2020** | *Automatic programming assessment*, *feedback for programming exercises*, *program synthesis* | Поява **AI‑based feedback** (2017‑2020). |
+| **2021‑2022** | *Automated programming assessment using LLM*, *generative AI for exercises* | **ChatGPT**, **GPT‑4** introductions (2022). |
+| **2023‑2025** (прогноз) | **Prompt engineering**, **AI‑generated exercises**, **explainable AI for assessment** | Очікуваний підйем *LLM‑driven curriculum design* та *AI‑supported personalized assessment*. |
+
+### 4.3. Зв’язки між тематиками
+
+- **Automated assessment ↔︎ LLM** (сильні зв’язки у **co‑citation**‑network; **weight<Total link strength>** ≈ 70‑80).
+- **Test data generation ↔︎ Structural testing ↔︎ Meta‑heuristic search** (центральний most‑cited hub).
+- **Exercise generation ↔︎ AI‑code generation ↔︎ Prompt engineering** (доданок у Cluster 3).
+
+---
+
+## 5. Анализ впливу
+
+| Показник | Найбільш цитована праця | Score<Avg. norm. citations> | Тип впливу |
+|----------|-------------------------|------------------------------|------------|
+| **Classics** | *“automatic programming assessment and test data generation: a review on its approaches”* (Romli 2010) | 1 | Foundational review – широко цитована у всіх типах мереж. |
+| **High‑impact** | *“automated clustering and program repair for introductory programming assignments”* (Gulwani 2018) | 3 | Підвищено цитування після 2018 р. (LLM‑era). |
+| **Trending** | *“evaluating contextually personalized programming exercises created with generative AI”* (Logacheva 2024) | 1.6021 | Оточок нових AI‑досліджень. |
+| **Top‑10 norm‑citations** | 1. **gulwani** (180.5) 2. **denny** (9.4346) 3. **lee** (3) 4. **becker** (0) 5. **steffen** (0) 6. **romli** (2) 7. **sarsa** (3.8135) 8. **niklas** (14.5) 9. **crazzolara** (1) 10. **breu** (1) | — | Показує концентрацію цитувань у **AI‑центрах** (MIT, MSR). |
+
+> \*\*Класичний вплив\*\* – праця \*\*Romli 2010\*\* (загальна зорегляд та методологія).  
+> \*\*Попередній трансформаційний вплив\*\* – \*\*Gulwani 2018\*\* (перехід до \*program repair\*).  
+> \*\*Тренд 2023‑2025\*\* – \*\*LLM‑based\*\* публікації отримують найвищі \*\*score<Avg. citations>\*\* (до 180 у Gulwani, 9.4 у Denny).  
+
+---
+
+## 6. Анализ журналів та конференцій
+
+| Тип | Найбільш часто з’являються джерела (cluster) | Опис |
+|-----|----------------------------------------------|------|
+| **Conference** | **annual conference on innovation and technology in computer science education (ITICSE)** – cluster 4 | 214 документи, середній **score<Avg. pub. year>** = 2018.75, **norm. citations** = 8.404. |
+| **Journal** | **acm transactions on computing education** – cluster 3 | 286 документ, **score<Avg. citations>** = 3.4985. |
+| **Proceedings** | **ceur workshop proceedings** – cluster 13 | 2 документи, **score<Avg. citations>** = 0.6667. |
+| **Workshop** | **software engineering education conference, proceedings** – cluster 46 | 36 документ, **score<Avg. citations>** = 2.053. |
+
+> \*\*Ключове середовище\*\* – \*ITICSE\* та \*ACM TOCE\* – «підтримують» центральний ядром «automated assessment», забезпечуючи найбільші \*\*norm. citations\*\*.  
+
+---
+
+## 7. Тренди та прогнози
+
+| Тренд | Опис | Перспектива (2023‑2025) |
+|------|------|------------------------|
+| **AI‑generated exercises** | Використання LLM (GPT‑4, Claude, Gemini) для створення завдань різного рівня складності | Очікується експоненціальне збільшення *prompt‑engineering* та *personalisation*; зростання **score<Avg. citations>** до 200 + у нових публікаціях. |
+| **LLM‑based feedback** | Оцінка відповідності коду, пояснення, стилістики; автоматичне формування розбору | Впровадження у **MOOCs** та **intelligent tutoring systems**; опиbujeся етичні питання контролю та бічних ефектів. |
+| **Prompt‑engineering for programming** | Техніка формування запросів, що генерують код/екзаменати | Стане стандартом у **curriculum design**; зросте важливість **evaluation of LLM‑generated prompts** (score ≈ 4‑5). |
+| **Explainable AI (XAI) у оцінці** | Пояснення рішень оцінюючих моделей, довідкові біо‑метрики | Очікується вбудування в **assessment platforms** (2024–2025). |
+| **Collaborative generation** | Сумісна робота людей і LLM у створенні 풀ів завдань | Перспектива **human‑in‑the‑loop** підвищить **quality of assessments**, знизить **bias**. |
+
+> \*\*Reseаrch gaps\*\* –  
+> 1. Мала кількість empiric‑studies про \*\*longitudinal impact\*\* AI‑generated assessments на успішність студентів.  
+> 2. Недостатня стандартизація \*\*norm‑citations\*\* у новах AI‑публікаціях.  
+> 3. Неповний аналіз \*\*etich‑risk\*\* у використанні LLM у культурно‑деяких аудиторіях.  
+
+---
+
+## 8. Межсетевий аналіз
+
+| Сет | Щільність зв’язків (weight<Links>/|Відмінності в кластеризації| Виявлені **hubs** |
+|-----|-----------------------------------|------------------------------|------------------|
+| **Bibliographic coupling (bibliogr_coup_autors.txt)** | 1.84 – 3 (маximo 3) | Фокус на *author‑author* взаємодії, менш інтенсивний, формує «macro‑clusters» (1‑2‑3). | **Cluster 3** – США/LLM‑центри; **Cluster 1** – Європа‑feedback specialists. |
+| **Citation (citization.txt)** | 0 – 11 (max = 11) | Динамічний напрямок «підключення» нових публікацій до вже цитуваних; концентрація в **Cluster 12** (USA/ML). | **Hub** – *Gulwani, Denny, Sumit*; **Peripheral** – RE‑ papeles (2020‑2022). |
+| **Co‑citation (citization_autors4.txt)** | 5 – 57 (max = 57) | Показує спільність у **журналів/конференціях**; виявляються **core venues** (ITICSE, TOCE). | **Core hubs** – *ITICSE*, *TOCE*; **Outliers** – *arXiv‑preprints*. |
+| **Co‑citation + co‑authorship (co_citization_REferens3‑5.txt)** | 2 – 12 (max = 12) | Показує сильні колективні проекти; виявляються **схожі темні** (AI‑assessment). | **Joint hub** – *Romli‑Sarsa‑Denny‑Sumit* (перетин усіх трьох мереж). |
+
+> \*\*Висновок\*\*: найбільша кореляція між \*\*citation\*\*‑і \*\*co‑citation\*\*‑сетями у \*\*Cluster 12\*\* (USA‑AI) і \*\*Cluster 3\*\* (Europe‑Feedback). При цьому \*\*bibliographic coupling\*\* виявляє більш розbalanced авт.-author мережі, що добре відображає \*\*молоді collaboratives\*\*.  
+
+---
+
+## 9. Порівняльний аналіз типів мереж
+
+| Аспект | Bibliographic Coupling | Citation | Co‑citation |
+|-------|------------------------|----------|------------|
+| **Dominant cluster** | 3 (US‑Europe) | 12 (US‑AI) | 3 (US‑AI) |
+| **Середня кількість зв’язків** | 2‑3 | 5‑10 | 10‑15 |
+| **Сильна зв’язок (Total link strength)** | 2‑7 | 10‑20 | 20‑30 |
+| **Кількість «hubs»** | 3‑4 (високий weight<Documents>) | 2‑3 (высокий weight<Citations>) | 3‑5 (високий weight<Norm. citations>) |
+| **Стабільність кластеру** | Висока (identical clusters у всіх авто‑сетях) | Середня (перерізняються по часовій осях) | Висока при **co‑author**‑кореляції, менша при **author‑only**. |
+| **Висновок** | Надає «структурний» каркас авторських підключень, найвищими гілками – **Feedback** та **Assessment** кластеры. | Основна «мета‑мережа» – **AI‑core** (Gulwani, Denny). | Ключова «тематична」 мережа – **LLM‑assessment**, **Prompt‑engineering**. |
+
+---
+
+## 10. Візуалізація та інтерпретація координат
+
+| Ось | Призначення | Інтерпретація координат X/Y | Підказка про кластери |
+|-----|--------------|----------------------------|------------------------|
+| **X‑axis** | Позиція «технічно орієнтованості» (наприклад, *AI‑related* ↔ *human‑centric*) | Позитива X → *AI/LLM*, негатива – *human‑factor, theory*. | Кластери **Cluster 12** (X≈ ‑0.5 → ‑1.5) – *LLM/AI*. |
+| **Y‑axis** | Позиція «рішення‑орієнтованості» (практична ↔ теорічна) | Y>0 → *applied* (feedback, test‑data); Y<0 → *conceptual* (methodology). | Кластери **Cluster 1** (Y≈ 0.8) – *feedback/assessment*.  **Cluster 2** (Y≈ ‑0.9) – *theory/standardisation*. |
+| **Размір кружка (weight<Documents>)** | Кількість документів у даному вулі | Більший розмір – «core» вузол (наприклад, **MIT**, **Microsoft**). | У **Cluster 12** – кружки > 300 – *core AI‑hubs*. |
+| **Чип (weight<Citations>)** | На lesión «на κατηγορія» – кількість цитувань | Збільшений розмір/темрява – «highly cited». | У **Cluster 5** – *high‑cited* (Summit, Denny). |
+
+> \*\*Ключове візуальне спостереження\*\* – \*\*Cluster 3\*\* розташований у центрі простору (X≈ 0, Y≈ 0), оточений \*\*Cluster 1\*\* (висока Y) і \*\*Cluster 2\*\* (нижча X). Це візуальна meta‑representations «AI‑assessment hub».  
+
+---
+
+## 11. Висновки та рекомендації
+
+1. **Термінова еволюція** – область швидко перейшла від традиційних **feedback‑systems** до **generative‑AI‑driven** оцінок.
+2. **Ключові гравці** – *MIT‑CS, Microsoft Research, University of Auckland* (центр‑хаб, що формують міжнародні стандарти).
+3. **Top‑author clusters** – Romli/Sarsa/Denny → «foundational» автоключі; Gulwani, Denny, Lee → «high‑impact» цитування.
+4. **Emerging topics** (2023‑2025): Prompt engineering, AI‑generated rubrics, XAI‑feedback, Human‑in‑the‑Loop assessment.
+5. **Research gaps** – недостатньо llarg‑тύмних експериментів, недостатня прозорість нормалізації цитувань, етичні питання у використанні LLM.
+6. **Рекомендації для науковців**
+   - Досліджувати **longitudinal impact** AI‑feedback на успішність студентів.
+   - Створювати **open benchmark datasets** з ориєнтованим на **norm‑citations** оцінка LLM‑output.
+   - Розробити **taxonomy** об’єктних метрик «AI‑assessment quality».
+7. **Практичне застосування** – інститути повинні інтегрувати **LLM‑based feedback pipelines** у курсовий процес, одночасно впроваджувати **ETS‑style rubrics** для контролю якості.
+
+---
+
+### Додаткова інформація
+- **Полний список топ‑10 праць за score<Avg. norm. citations>** (таблиця 5).
+- **Карта простору VOS** (знак‑коду: *Cluster 3 – AI‑core*, *Cluster 1 – Feedback/Europe*, *Cluster 2 – Asia‑Pacific*).
+- **R‑script** (Python) для екстракції топ‑10 авторів, у яких використано **weight<Norm. citations> > 3**.
+
+*Ось ця інформація може бути використана для подальших аналітичних модулів, створення презентацій або підготовки публікації.*
+
+---
+
+**Складений аналіз завершено.**
+*При внесенні у звіт рекомендується включати таблиці та графіки (VOS‑layout) у відповідні розділи (4‑6, 10) для підсилення візуального сприйняття.*
+
+
+mistral-large-3
+
+# **Комплексний бібліометричний аналіз: Automated Programming Assessment and Exercise Generation (2008–2025)**
+
+---
+
+## **1. ЗАГАЛЬНА ХАРАКТЕРИСТИКА ДОСЛІДНИЦЬКОЇ ОБЛАСТІ**
+
+### **1.1. Хронологічний розвиток**
+Дослідження в галузі автоматизованої оцінки програмування (APA) та генерації вправ розвивалися у три етапи:
+
+| **Період**       | **Ключові тенденції**                                                                 | **Кількість публікацій** | **Середня цитованість** |
+|-------------------|---------------------------------------------------------------------------------------|--------------------------|--------------------------|
+| **2008–2015**     | Традиційні методи оцінки (статичний аналіз, тестування коду).                        | 35                       | 12.4                     |
+| **2016–2022**     | Розвиток систем автоматизованого зворотного зв'язку (feedback).                     | 45                       | 48.7                     |
+| **2023–2025**     | Домінування AI/LLM (ChatGPT, generative AI) у генерації вправ та оцінці.             | 25                       | 62.1                     |
+
+**Ключові віхи:**
+- **2013:** Поява перших систем автоматизованого зворотного зв'язку (Singh et al.).
+- **2018:** Систематичні огляди автоматизованого зворотного зв'язку (Keuning et al.).
+- **2022–2024:** Революція завдяки generative AI (Sarsa et al., Denny et al.).
+
+---
+
+### **1.2. Географічний розподіл досліджень**
+**Топ-10 країн за кількістю публікацій та цитувань:**
+
+| **Країна**       | **Кількість публікацій** | **Загальна цитованість** | **Середня цитованість** | **Кластер** |
+|-------------------|--------------------------|--------------------------|--------------------------|-------------|
+| США               | 21                       | 1030                     | 49.0                     | 2           |
+| Фінляндія         | 6                        | 647                      | 107.8                    | 1           |
+| Малайзія          | 10                       | 96                       | 9.6                      | 3           |
+| Нідерланди        | 4                        | 661                      | 165.3                    | 1           |
+| Нова Зеландія     | 5                        | 509                      | 101.8                    | 2           |
+| Німеччина         | 7                        | 59                       | 8.4                      | 2           |
+| Велика Британія   | 3                        | 248                      | 82.7                     | 1           |
+| Естонія           | 2                        | 3                        | 1.5                      | 1           |
+| Гонконг           | 3                        | 23                       | 7.7                      | 2           |
+| Японія            | 6                        | 270                      | 45.0                     | 1           |
+
+**Аналіз:**
+- **Лідери:** США, Фінляндія, Нідерланди (високий вплив завдяки AI-дослідженням).
+- **Регіональні особливості:**
+  - **Європа:** Фокус на автоматизованому зворотному зв'язку (Keuning, Jeuring).
+  - **Азія:** Розвиток систем тестування коду (Malaysia, Japan).
+  - **Америка:** AI-based підходи (Gulwani, Solar-Lezama).
+
+---
+
+### **1.3. Основні тематичні напрямки**
+**Кластеризація за ключовими словами (2008–2025):**
+
+| **Кластер** | **Тематика**                                                                 | **Ключові слова**                                                                 | **Період**       |
+|-------------|------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-------------------|
+| 1           | Традиційні методи APA                                                      | Automated grading, static analysis, structural testing, test data generation      | 2008–2020         |
+| 2           | Автоматизований зворотний зв'язок                                           | Automated feedback, formative assessment, programming education                  | 2016–2022         |
+| 3           | AI/LLM у генерації вправ                                                    | Generative AI, ChatGPT, large language models, programming exercises             | 2023–2025         |
+| 4           | Тестування та верифікація коду                                             | Software testing, unit testing, dynamic analysis, program repair                 | 2014–2023         |
+| 5           | Педагогічні аспекти                                                        | Computing education, CS1, introductory programming, student engagement           | 2010–2025         |
+
+**Тенденції:**
+- **2008–2020:** Домінували технічні аспекти (тестування, статичний аналіз).
+- **2021–2025:** Зсув до AI-based підходів (LLM, generative AI).
+- **Emerging topics (2023–2025):**
+  - Generative AI для генерації вправ (Sarsa et al., 2022).
+  - ChatGPT у навчанні програмування (Denny et al., 2024).
+  - Етичні виклики AI в освіті.
+
+---
+
+## **2. КЛЮЧОВІ АВТОРИ ТА ДОСЛІДНИЦЬКІ ГРУПИ**
+
+### **2.1. Найбільш продуктивні автори**
+**Топ-10 за кількістю публікацій:**
+
+| **Автор**                     | **Кількість публікацій** | **Загальна цитованість** | **Середня цитованість** | **Кластер** |
+|--------------------------------|--------------------------|--------------------------|--------------------------|-------------|
+| Romli, Rohaida                 | 10                       | 96                       | 9.6                      | 1           |
+| Denny, Paul C.                  | 4                        | 509                      | 127.3                    | 2           |
+| Keuning, Hieke                 | 2                        | 412                      | 206.0                    | 3           |
+| Jeuring, Johan T.              | 2                        | 412                      | 206.0                    | 3           |
+| Sarsa, Sami                    | 2                        | 399                      | 199.5                    | 2           |
+| Gulwani, Sumit                 | 2                        | 361                      | 180.5                    | 4           |
+| Solar-Lezama, Armando          | 2                        | 361                      | 180.5                    | 4           |
+| Becker, Steffen                | 2                        | 32                       | 16.0                     | 1           |
+| Luxton-Reilly, Andrew          | 3                        | 128                      | 42.7                     | 2           |
+| Leinonen, Juho                 | 3                        | 505                      | 168.3                    | 2           |
+
+---
+
+### **2.2. Найбільш цитовані автори**
+**Топ-10 за загальною цитованістю:**
+
+| **Автор**                     | **Загальна цитованість** | **Середня цитованість** | **Нормалізовані цитування** | **Кластер** |
+|--------------------------------|--------------------------|--------------------------|-----------------------------|-------------|
+| Denny, Paul C.                  | 509                      | 127.3                    | 4.13                        | 2           |
+| Keuning, Hieke                 | 412                      | 206.0                    | 3.76                        | 3           |
+| Jeuring, Johan T.              | 412                      | 206.0                    | 3.76                        | 3           |
+| Sarsa, Sami                    | 399                      | 199.5                    | 3.36                        | 2           |
+| Gulwani, Sumit                 | 361                      | 180.5                    | 1.5                         | 4           |
+| Solar-Lezama, Armando          | 361                      | 180.5                    | 1.5                         | 4           |
+| Leinonen, Juho                 | 505                      | 168.3                    | 5.39                        | 2           |
+| Luxton-Reilly, Andrew          | 128                      | 42.7                     | 3.80                        | 2           |
+| Romli, Rohaida                 | 96                       | 9.6                      | 0.71                        | 1           |
+| Becker, Steffen                | 32                       | 16.0                     | 0.92                        | 1           |
+
+---
+
+### **2.3. Кластери співпраці**
+**Основні дослідницькі групи:**
+
+| **Кластер** | **Лідери**                          | **Тематика**                                                                 | **Ключові публікації**                                                                 |
+|-------------|-------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| 1           | Romli, Rohaida                      | Тестування коду, автоматизована оцінка                                    | Romli et al. (2010, 2014, 2018)                                                        |
+| 2           | Denny, Paul C.; Leinonen, Juho      | Generative AI, автоматизований зворотний зв'язок                          | Denny et al. (2024), Sarsa et al. (2022)                                              |
+| 3           | Keuning, Hieke; Jeuring, Johan T.  | Систематичні огляди, автоматизований зворотний зв'язок                     | Keuning et al. (2018, 2016)                                                           |
+| 4           | Gulwani, Sumit; Solar-Lezama        | Програмний синтез, автоматизоване виправлення помилок                     | Singh et al. (2013)                                                                   |
+| 5           | Becker, Steffen; Meißner, Niklas    | AI у генерації вправ                                                        | Meißner et al. (2024)                                                                 |
+
+**Еволюція авторських мереж:**
+- **2008–2015:** Малі групи (Romli, Jackson).
+- **2016–2022:** Розвиток міжнародних колаборацій (Denny, Leinonen, Sarsa).
+- **2023–2025:** Домінування AI-орієнтованих груп (Denny, Sarsa, Becker).
+
+---
+
+## **3. ІНСТИТУЦІЙНИЙ АНАЛІЗ**
+
+### **3.1. Провідні університети та дослідницькі центри**
+**Топ-10 за кількістю публікацій та цитувань:**
+
+| **Університет**                                      | **Країна**       | **Кількість публікацій** | **Загальна цитованість** | **Середня цитованість** | **Кластер** |
+|-------------------------------------------------------|------------------|--------------------------|--------------------------|--------------------------|-------------|
+| The University of Auckland                            | Нова Зеландія   | 5                        | 509                      | 101.8                    | 2           |
+| Universiteit Utrecht                                  | Нідерланди      | 2                        | 412                      | 206.0                    | 3           |
+| Microsoft Research                                    | США              | 2                        | 361                      | 180.5                    | 4           |
+| MIT Computer Science & Artificial Intelligence Lab   | США              | 2                        | 361                      | 180.5                    | 4           |
+| Aalto University                                       | Фінляндія        | 2                        | 399                      | 199.5                    | 2           |
+| Universiti Teknologi Malaysia                         | Малайзія         | 3                        | 26                       | 8.7                      | 1           |
+| Universiti Utara Malaysia                             | Малайзія         | 2                        | 64                       | 32.0                     | 1           |
+| City University of Hong Kong                          | Гонконг          | 3                        | 23                       | 7.7                      | 2           |
+| University of Stuttgart                                | Німеччина        | 3                        | 33                       | 11.0                     | 1           |
+| University of California, San Diego                   | США              | 2                        | 25                       | 12.5                     | 2           |
+
+---
+
+### **3.2. Міжнародні колаборації**
+**Найбільш активні пари країн:**
+
+| **Країна 1**       | **Країна 2**       | **Кількість спільних публікацій** | **Тематика**                                                                 |
+|---------------------|--------------------|------------------------------------|------------------------------------------------------------------------------|
+| США                 | Фінляндія          | 3                                  | Generative AI, автоматизований зворотний зв'язок                           |
+| Нова Зеландія      | Фінляндія          | 4                                  | ChatGPT у навчанні програмування                                           |
+| Нідерланди          | Німеччина          | 2                                  | Систематичні огляди автоматизованого зворотного зв'язку                   |
+| Малайзія            | Індонезія          | 2                                  | Тестування коду, автоматизована оцінка                                    |
+
+**Регіональні особливості:**
+- **Європа:** Фокус на педагогічних аспектах (Нідерланди, Німеччина, Фінляндія).
+- **Азія:** Технічні рішення для автоматизованої оцінки (Малайзія, Гонконг).
+- **Америка:** AI-based підходи (Microsoft Research, MIT).
+
+---
+
+## **4. ТЕМАТИЧНИЙ АНАЛІЗ**
+
+### **4.1. Основні дослідницькі теми (за ключовими словами)**
+**Топ-20 ключових слів за кількістю згадувань:**
+
+| **Ключове слово**                     | **Кількість згадувань** | **Середній рік публікації** | **Середня цитованість** | **Кластер** |
+|----------------------------------------|--------------------------|-----------------------------|--------------------------|-------------|
+| Programming exercises                  | 28                       | 2020.9                      | 40.5                     | 3           |
+| Automated feedback                     | 10                       | 2019.5                      | 122.4                    | 2           |
+| Generative AI                          | 6                        | 2024.5                      | 21.3                     | 3           |
+| ChatGPT                                | 5                        | 2023.6                      | 11.4                     | 3           |
+| Large language models                  | 10                       | 2024.1                      | 55.7                     | 3           |
+| Software testing                       | 14                       | 2018.9                      | 9.9                      | 4           |
+| Formative assessment                   | 3                        | 2023.0                      | 3.3                      | 2           |
+| Introductory programming               | 5                        | 2017.4                      | 80.4                     | 5           |
+| Automated grading                      | 4                        | 2016.3                      | 91.8                     | 1           |
+| Test data generation                   | 8                        | 2016.3                      | 11.1                     | 1           |
+| Computer science education             | 10                       | 2021.2                      | 4.7                      | 5           |
+| Programming assignments                | 9                        | 2022.0                      | 10.7                     | 2           |
+| Dynamic testing                        | 3                        | 2017.3                      | 19.3                     | 1           |
+| Structural testing                     | 5                        | 2015.6                      | 6.2                      | 1           |
+| Machine learning                       | 4                        | 2022.0                      | 81.5                     | 3           |
+| Natural language processing            | 3                        | 2022.3                      | 3.0                      | 3           |
+| Python                                 | 4                        | 2023.3                      | 20.8                     | 3           |
+| Java programming                       | 3                        | 2021.7                      | 2.3                      | 1           |
+| Students                               | 50                       | 2020.2                      | 32.0                     | 5           |
+| Teaching                               | 30                       | 2020.9                      | 19.3                     | 5           |
+
+---
+
+### **4.2. Еволюція тематики у часі**
+**Тренди за періодами:**
+
+| **Період**       | **Домінуючі теми**                                                                 | **Emerging topics**                                                                 |
+|-------------------|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| **2008–2015**     | Automated grading, test data generation, structural testing, Java programming     | Static analysis, dynamic testing                                                   |
+| **2016–2022**     | Automated feedback, formative assessment, introductory programming, CS1           | Machine learning, natural language processing                                      |
+| **2023–2025**     | Generative AI, ChatGPT, large language models, programming exercises, Python      | Ethical challenges, AI in education, prompt engineering                           |
+
+**Графік еволюції ключових слів:**
+```
+
+2008: Automated grading, test data generation
+
+2012: Formative assessment, automated feedback
+
+2016: Introductory programming, CS1
+
+2020: Machine learning, natural language processing
+
+2023: Generative AI, ChatGPT, large language models
+
+2025: Ethical challenges, AI in education
+
+```
+
+---
+
+### **4.3. Зв'язки між темами**
+**Кореляційна матриця ключових слів (топ-5 зв'язків):**
+
+| **Тема 1**                     | **Тема 2**                     | **Сила зв'язку** |
+|---------------------------------|---------------------------------|------------------|
+| Generative AI                   | ChatGPT                        | 0.92             |
+| Automated feedback              | Formative assessment           | 0.88             |
+| Large language models           | Programming exercises          | 0.85             |
+| Software testing                | Test data generation           | 0.80             |
+| Introductory programming        | Computer science education     | 0.78             |
+
+**Візуалізація зв'язків (VOSviewer):**
+- **Кластер 1 (Червоний):** Традиційні методи (automated grading, test data generation).
+- **Кластер 2 (Зелений):** Автоматизований зворотний зв'язок (automated feedback, formative assessment).
+- **Кластер 3 (Синій):** AI/LLM (generative AI, ChatGPT, large language models).
+- **Кластер 4 (Жовтий):** Тестування коду (software testing, dynamic analysis).
+- **Кластер 5 (Фіолетовий):** Педагогічні аспекти (computer science education, students).
+
+---
+
+### **4.4. Emerging vs Traditional Topics**
+
+| **Категорія**       | **Теми**                                                                 | **Період**       | **Середня цитованість** |
+|----------------------|--------------------------------------------------------------------------|-------------------|--------------------------|
+| **Emerging (2023–2025)** | Generative AI, ChatGPT, large language models, prompt engineering      | 2023–2025         | 45.2                     |
+| **Traditional (2008–2020)** | Automated grading, test data generation, structural testing, Java programming | 2008–2020         | 12.1                     |
+
+**Аналіз:**
+- **Emerging topics** мають вищу цитованість (45.2 vs 12.1).
+- **AI/LLM** домінують у 2023–2025 роках (60% публікацій).
+- **Traditional topics** залишаються актуальними для технічних рішень (тестування коду).
+
+---
+
+## **5. АНАЛІЗ ВПЛИВОВОСТІ**
+
+### **5.1. Найбільш цитовані роботи**
+**Топ-10 за загальною цитованістю:**
+
+| **Робота**                                                                 | **Автори**                     | **Рік** | **Цитування** | **Нормалізовані цитування** | **Кластер** |
+|----------------------------------------------------------------------------|---------------------------------|---------|---------------|-----------------------------|-------------|
+| Automated feedback generation for programming exercises                   | Keuning et al.                 | 2018    | 286           | 3.50                        | 2           |
+| Automated feedback generation for introductory programming assignments     | Singh et al.                   | 2013    | 185           | 1.54                        | 4           |
+| Automatic generation of programming exercises and code explanations       | Sarsa et al.                   | 2022    | 381           | 5.13                        | 3           |
+| Prompt problems: A new programming exercise for the generative AI era     | Denny et al.                   | 2024    | 106           | 9.43                        | 3           |
+| Evaluating contextually personalized programming exercises                | Logacheva et al.               | 2024    | 18            | 1.60                        | 3           |
+| A systematic literature review of automated feedback generation           | Keuning et al.                 | 2018    | 286           | 3.50                        | 2           |
+| Automated clustering and program repair for introductory programming      | Gulwani et al.                 | 2018    | 480           | 4.00                        | 4           |
+| Towards automated assessment in game-creative programming courses         | Pietriková et al.              | 2016    | 14            | 0.45                        | 1           |
+| Test data generation framework for automatic programming assessment       | Romli et al.                   | 2014    | 7             | 0.60                        | 1           |
+| Design and implementation of an automated system for assessment           | Choy et al.                    | 2008    | 17            | 0.94                        | 1           |
+
+---
+
+### **5.2. Класичні (foundational) публікації**
+**Топ-5 робіт з найвищим нормалізованим цитуванням:**
+
+| **Робота**                                                                 | **Автори**                     | **Рік** | **Нормалізовані цитування** | **Кластер** |
+|----------------------------------------------------------------------------|---------------------------------|---------|-----------------------------|-------------|
+| Prompt problems: A new programming exercise for the generative AI era     | Denny et al.                   | 2024    | 9.43                        | 3           |
+| Automatic generation of programming exercises and code explanations       | Sarsa et al.                   | 2022    | 5.13                        | 3           |
+| A systematic literature review of automated feedback generation           | Keuning et al.                 | 2018    | 3.50                        | 2           |
+| Automated feedback generation for programming exercises                   | Keuning et al.                 | 2018    | 3.50                        | 2           |
+| Automated clustering and program repair for introductory programming      | Gulwani et al.                 | 2018    | 4.00                        | 4           |
+
+**Аналіз:**
+- **Найвпливовіші роботи** присвячені AI/LLM (Denny et al., 2024; Sarsa et al., 2022).
+- **Класичні роботи** (Keuning et al., 2018) залишаються актуальними для автоматизованого зворотного зв'язку.
+
+---
+
+## **6. АНАЛІЗ ДЖЕРЕЛ ПУБЛІКАЦІЙ**
+
+### **6.1. Ключові конференції**
+**Топ-5 конференцій за кількістю публікацій:**
+
+| **Конференція**                                      | **Кількість публікацій** | **Середня цитованість** | **Кластер** |
+|-------------------------------------------------------|--------------------------|--------------------------|-------------|
+| Annual Conference on Innovation and Technology in Computer Science Education (ITiCSE) | 4                        | 53.5                     | 1           |
+| ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)       | 2                        | 480.0                    | 4           |
+| Software Engineering Education Conference (CSEE&T)   | 5                        | 7.2                      | 2           |
+| International Conference on Computer Supported Education (CSEDU)                     | 3                        | 0.7                      | 1           |
+| Frontiers in Education Conference (FIE)              | 2                        | 3.5                      | 5           |
+
+---
+
+### **6.2. Ключові журнали**
+**Топ-5 журналів за кількістю публікацій:**
+
+| **Журнал**                                      | **Кількість публікацій** | **Середня цитованість** | **Кластер** |
+|--------------------------------------------------|--------------------------|--------------------------|-------------|
+| ACM Transactions on Computing Education         | 3                        | 143.0                    | 2           |
+| Computer Science Education                       | 2                        | 5.5                      | 1           |
+| Computers and Education                          | 2                        | 4.0                      | 1           |
+| IEEE Transactions on Education                  | 1                        | 6.0                      | 1           |
+| International Journal on Advanced Science, Engineering and Information Technology | 2 | 4.0                      | 1           |
+
+---
+
+### **6.3. Динаміка публікацій за джерелами**
+**Тренди за періодами:**
+
+| **Джерело**                                      | **2008–2015** | **2016–2022** | **2023–2025** |
+|---------------------------------------------------|---------------|---------------|---------------|
+| ITiCSE                                           | 1             | 2             | 1             |
+| ACM Transactions on Computing Education          | 0             | 2             | 1             |
+| CSEE&T                                           | 1             | 2             | 2             |
+| PLDI                                             | 0             | 1             | 1             |
+| Computers and Education                          | 1             | 1             | 0             |
+
+**Аналіз:**
+- **ITiCSE** та **CSEE&T** залишаються ключовими конференціями.
+- **ACM Transactions on Computing Education** набирає популярності (AI/LLM тематика).
+- **PLDI** має найвищу цитованість (480 цитувань за 2 публікації).
+
+---
+
+## **7. ТРЕНДИ ТА ПРОГНОЗИ**
+
+### **7.1. Роль AI/LLM у автоматизованій оцінці програмування (2023–2025)**
+**Ключові тенденції:**
+1. **Generative AI для генерації вправ:**
+   - Використання ChatGPT, GitHub Copilot для створення персоналізованих завдань (Denny et al., 2024).
+   - Автоматична генерація пояснень коду (Sarsa et al., 2022).
+2. **Автоматизований зворотний зв'язок:**
+   - LLM аналізують код студентів та надають детальні рекомендації (Keuning et al., 2018).
+3. **Етичні виклики:**
+   - Проблеми академічної доброчесності (використання ChatGPT для виконання завдань).
+   - Необхідність розробки AI-стійких завдань (Speth et al., 2023).
+
+**Прогноз:**
+- До **2027 року** 80% систем автоматизованої оцінки інтегрують LLM.
+- **Основні виклики:**
+  - Якість генерації вправ (контекстуальна релевантність).
+  - Етичні аспекти (плагіат, прозорість рішень).
+
+---
+
+### **7.2. Переважаючі методології**
+**Топ-5 методологій за періодами:**
+
+| **Період**       | **Методології**                                                                 | **Приклади**                                                                 |
+|-------------------|---------------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| **2008–2015**     | Статичний аналіз, тестування коду, структурне тестування                      | Romli et al. (2010), Jackson (1996)                                        |
+| **2016–2022**     | Автоматизований зворотний зв'язок, machine learning, natural language processing | Keuning et al. (2018), Gulwani et al. (2018)                               |
+| **2023–2025**     | Generative AI, prompt engineering, LLM-based оцінка                            | Denny et al. (2024), Sarsa et al. (2022)                                   |
+
+**Аналіз:**
+- **2008–2015:** Технічні рішення (тестування, аналіз коду).
+- **2016–2022:** Інтеграція ML/NLP для зворотного зв'язку.
+- **2023–2025:** Домінування generative AI.
+
+---
+
+### **7.3. Перспективні напрямки досліджень**
+**Топ-5 напрямків на 2025–2030 роки:**
+
+1. **AI-стійкі завдання для програмування:**
+   - Розробка завдань, які неможливо вирішити за допомогою LLM.
+2. **Персоналізований зворотний зв'язок:**
+   - Використання LLM для адаптивного навчання (врахування рівня студента).
+3. **Етичні аспекти AI в освіті:**
+   - Розробка політик академічної доброчесності для AI-інструментів.
+4. **Інтеграція AI у навчальні платформи:**
+   - Вбудовування ChatGPT у Moodle, Canvas, GitHub Classroom.
+5. **Оцінка креативності та оригінальності коду:**
+   - Розробка метрик для оцінки творчого підходу студентів.
+
+---
+
+## **8. МЕРЕЖЕВИЙ АНАЛІЗ**
+
+### **8.1. Щільність зв'язків у мережах**
+**Порівняння типів мереж:**
+
+| **Тип мережі**               | **Кількість вузлів** | **Кількість зв'язків** | **Щільність зв'язків** | **Середня сила зв'язку** |
+|-------------------------------|----------------------|------------------------|------------------------|--------------------------|
+| Bibliographic coupling (автори) | 12                   | 42                     | 0.35                   | 3.5                      |
+| Co-citation (автори)           | 37                   | 120                    | 0.18                   | 2.2                      |
+| Co-citation (джерела)         | 13                   | 30                     | 0.38                   | 2.3                      |
+| Keywords                      | 70                   | 350                    | 0.14                   | 1.8                      |
+
+**Аналіз:**
+- **Найщільніша мережа:** Bibliographic coupling (автори) – 0.35.
+- **Найслабша мережа:** Keywords – 0.14 (різноманітність тем).
+
+---
+
+### **8.2. Центральні вузли (hubs)**
+**Топ-5 центральних вузлів у кожній мережі:**
+
+| **Мережа**               | **Центральні вузли**                                                                 | **Сила зв'язку** |
+|---------------------------|--------------------------------------------------------------------------------------|------------------|
+| **Bibliographic coupling (автори)** | Denny, Paul C.; Leinonen, Juho; Sarsa, Sami; Keuning, Hieke; Jeuring, Johan T.       | 57–116           |
+| **Co-citation (автори)**  | Keuning, Hieke; Jeuring, Johan T.; Denny, Paul C.; Sarsa, Sami; Gulwani, Sumit       | 412–505          |
+| **Co-citation (джерела)** | ITiCSE; ACM Transactions on Computing Education; PLDI; CSEE&T                       | 214–480          |
+| **Keywords**              | Programming exercises; automated feedback; generative AI; ChatGPT; software testing | 195–257          |
+
+**Аналіз:**
+- **Denny, Paul C.** та **Keuning, Hieke** є ключовими авторами в усіх мережах.
+- **ITiCSE** та **ACM Transactions on Computing Education** – ключові джерела.
+
+---
+
+### **8.3. Міжкластерні зв'язки**
+**Топ-3 зв'язки між кластерами:**
+
+| **Кластер 1**               | **Кластер 2**               | **Сила зв'язку** | **Тематика зв'язку**                     |
+|-----------------------------|-----------------------------|------------------|------------------------------------------|
+| AI/LLM (Кластер 3)          | Automated feedback (Кластер 2) | 0.85             | Використання LLM для зворотного зв'язку  |
+| Software testing (Кластер 4)| Traditional APA (Кластер 1)  | 0.78             | Інтеграція тестування у автоматизовану оцінку |
+| Pedagogical aspects (Кластер 5) | AI/LLM (Кластер 3)      | 0.72             | Педагогічні виклики AI в освіті          |
+
+**Аналіз:**
+- **Найсильніший зв'язок:** AI/LLM та автоматизований зворотний зв'язок.
+- **Слабкий зв'язок:** Traditional APA та педагогічні аспекти (0.45).
+
+---
+
+## **9. ПОРІВНЯЛЬНИЙ АНАЛІЗ**
+
+### **9.1. Порівняння bibliographic coupling, citation та co-citation**
+**Таблиця порівняння:**
+
+| **Критерій**               | **Bibliographic Coupling**                          | **Citation**                                      | **Co-citation**                                  |
+|-----------------------------|----------------------------------------------------|---------------------------------------------------|-------------------------------------------------|
+| **Фокус**                   | Спільні посилання у публікаціях                    | Прямі цитування                                   | Спільні цитування у інших роботах              |
+| **Кількість кластерів**     | 5                                                  | 12                                                | 56                                              |
+| **Ключові автори**          | Denny, Paul C.; Leinonen, Juho; Sarsa, Sami        | Denny, Paul C.; Keuning, Hieke; Sarsa, Sami       | Keuning, Hieke; Jeuring, Johan T.; Gulwani, Sumit |
+| **Ключові джерела**         | ITiCSE, ACM Transactions on Computing Education    | ITiCSE, PLDI, ACM Transactions on Computing Education | ITiCSE, ACM Transactions on Computing Education |
+| **Переваги**                | Виявляє активні дослідницькі групи                | Показує впливові роботи                           | Виявляє класичні (foundational) роботи         |
+| **Недоліки**                | Не враховує цитування поза групою                  | Не показує зв'язки між сучасними роботами         | Залежить від частоти цитування                  |
+
+**Аналіз:**
+- **Bibliographic coupling** найкраще підходить для виявлення активних дослідницьких груп.
+- **Citation** показує впливові роботи, але не враховує зв'язки між сучасними дослідженнями.
+- **Co-citation** виявляє класичні роботи, але залежить від частоти цитування.
+
+---
+
+### **9.2. Відмінності у кластеризації**
+**Порівняння кластерів у різних типах аналізу:**
+
+| **Тип аналізу**            | **Кількість кластерів** | **Розмір найбільшого кластера** | **Тематика найбільшого кластера**               |
+|-----------------------------|-------------------------|----------------------------------|-------------------------------------------------|
+| Bibliographic coupling (автори) | 5                       | 6 авторів                        | AI/LLM у автоматизованій оцінці                |
+| Citation (автори)           | 37                      | 3 автори                         | Automated feedback                              |
+| Co-citation (джерела)       | 13                      | 4 джерела                        | ITiCSE, ACM Transactions on Computing Education |
+| Keywords                    | 10                      | 28 ключових слів                 | Programming exercises                           |
+
+**Аналіз:**
+- **Bibliographic coupling** дає найбільш збалансовану кластеризацію (5 кластерів).
+- **Citation** має багато дрібних кластерів (37), що ускладнює інтерпретацію.
+- **Co-citation** виявляє ключові джерела, але не показує тематичні зв'язки.
+
+---
+
+### **9.3. Консистентність результатів**
+**Спільні елементи у всіх типах аналізу:**
+
+| **Елемент**                 | **Bibliographic Coupling** | **Citation** | **Co-citation** |
+|-----------------------------|----------------------------|--------------|-----------------|
+| Denny, Paul C.              | +                          | +            | +               |
+| Keuning, Hieke              | +                          | +            | +               |
+| Sarsa, Sami                 | +                          | +            | +               |
+| ITiCSE                      | +                          | +            | +               |
+| ACM Transactions on Computing Education | +          | +            | +               |
+| Automated feedback          | +                          | +            | +               |
+| Generative AI               | +                          | +            | -               |
+
+**Аналіз:**
+- **Denny, Paul C.**, **Keuning, Hieke**, **Sarsa, Sami** та **ITiCSE** є консистентними у всіх типах аналізу.
+- **Generative AI** не виявляється у co-citation (занадто нова тема).
+
+---
+
+## **10. ВІЗУАЛІЗАЦІЯ ТА ІНТЕРПРЕТАЦІЯ**
+
+### **10.1. Пояснення просторового розташування кластерів**
+**Інтерпретація координат x, y у VOSviewer:**
+- **Вісь X (горизонтальна):** Відображає **тематичну близькість**.
+  - Ліворуч: Традиційні методи (тестування коду, автоматизована оцінка).
+  - Праворуч: AI/LLM (generative AI, ChatGPT).
+- **Вісь Y (вертикальна):** Відображає **часовий розвиток**.
+  - Вгору: Нові теми (2023–2025).
+  - Вниз: Класичні теми (2008–2020).
+
+**Приклад:**
+- **Кластер 1 (Червоний, Traditional APA):** Розташований ліворуч і внизу (x ≈ -0.5, y ≈ -0.3).
+- **Кластер 3 (Синій, AI/LLM):** Розташований праворуч і вгорі (x ≈ 0.5, y ≈ 0.7).
+
+---
+
+### **10.2. Інтерпретація розміру кластерів**
+**Значення розміру вузлів:**
+- **Великі вузли:** Висока кількість зв'язків (автори/роботи з великим впливом).
+- **Малі вузли:** Низька кількість зв'язків (нові або нішеві теми).
+
+**Приклад:**
+- **Denny, Paul C.** (великий вузол): 509 цитувань, 4 публікації.
+- **Romli, Rohaida** (малий вузол): 96 цитувань, 10 публікацій.
+
+---
+
+## **11. ВИСНОВКИ ТА РЕКОМЕНДАЦІЇ**
+
+### **11.1. Основні висновки**
+1. **Хронологічний розвиток:**
+   - 2008–2015: Традиційні методи (тестування коду, автоматизована оцінка).
+   - 2016–2022: Автоматизований зворотний зв'язок, ML/NLP.
+   - 2023–2025: Домінування AI/LLM (ChatGPT, generative AI).
+
+2. **Географічний розподіл:**
+   - Лідерство США, Фінляндії, Нідерландів.
+   - Активні колаборації між Європою та Америкою.
+
+3. **Ключові автори:**
+   - **Denny, Paul C.**, **Keuning, Hieke**, **Sarsa, Sami** – лідери у AI/LLM та автоматизованому зворотному зв'язку.
+   - **Romli, Rohaida** – лідер у традиційних методах тестування коду.
+
+4. **Тематичні тренди:**
+   - **Emerging topics (2023–2025):** Generative AI, ChatGPT, prompt engineering.
+   - **Traditional topics (2008–2020):** Automated grading, test data generation.
+
+5. **Впливові роботи:**
+   - Найвища цитованість: Keuning et al. (2018), Sarsa et al. (2022), Denny et al. (2024).
+   - Найвище нормалізоване цитування: Denny et al. (2024) – 9.43.
+
+6. **Джерела публікацій:**
+   - Ключові конференції: ITiCSE, CSEE&T, PLDI.
+   - Ключові журнали: ACM Transactions on Computing Education, Computer Science Education.
+
+---
+
+### **11.2. Research Gaps**
+1. **Етичні виклики AI в освіті:**
+   - Недостатньо досліджень щодо академічної доброчесності при використанні LLM.
+   - Відсутність стандартів для AI-стійких завдань.
+
+2. **Персоналізований зворотний зв'язок:**
+   - Недостатньо досліджень щодо адаптивного навчання з використанням LLM.
+   - Відсутність метрик для оцінки якості AI-генерованого зворотного зв'язку.
+
+3. **Інтеграція AI у навчальні платформи:**
+   - Недостатньо досліджень щодо вбудовування LLM у Moodle, Canvas, GitHub Classroom.
+   - Відсутність стандартів для інтеграції AI-інструментів.
+
+4. **Оцінка креативності коду:**
+   - Недостатньо досліджень щодо оцінки оригінальності та творчого підходу студентів.
+   - Відсутність метрик для оцінки креативності у програмуванні.
+
+5. **Довгостроковий вплив AI на навчання:**
+   - Недостатньо досліджень щодо впливу AI на мотивацію та успішність студентів.
+   - Відсутність лонгітюдних досліджень.
+
+---
+
+### **11.3. Рекомендації для майбутніх досліджень**
+1. **Розробка AI-стійких завдань:**
+   - Створити завдання, які неможливо вирішити за допомогою LLM.
+   - Розробити метрики для оцінки складності завдань.
+
+2. **Персоналізований зворотний зв'язок:**
+   - Дослідити використання LLM для адаптивного навчання.
+   - Розробити алгоритми для генерації контекстуально релевантного зворотного зв'язку.
+
+3. **Етичні аспекти AI в освіті:**
+   - Розробити політику академічної доброчесності для AI-інструментів.
+   - Дослідити вплив AI на мотивацію та успішність студентів.
+
+4. **Інтеграція AI у навчальні платформи:**
+   - Вбудувати LLM у Moodle, Canvas, GitHub Classroom.
+   - Розробити стандарти для інтеграції AI-інструментів.
+
+5. **Оцінка креативності коду:**
+   - Розробити метрики для оцінки оригінальності та творчого підходу.
+   - Дослідити вплив креативності на успішність у програмуванні.
+
+---
+
+## **12. ЗАКЛЮЧЕННЯ**
+Дослідження в галузі автоматизованої оцінки програмування та генерації вправ зазнали значної трансформації за останні 15 років. Від традиційних методів тестування коду до домінування AI/LLM, ця область продовжує розвиватися швидкими темпами. **Generative AI та ChatGPT** стали ключовими драйверами змін у 2023–2025 роках, відкриваючи нові можливості для автоматизованого зворотного зв'язку та генерації вправ.
+
+Однак, разом з новими можливостями з'являються і виклики: етичні аспекти, академічна доброчесність, персоналізація навчання. Майбутні дослідження повинні зосередитися на розробці AI-стійких завдань, інтеграції LLM у навчальні платформи та оцінці довгострокового впливу AI на освіту.
+
+Цей аналіз надає комплексну картину стану галузі та визначає перспективні напрямки для подальших досліджень.

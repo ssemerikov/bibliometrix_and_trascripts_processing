@@ -1,0 +1,8 @@
+label	replace by
+automated assessment automatic assessment
+automatic programming assessment automatic programming
+language model large language model
+large language models language model
+programming exercise	programming exercises
+programming tasks	programming exercises
+software testings software testing

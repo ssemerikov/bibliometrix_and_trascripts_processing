@@ -1,0 +1,11 @@
+﻿id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>
+23	acm journal on educational resources in computing	0.1148	-0.0842	1	3	8	6
+31	"annual conference on innovation and technology in computer science education, iticse"	1.323	-0.0529	3	2	2	4
+47	communications of the acm	-0.036	-0.0073	1	4	9	11
+49	computer science education	0.3215	-0.0062	1	6	14	13
+50	computers and education	-0.3158	0.33	4	1	1	4
+92	lecture notes in computer science	-1.0523	-0.175	2	2	6	4
+122	programming is hard - or at least it used to be: educational opportunities and challenges of ai code generation	1.3631	-0.0548	3	1	1	4
+130	"sigcse bulletin (association for computing machinery, special interest group on computer science education)"	-0.2822	0.258	4	5	6	8
+132	software - practice and experience	-0.8582	-0.1036	2	4	13	8
+134	special interest group on computer science education)	-0.578	-0.1039	2	6	20	11

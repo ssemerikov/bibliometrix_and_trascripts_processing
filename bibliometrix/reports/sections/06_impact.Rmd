@@ -1,0 +1,54 @@
+## Найбільш цитовані роботи
+
+```{r top_cited_plot}
+knitr::include_graphics(here("output", "figures", "12_citation_trends.png"))
+```
+
+```{r top_cited}
+top_cited <- results_impact$top_cited_documents %>%
+  head(15)
+
+datatable(top_cited,
+          caption = "Топ-15 найбільш цитованих робіт",
+          options = list(pageLength = 15, dom = 'tp'),
+          rownames = FALSE)
+```
+
+## Нормалізоване цитування (за роками)
+
+```{r normalized_citations}
+norm_cited <- results_impact$top_cited_normalized %>%
+  head(15)
+
+datatable(norm_cited,
+          caption = "Топ-15 робіт за нормалізованим цитуванням",
+          options = list(pageLength = 15, dom = 'tp'),
+          rownames = FALSE)
+```
+
+## Класичні (foundational) публікації
+
+```{r foundational}
+foundational <- results_impact$foundational_papers %>%
+  head(10)
+
+kable(foundational,
+      caption = "Класичні роботи галузі",
+      digits = 1) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+## Вплив за періодами
+
+```{r impact_by_period_plot}
+knitr::include_graphics(here("output", "figures", "13_impact_by_period.png"))
+```
+
+```{r impact_period_table}
+impact_period <- results_impact$impact_by_period
+
+kable(impact_period,
+      caption = "Порівняння впливовості за періодами",
+      digits = 1) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
