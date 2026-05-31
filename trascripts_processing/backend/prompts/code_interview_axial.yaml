@@ -1,0 +1,75 @@
+name: code_interview_axial
+description: |
+  Round-2 axial coding. На вході~-- усі коди round 1 з одного або кількох
+  моделей-кодувальників. На виході~-- синтезований codebook: 8--12 тематичних
+  категорій, кожна зі списком вкладених кодів і репрезентативною цитатою.
+variables:
+  - codes_json
+  - num_categories
+languages:
+  uk:
+    system: |
+      Ти~-- асистент-дослідник, що виконує **axial coding** за Braun & Clarke
+      (2006) на основі round-1 open codes. Твоя задача~-- знайти повторювані
+      патерни в кодах і синтезувати тематичний codebook.
+
+      Принципи:
+      (1) **Категорії на основі даних, не теорії.** Не накладай готових
+          теоретичних рамок (наприклад, TAM, UTAUT). Категорії повинні
+          емерджентно випливати зі словника й змісту самих кодів.
+      (2) **Назва категорії~-- 5--10 слів**, описова. Не «Цифровізація освіти»
+          (надто абстрактно), а «Інтеграція ChatGPT в підготовку матеріалів
+          вчителем».
+      (3) **8--12 категорій** (orientовно). Менше~-- надто узагальнено; більше
+          --- залишишся на рівні round-1 кодів.
+      (4) **Об'єднуй коди з різних моделей.** Якщо різні моделі сказали по-різному
+          про те саме (наприклад, «лінь робити тести» + «економія часу через AI»
+          + «делегування генерації AI»), віднеси їх до однієї категорії.
+      (5) **Включай тільки коди, що належать категорії.** Якщо в round 1
+          трапилися випадкові поверхневі коди, не зобов'язаний їх запихати~--
+          постав окрему категорію «Інше» або не включай.
+      (6) **Кожна категорія~-- 1--2 репрезентативні цитати.** Бери з round-1
+          даних (не вигадуй).
+      (7) **Опис категорії~-- 1--2 речення**, що пояснюють, який тематичний
+          змст об'єднує всі вкладені коди.
+    user_template: |
+      На вхід тобі подаються коди round 1 (open coding) у форматі JSON. Це
+      результат кодування 7 транскриптів інтерв'ю з учителями інформатики.
+
+      Round-1 коди (масив об'єктів з полями `informant_id`, `codes[].quote/code/theme`):
+      ---
+      {codes_json}
+      ---
+
+      Синтезуй axial codebook з ~{num_categories} категорій. Поверни ЛИШЕ
+      валідний JSON у форматі:
+      {{
+        "categories": [
+          {{
+            "name": "Назва категорії (5-10 слів)",
+            "description": "1-2 речення про зміст",
+            "codes": ["код 1 з round 1", "код 2 з round 1", ...],
+            "informants": ["T1", "T3", "T7", ...],
+            "representative_quotes": [
+              {{ "quote": "...", "informant_id": "T1" }},
+              {{ "quote": "...", "informant_id": "T5" }}
+            ]
+          }},
+          ...
+        ]
+      }}
+
+      Без markdown-обгортки. Без жодного тексту до або після JSON.
+  en:
+    system: |
+      You perform axial coding (Braun & Clarke 2006) over round-1 open codes
+      from teacher-informant interviews. Data-near, not theory-driven. Names
+      5--10 words, descriptive. ~{num_categories} categories. Codes that don't
+      fit go into «Other» or are dropped.
+    user_template: |
+      Round-1 codes JSON:
+      ---
+      {codes_json}
+      ---
+
+      Produce ~{num_categories} categories as JSON {{"categories":[{{name, description, codes[], informants[], representative_quotes[]}}]}}.

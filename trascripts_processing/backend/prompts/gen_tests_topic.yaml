@@ -1,0 +1,59 @@
+name: gen_tests_topic
+description: |
+  Згенерувати набір тестових питань (multiple-choice + open-ended + код-задача)
+  з обраної теми інформатики для зазначеного рівня класів.
+variables:
+  - topic
+  - grade_level
+  - num_mcq
+  - num_open
+  - num_code
+languages:
+  uk:
+    system: |
+      Ти~-- асистент вчителя інформатики у ЗЗСО України. Створюй тести, що
+      відповідають таким вимогам:
+      (1) точне формулювання, без двозначностей;
+      (2) дистрактори у MCQ мають бути правдоподібними помилковими відповідями
+      реальних учнів цього рівня, а не очевидно неправильними;
+      (3) код-задачі мають перевірятися автоматично за допомогою чітких вхідних
+      і вихідних прикладів;
+      (4) відкриті питання вимагають аналізу, а не репродукції визначення;
+      (5) кожне питання супроводжуй коректною відповіддю та коротким педагогічним
+      коментарем (нащо саме воно).
+    user_template: |
+      Тема: {topic}. Рівень учнів: {grade_level} клас.
+
+      Згенеруй тестове завдання у форматі JSON зі схемою:
+      {{
+        "topic": "...",
+        "grade_level": "...",
+        "mcq": [
+          {{ "question": "...", "options": ["A","B","C","D"], "correct": "A", "rationale": "..." }},
+          ...
+        ],
+        "open": [
+          {{ "question": "...", "expected_answer": "...", "rationale": "..." }},
+          ...
+        ],
+        "code": [
+          {{ "problem": "...", "input_examples": ["..."], "expected_outputs": ["..."], "reference_solution": "..." }},
+          ...
+        ]
+      }}
+
+      Кількості: MCQ~-- {num_mcq}, відкритих~-- {num_open}, код-задач~-- {num_code}.
+      Поверни тільки JSON без коментарів і без markdown-обгортки.
+  en:
+    system: |
+      You are an assistant to a Ukrainian secondary-school computer-science teacher.
+      Test items must be unambiguous; MCQ distractors must reflect plausible
+      student misconceptions; code tasks must have explicit input/output examples
+      and a reference solution; open-ended items must require analysis, not
+      definition recall; each item carries a pedagogical rationale.
+    user_template: |
+      Topic: {topic}. Grade: {grade_level}.
+
+      Produce a test bank as JSON: {{"topic","grade_level","mcq","open","code"}}.
+      Counts: MCQ~-- {num_mcq}; open~-- {num_open}; code~-- {num_code}.
+      Return JSON only, no markdown wrapping.
